@@ -1,18 +1,11 @@
-# VN Bueno Design Lab 01
-
-Protótipo independente, feito em HTML, CSS e JavaScript nativos. Sem bibliotecas, APIs, fontes externas, imagens proprietárias ou custos de execução. Os dados nos painéis são fictícios.
-
+# VN Motion Engine 0.1.0
+Primeiro núcleo independente da VN Bueno Digital. Three.js/WebGL, GSAP/ScrollTrigger e Lenis, empacotados por Vite. Cenas procedurais originais; nenhum ativo de terceiros incorporado.
+ 
 ## Executar
-Abra `index.html` diretamente, ou execute `python3 -m http.server 8080` na pasta e acesse `http://localhost:8080`.
-
-## Publicar
-Envie os arquivos à raiz de um novo repositório. Em hospedagem estática, não há comando de build nem dependências. No GitHub Pages, escolha a branch desejada e a raiz. No Cloudflare Pages, selecione projeto estático, sem comando de build, diretório de saída `.`. Não use um repositório de produção.
-
-## Testar
-- Menu responsivo e links internos.
-- Pausa das animações no hero e preferência de movimento reduzido.
-- Abas dos três conceitos, incluindo navegação por teclado.
-- Galeria horizontal com botões e gesto de deslizar.
-- Ausência de rolagem horizontal da página.
-
-Ver `DESIGN-SYSTEM.md` para os princípios estudados e adaptados.
+Node 22: npm install, npm run dev. npm run check executa testes de matemática/configuração e build. O playground exporta um JSON de configuração, ainda não exporta código de componente.
+ 
+## API
+MotionEngine(canvas, options); configure(patch); progress entre 0 e 1; paused; visible; render(deltaSeconds); dispose(). O consumidor gerencia o loop. Cenas em src/scenes.js; matemática pura em src/math.mjs.
+ 
+## Escopo
+Órbita, partículas e terreno. Controles de velocidade, intensidade, cor e DPR. Cenas 3D são experimentais; não há modelos GLTF, áudio, reflexos realistas ou editor de shaders ainda. Sem login, banco ou APIs externas. Preview separado; main preservada. Pendências: lockfile, tipagem TypeScript, teste visual Safari real, medições FPS/memória e teste de integração WebGL.
