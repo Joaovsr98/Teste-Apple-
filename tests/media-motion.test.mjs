@@ -1,0 +1,10 @@
+import test from "node:test";import assert from "node:assert/strict";import {MEDIA_DEFAULTS,normalizeMedia,mediaFrame,mediaTransform} from "../lib/three/math.mjs";
+test("media defaults",()=>assert.deepEqual(normalizeMedia(),MEDIA_DEFAULTS));
+test("media clamps and rejects invalid values",()=>assert.deepEqual(normalizeMedia({zoom:9,x:-8,y:5,motion:"bad",fit:"bad"}),{zoom:2.5,x:-1,y:1,motion:"cinema",fit:"contain"}));
+test("portrait contain preserves ratio and fills available height",()=>{const f=mediaFrame(.5,.8,6);assert.equal(f.height,6);assert.equal(f.width,3);assert.ok(f.width<=f.viewWidth)});
+test("landscape contain preserves ratio",()=>{const f=mediaFrame(2,.8,6);assert.ok(Math.abs(f.width/f.height-2)<1e-9);assert.ok(f.height<=6)});
+test("cover fills both axes",()=>{const f=mediaFrame(.5,1.5,6,"cover");assert.ok(f.width>=f.viewWidth);assert.ok(f.height>=f.viewHeight)});
+test("static framing deterministic without inversion",()=>{const f=mediaFrame(.5,.8,6),c={motion:"static",zoom:2,x:.5,y:-.5};const a=mediaTransform(0,1,c,f);assert.deepEqual(a,mediaTransform(100,2,c,f));assert.equal(a.width,6);assert.ok(a.x>0&&a.y<0);assert.equal(a.rx,0);assert.equal(a.ry,0)});
+test("cinema and pulse animate without negative scaling",()=>{const f=mediaFrame(1,1,6);for(const motion of ["cinema","pulse"]){const a=mediaTransform(0,1,{motion},f),b=mediaTransform(2,1,{motion},f);assert.ok(b.width>a.width);assert.ok(b.height>0)}});
+test("depth moves camera plane without turning image upside down",()=>{const m=mediaTransform(2,2,{motion:"depth"},mediaFrame(1,1,6));assert.ok(Math.abs(m.rx)<.3&&Math.abs(m.ry)<.4);assert.ok(m.z>0)});
+test("reveal bounded opacity",()=>{const f=mediaFrame(1,1,6);assert.equal(mediaTransform(0,1,{motion:"reveal"},f).opacity,.2);assert.equal(mediaTransform(3,1,{motion:"reveal"},f).opacity,1)});

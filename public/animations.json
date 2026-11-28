@@ -1,0 +1,568 @@
+[
+  {
+    "id": "motion-orbit",
+    "name": "Órbita metálica",
+    "group": "3d",
+    "preset": "orbit",
+    "tags": [
+      "hero",
+      "3d",
+      "technology"
+    ],
+    "approval": "experimental",
+    "demo": "#studio",
+    "source": [
+      {
+        "path": "lib/three/engine.js",
+        "url": "https://github.com/Joaovsr98/vn-motion/blob/main/lib/three/engine.js"
+      },
+      {
+        "path": "lib/three/scenes.js",
+        "url": "https://github.com/Joaovsr98/vn-motion/blob/main/lib/three/scenes.js"
+      },
+      {
+        "path": "lib/three/advanced.js",
+        "url": "https://github.com/Joaovsr98/vn-motion/blob/main/lib/three/advanced.js"
+      },
+      {
+        "path": "lib/three/math.mjs",
+        "url": "https://github.com/Joaovsr98/vn-motion/blob/main/lib/three/math.mjs"
+      },
+      {
+        "path": "lib/three/performance.mjs",
+        "url": "https://github.com/Joaovsr98/vn-motion/blob/main/lib/three/performance.mjs"
+      }
+    ]
+  },
+  {
+    "id": "motion-particles",
+    "name": "Nebulosa",
+    "group": "3d",
+    "preset": "particles",
+    "tags": [
+      "particles",
+      "3d",
+      "technology"
+    ],
+    "approval": "experimental",
+    "demo": "#studio",
+    "source": [
+      {
+        "path": "lib/three/engine.js",
+        "url": "https://github.com/Joaovsr98/vn-motion/blob/main/lib/three/engine.js"
+      },
+      {
+        "path": "lib/three/scenes.js",
+        "url": "https://github.com/Joaovsr98/vn-motion/blob/main/lib/three/scenes.js"
+      },
+      {
+        "path": "lib/three/advanced.js",
+        "url": "https://github.com/Joaovsr98/vn-motion/blob/main/lib/three/advanced.js"
+      },
+      {
+        "path": "lib/three/math.mjs",
+        "url": "https://github.com/Joaovsr98/vn-motion/blob/main/lib/three/math.mjs"
+      },
+      {
+        "path": "lib/three/performance.mjs",
+        "url": "https://github.com/Joaovsr98/vn-motion/blob/main/lib/three/performance.mjs"
+      }
+    ]
+  },
+  {
+    "id": "motion-terrain",
+    "name": "Terreno holográfico",
+    "group": "3d",
+    "preset": "terrain",
+    "tags": [
+      "terrain",
+      "3d",
+      "technology"
+    ],
+    "approval": "experimental",
+    "demo": "#studio",
+    "source": [
+      {
+        "path": "lib/three/engine.js",
+        "url": "https://github.com/Joaovsr98/vn-motion/blob/main/lib/three/engine.js"
+      },
+      {
+        "path": "lib/three/scenes.js",
+        "url": "https://github.com/Joaovsr98/vn-motion/blob/main/lib/three/scenes.js"
+      },
+      {
+        "path": "lib/three/advanced.js",
+        "url": "https://github.com/Joaovsr98/vn-motion/blob/main/lib/three/advanced.js"
+      },
+      {
+        "path": "lib/three/math.mjs",
+        "url": "https://github.com/Joaovsr98/vn-motion/blob/main/lib/three/math.mjs"
+      },
+      {
+        "path": "lib/three/performance.mjs",
+        "url": "https://github.com/Joaovsr98/vn-motion/blob/main/lib/three/performance.mjs"
+      }
+    ]
+  },
+  {
+    "id": "motion-shader",
+    "name": "Aurora líquida",
+    "group": "3d",
+    "preset": "shader",
+    "tags": [
+      "shader",
+      "light",
+      "hero"
+    ],
+    "approval": "experimental",
+    "demo": "#studio",
+    "source": [
+      {
+        "path": "lib/three/engine.js",
+        "url": "https://github.com/Joaovsr98/vn-motion/blob/main/lib/three/engine.js"
+      },
+      {
+        "path": "lib/three/scenes.js",
+        "url": "https://github.com/Joaovsr98/vn-motion/blob/main/lib/three/scenes.js"
+      },
+      {
+        "path": "lib/three/advanced.js",
+        "url": "https://github.com/Joaovsr98/vn-motion/blob/main/lib/three/advanced.js"
+      },
+      {
+        "path": "lib/three/math.mjs",
+        "url": "https://github.com/Joaovsr98/vn-motion/blob/main/lib/three/math.mjs"
+      },
+      {
+        "path": "lib/three/performance.mjs",
+        "url": "https://github.com/Joaovsr98/vn-motion/blob/main/lib/three/performance.mjs"
+      }
+    ]
+  },
+  {
+    "id": "motion-model",
+    "name": "Prisma GLTF",
+    "group": "3d",
+    "preset": "model",
+    "tags": [
+      "model",
+      "product",
+      "3d"
+    ],
+    "approval": "experimental",
+    "demo": "#studio",
+    "source": [
+      {
+        "path": "lib/three/engine.js",
+        "url": "https://github.com/Joaovsr98/vn-motion/blob/main/lib/three/engine.js"
+      },
+      {
+        "path": "lib/three/scenes.js",
+        "url": "https://github.com/Joaovsr98/vn-motion/blob/main/lib/three/scenes.js"
+      },
+      {
+        "path": "lib/three/advanced.js",
+        "url": "https://github.com/Joaovsr98/vn-motion/blob/main/lib/three/advanced.js"
+      },
+      {
+        "path": "lib/three/math.mjs",
+        "url": "https://github.com/Joaovsr98/vn-motion/blob/main/lib/three/math.mjs"
+      },
+      {
+        "path": "lib/three/performance.mjs",
+        "url": "https://github.com/Joaovsr98/vn-motion/blob/main/lib/three/performance.mjs"
+      },
+      {
+        "path": "public/models/prism.gltf",
+        "url": "https://github.com/Joaovsr98/vn-motion/blob/main/public/models/prism.gltf"
+      },
+      {
+        "path": "public/models/prism.bin",
+        "url": "https://github.com/Joaovsr98/vn-motion/blob/main/public/models/prism.bin"
+      }
+    ]
+  },
+  {
+    "id": "motion-photo",
+    "name": "Foto e vídeo cinematográficos",
+    "group": "3d",
+    "preset": "photo",
+    "tags": [
+      "photo",
+      "video",
+      "cinematic",
+      "hero"
+    ],
+    "approval": "orientation confirmed on iPhone; other behavior pending",
+    "demo": "#studio",
+    "source": [
+      {
+        "path": "lib/three/engine.js",
+        "url": "https://github.com/Joaovsr98/vn-motion/blob/main/lib/three/engine.js"
+      },
+      {
+        "path": "lib/three/scenes.js",
+        "url": "https://github.com/Joaovsr98/vn-motion/blob/main/lib/three/scenes.js"
+      },
+      {
+        "path": "lib/three/advanced.js",
+        "url": "https://github.com/Joaovsr98/vn-motion/blob/main/lib/three/advanced.js"
+      },
+      {
+        "path": "lib/three/math.mjs",
+        "url": "https://github.com/Joaovsr98/vn-motion/blob/main/lib/three/math.mjs"
+      },
+      {
+        "path": "lib/three/performance.mjs",
+        "url": "https://github.com/Joaovsr98/vn-motion/blob/main/lib/three/performance.mjs"
+      }
+    ]
+  },
+  {
+    "id": "motion-ui-wave",
+    "name": "Onda paramétrica",
+    "group": "ui",
+    "preset": "wave",
+    "tags": [
+      "ui",
+      "wave",
+      "lightweight"
+    ],
+    "approval": "experimental",
+    "demo": "#ui-studio",
+    "source": [
+      {
+        "path": "lib/ui.js",
+        "url": "https://github.com/Joaovsr98/vn-motion/blob/main/lib/ui.js"
+      },
+      {
+        "path": "lib/ui-math.mjs",
+        "url": "https://github.com/Joaovsr98/vn-motion/blob/main/lib/ui-math.mjs"
+      },
+      {
+        "path": "lib/ui.css",
+        "url": "https://github.com/Joaovsr98/vn-motion/blob/main/lib/ui.css"
+      }
+    ]
+  },
+  {
+    "id": "motion-ui-field",
+    "name": "Campo interativo",
+    "group": "ui",
+    "preset": "field",
+    "tags": [
+      "ui",
+      "field",
+      "lightweight"
+    ],
+    "approval": "experimental",
+    "demo": "#ui-studio",
+    "source": [
+      {
+        "path": "lib/ui.js",
+        "url": "https://github.com/Joaovsr98/vn-motion/blob/main/lib/ui.js"
+      },
+      {
+        "path": "lib/ui-math.mjs",
+        "url": "https://github.com/Joaovsr98/vn-motion/blob/main/lib/ui-math.mjs"
+      },
+      {
+        "path": "lib/ui.css",
+        "url": "https://github.com/Joaovsr98/vn-motion/blob/main/lib/ui.css"
+      }
+    ]
+  },
+  {
+    "id": "motion-ui-draw",
+    "name": "Desenho progressivo",
+    "group": "ui",
+    "preset": "draw",
+    "tags": [
+      "ui",
+      "draw",
+      "lightweight"
+    ],
+    "approval": "experimental",
+    "demo": "#ui-studio",
+    "source": [
+      {
+        "path": "lib/ui.js",
+        "url": "https://github.com/Joaovsr98/vn-motion/blob/main/lib/ui.js"
+      },
+      {
+        "path": "lib/ui-math.mjs",
+        "url": "https://github.com/Joaovsr98/vn-motion/blob/main/lib/ui-math.mjs"
+      },
+      {
+        "path": "lib/ui.css",
+        "url": "https://github.com/Joaovsr98/vn-motion/blob/main/lib/ui.css"
+      }
+    ]
+  },
+  {
+    "id": "motion-ui-morph",
+    "name": "Transformação geométrica",
+    "group": "ui",
+    "preset": "morph",
+    "tags": [
+      "ui",
+      "morph",
+      "lightweight"
+    ],
+    "approval": "experimental",
+    "demo": "#ui-studio",
+    "source": [
+      {
+        "path": "lib/ui.js",
+        "url": "https://github.com/Joaovsr98/vn-motion/blob/main/lib/ui.js"
+      },
+      {
+        "path": "lib/ui-math.mjs",
+        "url": "https://github.com/Joaovsr98/vn-motion/blob/main/lib/ui-math.mjs"
+      },
+      {
+        "path": "lib/ui.css",
+        "url": "https://github.com/Joaovsr98/vn-motion/blob/main/lib/ui.css"
+      }
+    ]
+  },
+  {
+    "id": "motion-ui-glass",
+    "name": "Vidro em profundidade",
+    "group": "ui",
+    "preset": "glass",
+    "tags": [
+      "ui",
+      "glass",
+      "lightweight"
+    ],
+    "approval": "experimental",
+    "demo": "#ui-studio",
+    "source": [
+      {
+        "path": "lib/ui.js",
+        "url": "https://github.com/Joaovsr98/vn-motion/blob/main/lib/ui.js"
+      },
+      {
+        "path": "lib/ui-math.mjs",
+        "url": "https://github.com/Joaovsr98/vn-motion/blob/main/lib/ui-math.mjs"
+      },
+      {
+        "path": "lib/ui.css",
+        "url": "https://github.com/Joaovsr98/vn-motion/blob/main/lib/ui.css"
+      }
+    ]
+  },
+  {
+    "id": "motion-ui-snap",
+    "name": "Galeria com encaixe",
+    "group": "ui",
+    "preset": "snap",
+    "tags": [
+      "ui",
+      "snap",
+      "lightweight"
+    ],
+    "approval": "experimental",
+    "demo": "#ui-studio",
+    "source": [
+      {
+        "path": "lib/ui.js",
+        "url": "https://github.com/Joaovsr98/vn-motion/blob/main/lib/ui.js"
+      },
+      {
+        "path": "lib/ui-math.mjs",
+        "url": "https://github.com/Joaovsr98/vn-motion/blob/main/lib/ui-math.mjs"
+      },
+      {
+        "path": "lib/ui.css",
+        "url": "https://github.com/Joaovsr98/vn-motion/blob/main/lib/ui.css"
+      }
+    ]
+  },
+  {
+    "id": "motion-ui-type",
+    "name": "Tipografia cinética",
+    "group": "ui",
+    "preset": "type",
+    "tags": [
+      "ui",
+      "type",
+      "lightweight"
+    ],
+    "approval": "experimental",
+    "demo": "#ui-studio",
+    "source": [
+      {
+        "path": "lib/ui.js",
+        "url": "https://github.com/Joaovsr98/vn-motion/blob/main/lib/ui.js"
+      },
+      {
+        "path": "lib/ui-math.mjs",
+        "url": "https://github.com/Joaovsr98/vn-motion/blob/main/lib/ui-math.mjs"
+      },
+      {
+        "path": "lib/ui.css",
+        "url": "https://github.com/Joaovsr98/vn-motion/blob/main/lib/ui.css"
+      }
+    ]
+  },
+  {
+    "id": "motion-ui-button",
+    "name": "Botão magnético",
+    "group": "ui",
+    "preset": "button",
+    "tags": [
+      "ui",
+      "button",
+      "lightweight"
+    ],
+    "approval": "experimental",
+    "demo": "#ui-studio",
+    "source": [
+      {
+        "path": "lib/ui.js",
+        "url": "https://github.com/Joaovsr98/vn-motion/blob/main/lib/ui.js"
+      },
+      {
+        "path": "lib/ui-math.mjs",
+        "url": "https://github.com/Joaovsr98/vn-motion/blob/main/lib/ui-math.mjs"
+      },
+      {
+        "path": "lib/ui.css",
+        "url": "https://github.com/Joaovsr98/vn-motion/blob/main/lib/ui.css"
+      }
+    ]
+  },
+  {
+    "id": "motion-kart-chase",
+    "name": "Kart Chase",
+    "group": "cinematic",
+    "preset": "kart",
+    "tags": [
+      "vehicle",
+      "sports",
+      "speed",
+      "scroll",
+      "cinematic"
+    ],
+    "approval": "experimental; an earlier kart prototype was approved, this adaptation is pending review",
+    "demo": "#cinematic-studio",
+    "source": [
+      {
+        "path": "lib/cinematic.js",
+        "url": "https://github.com/Joaovsr98/vn-motion/blob/main/lib/cinematic.js"
+      }
+    ]
+  },
+  {
+    "id": "motion-truck-logistics",
+    "name": "Truck Logistics",
+    "group": "cinematic",
+    "preset": "truck",
+    "tags": [
+      "vehicle",
+      "logistics",
+      "road",
+      "scroll",
+      "cinematic",
+      "concept-only"
+    ],
+    "approval": "stylized only: the low-poly look was judged too weak for realistic transport brands. For realism use motion-photo-sequence, motion-photo-atmosphere, real footage or a licensed photoreal 3D model.",
+    "demo": "#cinematic-studio",
+    "source": [
+      {
+        "path": "lib/cinematic.js",
+        "url": "https://github.com/Joaovsr98/vn-motion/blob/main/lib/cinematic.js"
+      }
+    ]
+  },
+  {
+    "id": "motion-globe-route",
+    "name": "Globe Routes",
+    "group": "cinematic",
+    "preset": "globe",
+    "tags": [
+      "logistics",
+      "routes",
+      "globe",
+      "scroll",
+      "cinematic"
+    ],
+    "approval": "experimental",
+    "demo": "#cinematic-studio",
+    "source": [
+      {
+        "path": "lib/cinematic.js",
+        "url": "https://github.com/Joaovsr98/vn-motion/blob/main/lib/cinematic.js"
+      }
+    ]
+  },
+  {
+    "id": "motion-photo-sequence",
+    "name": "Travessia fotográfica",
+    "group": "photo",
+    "preset": "sequence",
+    "tags": [
+      "photo",
+      "cinematic",
+      "scroll",
+      "logistics",
+      "lightweight",
+      "mobile"
+    ],
+    "approval": "Owner requires visible continuous movement; automatic version awaiting visual approval.",
+    "source": [
+      {
+        "path": "lib/photo-sequence.js",
+        "url": "https://github.com/Joaovsr98/vn-motion/blob/main/lib/photo-sequence.js"
+      }
+    ]
+  },
+  {
+    "id": "motion-cinematic-dissolve",
+    "name": "Cinematic Dissolve",
+    "group": "photo",
+    "preset": "dissolve",
+    "tags": [
+      "cinematic",
+      "scroll",
+      "shader",
+      "transition",
+      "photo",
+      "desktop",
+      "mobile"
+    ],
+    "approval": "experimental; not visually approved",
+    "source": [
+      {
+        "path": "lib/dissolve.js",
+        "url": "https://github.com/Joaovsr98/vn-motion/blob/main/lib/dissolve.js"
+      }
+    ]
+  },
+  {
+    "id": "motion-photo-atmosphere",
+    "name": "Atmosfera fotográfica",
+    "group": "photo",
+    "preset": "atmosphere",
+    "tags": [
+      "photo",
+      "weather",
+      "snow",
+      "fog",
+      "dust",
+      "realistic",
+      "hero",
+      "desktop",
+      "mobile"
+    ],
+    "approval": "experimental; used in a client preview, visual approval pending",
+    "source": [
+      {
+        "path": "lib/atmosphere.js",
+        "url": "https://github.com/Joaovsr98/vn-motion/blob/main/lib/atmosphere.js"
+      }
+    ]
+  }
+]

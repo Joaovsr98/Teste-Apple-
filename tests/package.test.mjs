@@ -1,0 +1,7 @@
+import test from "node:test";import assert from "node:assert/strict";import fs from "node:fs";
+const pkg=JSON.parse(fs.readFileSync(new URL("../package.json",import.meta.url)));
+const catalog=JSON.parse(fs.readFileSync(new URL("../public/catalog.json",import.meta.url)));
+const targets=e=>typeof e==="string"?[e]:Object.values(e).flatMap(targets);
+test("every package export points to an existing file",()=>{for(const [name,entry] of Object.entries(pkg.exports))for(const file of targets(entry))assert.ok(fs.existsSync(new URL("../"+file,import.meta.url)),name+" -> "+file)});
+test("package, catalog and changelog share the same version",()=>{assert.equal(catalog.version,pkg.version);assert.ok(fs.readFileSync(new URL("../CHANGELOG.md",import.meta.url),"utf8").includes("## "+pkg.version))});
+test("library modules do not import studio code or external CDNs",()=>{const walk=d=>fs.readdirSync(d,{withFileTypes:true}).flatMap(f=>f.isDirectory()?walk(d+"/"+f.name):[d+"/"+f.name]);for(const f of walk("lib").filter(f=>/\.(m?js)$/.test(f))){const s=fs.readFileSync(f,"utf8");assert.ok(!/from\s*["'][./]*src\//.test(s),f);assert.ok(!/https?:\/\//.test(s.replace(/\/\/[^\n]*\n/g,"")),f)}});

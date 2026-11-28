@@ -1,0 +1,42 @@
+# Changelog
+
+## 1.3.0
+- Atmosfera fotográfica (`motion-photo-atmosphere`, `lib/atmosphere.js`, export `vn-motion/atmosphere`): neve em até seis camadas de profundidade com vento e desfoque nos flocos próximos, neblina no vale, ou poeira ao sol com véu quente, desenhadas num canvas transparente sobre uma foto real. No celular usa 4 camadas, 0,6 MP e cerca de 30 fps.
+- Aplicada na prévia de um site de transporte (hero e seção de rotas). Aprovação visual pendente.
+- README reescrito como apresentação de portfólio, com capturas do estúdio e dos efeitos. Removidos dos arquivos atuais os nomes de clientes e o registro de experimentos.
+
+## 1.2.0
+- Repositório reorganizado como biblioteca: código em `lib/`, estúdio de demonstração em `src/`.
+- `package.json` com `exports` (`vn-motion/cinematic`, `vn-motion/dissolve`, `vn-motion/photo-sequence`, `vn-motion/ui`, `vn-motion/ui.css`, `vn-motion/three`) para instalar via `npm i github:Joaovsr98/vn-motion#v1.2.0`.
+- GSAP e Lenis passam a ser dependências só do estúdio. Quem instala a biblioteca recebe apenas `three`.
+- Removidas cópias duplicadas (`src/cinematic.js`, `public/AGENTS.md`, `public/integration.md`).
+- O registro de experimentos com sites de clientes saiu do repositório.
+- O protótipo Design Lab 01 foi preservado em `labs/design-lab-01/`.
+- Links do catálogo e do `llms.txt` apontam para a branch `main`.
+
+## 1.1.0
+- Cinematic Dissolve: transição entre duas fotos em GLSL com máscara suave de ruído, mistura em luz linear e câmera independente.
+
+## 1.0.1
+- Sequência fotográfica (`motion-photo-sequence`), com rolagem e reprodução contínua automática.
+- Registrado o retorno de revisão: a carreta geométrica foi considerada fraca para uma marca de transporte realista. Preferir fotos reais com texto legível separado.
+
+## 1.0.0
+- Catálogo pensado para agentes (AI-first) com três cenas cinematográficas em WebGL nativo: Kart Chase, Truck Logistics e Globe Routes.
+- Módulo distribuível separado do bundle do Vite, com teste de paridade.
+
+## 0.7.0
+- Enquadramento responsivo contain/cover, zoom de 0,5 a 2,5, deslocamento X/Y e cinco modos de animação para foto e vídeo.
+- Lenis desligado em telas de toque, PMREM criado sob demanda, renderização estática quando nada muda e vídeo pausado fora da tela.
+
+## 0.6.1
+- Corrige fotos invertidas: leitura do EXIF, CanvasTexture com flipY explícito, limite de 2048 px.
+
+## 0.6.0
+- VN Motion UI: oito efeitos em CSS, SVG e Canvas 2D (onda, campo interativo, desenho, morph, vidro, galeria com encaixe, tipografia e botão magnético), com exportação independente.
+
+## 0.5.0
+- Controles de desempenho, áudio sintetizado opcional, vídeo e exportação em ZIP de projeto reutilizável.
+
+## 0.2.0
+- Motor com GLSL, modelo GLTF original, fotos locais e auditoria.

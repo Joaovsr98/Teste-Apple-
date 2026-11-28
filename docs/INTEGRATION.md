@@ -1,0 +1,26 @@
+# VN Motion integration
+
+Install pinned to a version: `npm i github:Joaovsr98/vn-motion#v1.3.0`. Import paths: `vn-motion/cinematic`, `vn-motion/dissolve`, `vn-motion/atmosphere`, `vn-motion/photo-sequence`, `vn-motion/ui` (+ `vn-motion/ui.css`), `vn-motion/three`. Copying single files from `lib/` is still supported; keep a header with the source version.
+## Cinematic: kart, truck, globe
+Import from vn-motion/cinematic (or copy lib/cinematic.js; no dependencies). Import mountCinematic; call mountCinematic(canvas,{preset:"truck",color:"#315577",autoplay:true}). Feed setProgress(number 0..1) from native scroll or manual slider. Call setPaused(true) for pause; dispose on cleanup. Catch initialization errors and show a static image. On motion-fallback hide canvas; on motion-restored restore it. Geometry is conceptual, not an exact fleet or map.
+## UI
+Import vn-motion/ui and vn-motion/ui.css (or copy lib/ui.js, lib/ui-math.mjs, lib/ui.css). Import CSS locally; mountEffect(host,{preset:"button",accent:"#70e6ff"}); configure and dispose. No dependency.
+## Three
+Import MotionEngine from vn-motion/three (or copy lib/three/*); requires three@0.169.0. Model also needs public/models/prism.gltf and prism.bin at /models. Call new MotionEngine(canvas,{preset:"photo",media:{motion:"pulse"}}), setPhoto(source), render(dt), dispose. See existing studio for scroll/GSAP and media import. No private media included in export.
+## Example prompts
+- Consulte public/catalog.json do VN Motion. Aplique motion-kart-chase na abertura de um site de corrida, preserve a marca e use fallback estático.
+- Use motion-truck-logistics na seção de travessia de uma transportadora. Adapte cor e câmera, sem alterar o conteúdo.
+- Use motion-ui-draw para desenhar um logo SVG; mantenha navegação e acessibilidade.
+## Status
+All performance labels are estimates, not device benchmarks. Test Safari, Chrome and reduced motion; validate exported artifacts. Do not treat a build as visual approval.
+
+## Photographic cinematic sequence
+Copy lib/photo-sequence.js. Stack image elements in a clipped relative visual container, provide sticky stage and section. mountPhotoSequence({section,stage,layers,onChange:i=>updateChapter(i)}); setProgress for manual controls, setPaused, dispose. Use assets provided by the target project and a separate opaque text panel. The effect animates photos, not physical vehicle motion. The stylized low-poly truck is not a reference for realistic brands.
+
+Automatic alternative: mountAutoplaySequence({section:visualContainer,layers,onChange,onPlayChange,duration:5}). Continuous motion and crossfade independent of scroll; pauses offscreen; manual select does not stop playback; respects reduced-motion with explicit opt-in. This is camera movement on photographs, not actual footage.
+
+## Cinematic Dissolve
+Use createDissolve from lib/dissolve.js with two decoded same-origin images. Keep fallback images underneath the canvas, call render(p) on native scroll and resize, dispose on cleanup, hide canvas on WebGL loss; do not initialize with reduced motion. Linear-light blending, noise mask, slight displacement and independent camera motion. This is 2D photographic compositing, not a 3D world. No measured GPU or visual approval yet.
+
+## Photographic atmosphere
+Import mountAtmosphere from vn-motion/atmosphere (or copy lib/atmosphere.js; no dependencies). Put a transparent canvas over the real photo, below any text scrim. mountAtmosphere(canvas,{preset:"snow"}) for snow plus valley fog, {preset:"dust"} for sunlit dust and a warm veil. configure({snow,fog,dust,wind,intensity}) can follow scroll, e.g. fade snow out while a dissolve moves to a warm photo. On the motion-fallback event hide the canvas; the photo stays as the static fallback. Phones get 4 layers, a 0.6 MP budget and ~30 fps; it pauses off screen, in hidden tabs and with reduced motion. This adds weather to a photograph; it does not move the subject.

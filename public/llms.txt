@@ -1,0 +1,15 @@
+# VN Motion
+> Biblioteca de movimento da VN Bueno Digital para agentes de código, versão 1.3.0. Escolha IDs exatos do catálogo e instale fixando a versão: npm i github:Joaovsr98/vn-motion#v1.3.0.
+
+- [Regras para agentes](https://github.com/Joaovsr98/vn-motion/blob/main/AGENTS.md)
+- [Catálogo completo](https://github.com/Joaovsr98/vn-motion/blob/main/public/catalog.json)
+- [Índice compacto de animações](https://github.com/Joaovsr98/vn-motion/blob/main/public/animations.json)
+- [Integração e exemplos](https://github.com/Joaovsr98/vn-motion/blob/main/docs/INTEGRATION.md)
+- [Cenas cinematográficas](https://github.com/Joaovsr98/vn-motion/blob/main/lib/cinematic.js)
+- [Cinematic Dissolve](https://github.com/Joaovsr98/vn-motion/blob/main/lib/dissolve.js)
+- [Atmosfera fotográfica](https://github.com/Joaovsr98/vn-motion/blob/main/lib/atmosphere.js)
+- [Sequência fotográfica](https://github.com/Joaovsr98/vn-motion/blob/main/lib/photo-sequence.js)
+- [Efeitos de interface](https://github.com/Joaovsr98/vn-motion/blob/main/lib/ui.js)
+- [Motor Three.js](https://github.com/Joaovsr98/vn-motion/blob/main/lib/three/engine.js)
+
+Mantenha a marca, o desempenho no celular e a acessibilidade do site de destino.
