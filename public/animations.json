@@ -564,5 +564,76 @@
         "url": "https://github.com/Joaovsr98/vn-motion/blob/main/lib/atmosphere.js"
       }
     ]
+  },
+  {
+    "id": "motion-globe-earth",
+    "name": "Globo realista",
+    "group": "cinematic",
+    "preset": "globe-earth",
+    "tags": [
+      "globe",
+      "map",
+      "routes",
+      "logistics",
+      "realistic",
+      "scroll",
+      "3d",
+      "desktop",
+      "mobile"
+    ],
+    "approval": "experimental; used in a logistics client preview, visual approval pending",
+    "source": [
+      {
+        "path": "lib/globe.js",
+        "url": "https://github.com/Joaovsr98/vn-motion/blob/main/lib/globe.js"
+      },
+      {
+        "path": "textures/earth-day-2k.webp",
+        "url": "https://github.com/Joaovsr98/vn-motion/blob/main/textures/earth-day-2k.webp"
+      }
+    ]
+  },
+  {
+    "id": "motion-ui-marquee",
+    "name": "Faixa infinita",
+    "group": "ui",
+    "preset": "marquee",
+    "tags": [
+      "logos",
+      "partners",
+      "brands",
+      "strip",
+      "ui",
+      "desktop",
+      "mobile"
+    ],
+    "approval": "experimental",
+    "source": [
+      {
+        "path": "lib/marquee.js",
+        "url": "https://github.com/Joaovsr98/vn-motion/blob/main/lib/marquee.js"
+      }
+    ]
+  },
+  {
+    "id": "motion-ui-word-rotator",
+    "name": "Palavra que troca",
+    "group": "ui",
+    "preset": "word-rotator",
+    "tags": [
+      "headline",
+      "hero",
+      "typography",
+      "ui",
+      "desktop",
+      "mobile"
+    ],
+    "approval": "experimental",
+    "source": [
+      {
+        "path": "lib/word-rotator.js",
+        "url": "https://github.com/Joaovsr98/vn-motion/blob/main/lib/word-rotator.js"
+      }
+    ]
   }
 ]

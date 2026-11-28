@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.4.0
+- **Globo realista** (`motion-globe-earth`, `lib/globe.js`, export `vn-motion/globe`): a Terra com imagens reais da NASA (cor, luzes noturnas e máscara de água para o reflexo do sol), nuvens procedurais, atmosfera na borda, pontos pulsantes e rotas em arco que se desenham com uma luz percorrendo. A câmera voa do Atlântico até a região de foco conforme a rolagem. `setActive(id)` destaca um ponto e suas rotas, e `project(id)` dá a posição na tela para um balão. As texturas ficam em `textures/` (export `vn-motion/textures/*`), com créditos em `textures/CREDITS.md`.
+- **Faixa infinita** (`motion-ui-marquee`, `lib/marquee.js`): logos ou palavras rolando sem fim. Pausa com o mouse em cima, com foco, fora da tela e com movimento reduzido.
+- **Palavra que troca** (`motion-ui-word-rotator`, `lib/word-rotator.js`): troca de palavra no título com Web Animations. O leitor de tela ouve a frase completa uma vez.
+- Padrões estudados nas referências (globo com escritórios, faixa de logos e palavra rotativa) e reimplementados do zero. Nenhum código, modelo ou imagem dessas páginas foi copiado.
+
 ## 1.3.0
 - Atmosfera fotográfica (`motion-photo-atmosphere`, `lib/atmosphere.js`, export `vn-motion/atmosphere`): neve em até seis camadas de profundidade com vento e desfoque nos flocos próximos, neblina no vale, ou poeira ao sol com véu quente, desenhadas num canvas transparente sobre uma foto real. No celular usa 4 camadas, 0,6 MP e cerca de 30 fps.
 - Aplicada na prévia de um site de transporte (hero e seção de rotas). Aprovação visual pendente.

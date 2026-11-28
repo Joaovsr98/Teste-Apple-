@@ -1,6 +1,6 @@
 # VN Motion
 
-**Biblioteca de movimento da VN Bueno Digital.** Vinte efeitos originais (cenas cinematográficas, fotografia viva, 3D e microinterações) feitos para entrar em sites reais sem pesar no celular e sem esquecer a acessibilidade. Versão **1.3.0**.
+**Biblioteca de movimento da VN Bueno Digital.** Vinte e três efeitos originais (cenas cinematográficas, fotografia viva, 3D e microinterações) feitos para entrar em sites reais sem pesar no celular e sem esquecer a acessibilidade. Versão **1.4.0**.
 
 ![Estúdio do VN Motion](docs/screenshots/estudio.webp)
 
@@ -10,7 +10,7 @@
 - **Leve no celular:** orçamento de pixels, menos camadas e cerca de 30 quadros por segundo em telas pequenas.
 - **Sem dependências nos efeitos nativos:** as cenas cinematográficas, a fotografia e a interface usam WebGL, CSS e SVG puros. Só o motor 3D usa Three.js.
 - **Pensado para IA:** um catálogo em JSON, regras em `AGENTS.md` e um `llms.txt` deixam um agente de código escolher o efeito certo pelo ID e integrá-lo sem adivinhar.
-- **Versionado:** instale fixando uma versão (`npm i github:Joaovsr98/vn-motion#v1.3.0`). Uma correção chega a todos os sites quando a versão é atualizada.
+- **Versionado:** instale fixando uma versão (`npm i github:Joaovsr98/vn-motion#v1.4.0`). Uma correção chega a todos os sites quando a versão é atualizada.
 - **Original:** nenhum código, fonte, imagem ou vídeo de terceiros.
 
 ### 3D e cinema
@@ -25,7 +25,7 @@ Os efeitos fotográficos (Atmosfera fotográfica, Cinematic Dissolve, Travessia 
 
 ## Documentação
 
-- **Catálogo completo:** [`public/catalog.json`](public/catalog.json) (20 efeitos, com parâmetros, tags e status)
+- **Catálogo completo:** [`public/catalog.json`](public/catalog.json) (23 efeitos, com parâmetros, tags e status)
 - **Regras para agentes:** [`AGENTS.md`](AGENTS.md)
 - **Integração passo a passo:** [`docs/INTEGRATION.md`](docs/INTEGRATION.md)
 - **Histórico de versões:** [`CHANGELOG.md`](CHANGELOG.md)
@@ -38,6 +38,7 @@ Os efeitos fotográficos (Atmosfera fotográfica, Cinematic Dissolve, Travessia 
 |---|---|---|---|
 | `motion-kart-chase` | Kart Chase | Três karts em circuito, câmera traseira/aérea/frontal | Native WebGL |
 | `motion-truck-logistics` | Truck Logistics | Carreta em estrada montanhosa com câmera cinematográfica | Native WebGL |
+| `motion-globe-earth` | Globo realista | Terra com imagens da NASA, oceano com reflexo, nuvens, atmosfera, pontos e rotas animadas; câmera guiada pela rolagem | Three.js / WebGL |
 | `motion-globe-route` | Globe Routes | Globo esquemático com conexões entre pontos sul-americanos | Native WebGL |
 
 ### Fotografia (fotos reais com movimento)
@@ -70,6 +71,8 @@ Os efeitos fotográficos (Atmosfera fotográfica, Cinematic Dissolve, Travessia 
 | `motion-ui-glass` | Vidro em profundidade | Cartão inclina com ponteiro | CSS |
 | `motion-ui-snap` | Galeria com encaixe | Carrossel horizontal | CSS |
 | `motion-ui-type` | Tipografia cinética | Texto em movimento | CSS |
+| `motion-ui-marquee` | Faixa infinita | Logos ou palavras rolando sem fim, com pausa no mouse | JS / CSS transforms |
+| `motion-ui-word-rotator` | Palavra que troca | Uma palavra do título troca sozinha, acessível | Web Animations API |
 | `motion-ui-button` | Botão magnético | Botão acompanha ponteiro | CSS |
 
 Todos os rótulos de desempenho são estimativas, não medições em aparelho.
@@ -79,13 +82,17 @@ Todos os rótulos de desempenho são estimativas, não medições em aparelho.
 **Opção 1: instalar como dependência fixada em uma versão (recomendado).** Uma correção na biblioteca chega a todos os sites quando a versão é atualizada.
 
 ```bash
-npm i github:Joaovsr98/vn-motion#v1.3.0
+npm i github:Joaovsr98/vn-motion#v1.4.0
 ```
 
 ```js
 import {mountCinematic} from 'vn-motion/cinematic';
 import {createDissolve} from 'vn-motion/dissolve';
 import {mountAtmosphere} from 'vn-motion/atmosphere';
+import {mountGlobe} from 'vn-motion/globe'; // exige three@0.169.0
+import earthDay from 'vn-motion/textures/earth-day-2k.webp';
+import {mountMarquee} from 'vn-motion/marquee';
+import {mountWordRotator} from 'vn-motion/word-rotator';
 import {mountPhotoSequence, mountAutoplaySequence} from 'vn-motion/photo-sequence';
 import {mountEffect} from 'vn-motion/ui';
 import 'vn-motion/ui.css';
@@ -100,9 +107,13 @@ Os módulos de `lib/cinematic.js`, `lib/dissolve.js`, `lib/atmosphere.js`, `lib/
 
 ```
 lib/                 código da biblioteca (é o que os sites importam)
+textures/            imagens da Terra (NASA, domínio público) usadas pelo globo
   cinematic.js       cenas em WebGL nativo: kart, truck, globe
   dissolve.js        transição entre duas fotos em GLSL
   atmosphere.js      neve, neblina e poeira sobre fotos reais
+  globe.js           Terra realista com pontos e rotas (Three.js)
+  marquee.js         faixa infinita
+  word-rotator.js    palavra que troca no título
   photo-sequence.js  sequência fotográfica por rolagem ou automática
   ui.js, ui.css      oito efeitos de interface
   three/             motor Three.js: órbita, partículas, terreno, shader, GLTF, foto e vídeo
