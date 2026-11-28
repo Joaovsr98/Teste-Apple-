@@ -1113,7 +1113,7 @@
       "group": "cinematic",
       "preset": "globe-earth",
       "technology": "Three.js / WebGL",
-      "description": "Terra com imagens reais da NASA: oceano com reflexo do sol, luzes das cidades no lado noturno, nuvens procedurais, atmosfera na borda. Pontos pulsantes e rotas em arco que se desenham com uma luz percorrendo; a câmera voa do Atlântico até a região de foco conforme a rolagem.",
+      "description": "Terra com imagens reais da NASA: oceano com reflexo do sol, luzes das cidades no lado noturno, nuvens procedurais, atmosfera na borda. Pontos pulsantes, rotas em arco que se desenham com uma luz percorrendo e caminhões andando pelas rotas; a câmera voa do Atlântico até a região de foco conforme a rolagem.",
       "tags": [
         "globe",
         "map",
@@ -1146,7 +1146,8 @@
         "routes": "[{from,to,kind:'main'|'secondary',flow}]",
         "focus": "{lat,lon}",
         "textures": "{day,dayMobile,night,nightMobile,water}",
-        "section": "element whose scroll drives progress"
+        "section": "element whose scroll drives progress",
+        "vehicles": "[{path:[pointId,...],duration:seconds}] trucks seen from above driving the routes"
       },
       "dependencies": [
         "three@0.169.0"
