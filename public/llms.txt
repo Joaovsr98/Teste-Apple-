@@ -8,3 +8,5 @@
 Choose exact IDs; copy source at a pinned commit; keep target brand, mobile performance and accessibility.
 
 - [Photographic sequence source](https://github.com/Joaovsr98/Teste-Apple-/blob/feat/vn-motion-engine/public/motion/photo-sequence.js)
+
+- [Experimentos nos sites, status e fontes](https://github.com/Joaovsr98/Teste-Apple-/blob/feat/vn-motion-engine/public/comparison.json)

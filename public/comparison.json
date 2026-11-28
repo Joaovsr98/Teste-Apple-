@@ -1,0 +1,169 @@
+{
+  "version": 1,
+  "purpose": "Owner comparison of distinct visual experiments. Ready means Vercel build finished, not verified browser rendering or user approval. Preview auth may be required. No production changes.",
+  "ready": [
+    {
+      "name": "VN Bueno Digital",
+      "effect": "Ondas de energia",
+      "source": "https://github.com/Joaovsr98/Digital-VNBueno/tree/experiment/vn-motion-comparison",
+      "preview": "https://vnbuenodigital-eix4ck4u5-joaovsr98s-projects.vercel.app",
+      "status": "deployment-ready",
+      "visualApproval": "pending"
+    },
+    {
+      "name": "AGB",
+      "effect": "Varredura luminosa",
+      "source": "https://github.com/Joaovsr98/agb/tree/experiment/vn-motion-comparison",
+      "preview": "https://agb-qchfscfdf-joaovsr98s-projects.vercel.app",
+      "status": "deployment-ready",
+      "visualApproval": "pending"
+    },
+    {
+      "name": "V-TEC",
+      "effect": "Movimento óptico",
+      "source": "https://github.com/Joaovsr98/v-tec/tree/experiment/vn-motion-comparison",
+      "preview": "https://v-9d1uwxct2-joaovsr98s-projects.vercel.app",
+      "status": "deployment-ready",
+      "visualApproval": "pending"
+    },
+    {
+      "name": "Garagem NotreDame",
+      "effect": "Diagnóstico sobre fotografia",
+      "source": "https://github.com/Joaovsr98/garagemnotredame/tree/experiment/vn-motion-comparison",
+      "preview": "https://garagem-notredame-2au7hbr96-joaovsr98s-projects.vercel.app",
+      "status": "deployment-ready",
+      "visualApproval": "pending"
+    },
+    {
+      "name": "THV",
+      "effect": "Bobina de aço animada",
+      "source": "https://github.com/Joaovsr98/THV/tree/experiment/vn-motion-comparison",
+      "preview": "https://thv-ljgn4kdbq-joaovsr98s-projects.vercel.app",
+      "status": "deployment-ready",
+      "visualApproval": "pending"
+    },
+    {
+      "name": "ArtistFound",
+      "effect": "Equalizador musical ilustrativo",
+      "source": "https://github.com/Joaovsr98/ArtistFound/tree/experiment/vn-motion-comparison",
+      "preview": "https://artistfound-afu2w53jn-joaovsr98s-projects.vercel.app",
+      "status": "deployment-ready",
+      "visualApproval": "pending"
+    },
+    {
+      "name": "Mondel",
+      "effect": "Sequência fotográfica automática",
+      "source": "https://github.com/Joaovsr98/Mondel-group/tree/experiment/vn-motion-truck",
+      "preview": "https://mondel-group-26bw3eqz2-joaovsr98s-projects.vercel.app",
+      "status": "deployment-ready",
+      "visualApproval": "pending"
+    },
+    {
+      "name": "VN Racing",
+      "effect": "Circuito de kart 3D",
+      "source": "https://github.com/Joaovsr98/vn-racing/tree/experiment/vn-motion-comparison",
+      "preview": "https://invdevs-kart-7zbmc9c3d-joaovsr98s-projects.vercel.app",
+      "status": "deployment-ready",
+      "visualApproval": "pending"
+    },
+    {
+      "name": "Bueno Imóveis",
+      "effect": "Zoom arquitetônico",
+      "source": "https://github.com/Joaovsr98/consultorimobiliario/tree/experiment/vn-motion-comparison",
+      "preview": "https://consultorimobiliario-1jturuv8r-joaovsr98s-projects.vercel.app",
+      "status": "deployment-ready",
+      "visualApproval": "pending"
+    },
+    {
+      "name": "Consultoria Britto",
+      "effect": "Movimento panorâmico",
+      "source": "https://github.com/Joaovsr98/consultorimobiliario/tree/experiment/vn-motion-comparison",
+      "preview": "https://consultoriabritto-i0gbz1az7-joaovsr98s-projects.vercel.app",
+      "status": "deployment-ready",
+      "visualApproval": "pending"
+    },
+    {
+      "name": "Corretor Shelby",
+      "effect": "Pulsação e moldura",
+      "source": "https://github.com/Joaovsr98/consultorimobiliario/tree/experiment/vn-motion-comparison",
+      "preview": "https://corretor-shelby-j3eo9bbtq-joaovsr98s-projects.vercel.app",
+      "status": "deployment-ready",
+      "visualApproval": "pending"
+    },
+    {
+      "name": "Posto 22",
+      "effect": "Linhas de estrada",
+      "source": "https://github.com/Joaovsr98/posto22/tree/experiment/vn-motion-comparison",
+      "preview": "https://posto22-84b9ax92g-joaovsr98s-projects.vercel.app",
+      "status": "deployment-ready",
+      "visualApproval": "pending"
+    },
+    {
+      "name": "Bueno's House",
+      "effect": "Chama e calor",
+      "source": "https://github.com/Joaovsr98/Bueno-sHouse/tree/experiment/vn-motion-comparison",
+      "preview": "https://bueno-s-house-2857mck68-joaovsr98s-projects.vercel.app",
+      "status": "deployment-ready",
+      "visualApproval": "pending"
+    },
+    {
+      "name": "Doce Gestão Financeira",
+      "effect": "Indicador de rota",
+      "source": "https://github.com/Joaovsr98/DGfinanceira/tree/experiment/vn-motion-comparison",
+      "preview": "https://docegestaofinanceira-bim40syie-joaovsr98s-projects.vercel.app",
+      "status": "deployment-ready",
+      "visualApproval": "pending"
+    },
+    {
+      "name": "VN Prospect",
+      "effect": "Radar",
+      "source": "https://github.com/Joaovsr98/VNprospect/tree/experiment/vn-motion-comparison",
+      "preview": "https://vnprospect-rkpkwoney-joaovsr98s-projects.vercel.app",
+      "status": "deployment-ready",
+      "visualApproval": "pending"
+    },
+    {
+      "name": "VN Bueno Prospect (versão integrada)",
+      "effect": "Radar e pulsação",
+      "source": "https://github.com/Joaovsr98/vnbueno-digital/tree/experiment/vn-motion-comparison",
+      "preview": "https://vn-bueno-prospect-kxqzkrh66-joaovsr98s-projects.vercel.app",
+      "status": "deployment-ready",
+      "visualApproval": "pending"
+    },
+    {
+      "name": "DaHorta",
+      "effect": "Movimento orgânico de folhas",
+      "source": "https://github.com/Joaovsr98/thiagodahorta/tree/experiment/vn-motion-comparison",
+      "preview": "https://joaodahorta-fu4u6foj8-joaovsr98s-projects.vercel.app",
+      "status": "deployment-ready",
+      "visualApproval": "pending"
+    }
+  ],
+  "pending": [
+    {
+      "name": "VN Arena",
+      "effect": "Trajetória de bola",
+      "source": "https://github.com/Joaovsr98/VN-cartola/tree/experiment/vn-motion-comparison",
+      "status": "branch-only",
+      "visualApproval": "pending"
+    },
+    {
+      "name": "Elo Brasil Solidário",
+      "effect": "Ondas de conexão",
+      "source": "https://github.com/Joaovsr98/elosolidario/tree/experiment/vn-motion-comparison",
+      "status": "branch-only",
+      "visualApproval": "pending"
+    },
+    {
+      "name": "Reforma Fácil",
+      "effect": "Fluxos tributários",
+      "source": "https://github.com/Joaovsr98/vnb-calculadora-reforma/tree/experiment/vn-motion-comparison",
+      "status": "branch-only",
+      "visualApproval": "pending"
+    }
+  ],
+  "unlocated": [
+    "Paddock 22",
+    "VN Bueno musical"
+  ]
+}
