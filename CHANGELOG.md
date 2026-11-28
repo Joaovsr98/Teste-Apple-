@@ -2,14 +2,15 @@
 
 ## 1.3.0
 - Atmosfera fotográfica (`motion-photo-atmosphere`, `lib/atmosphere.js`, export `vn-motion/atmosphere`): neve em até seis camadas de profundidade com vento e desfoque nos flocos próximos, neblina no vale, ou poeira ao sol com véu quente, desenhadas num canvas transparente sobre uma foto real. No celular usa 4 camadas, 0,6 MP e cerca de 30 fps.
-- Aplicada na prévia da Mondel (hero e Travessia). Aprovação visual pendente.
+- Aplicada na prévia de um site de transporte (hero e seção de rotas). Aprovação visual pendente.
+- README reescrito como apresentação de portfólio, com capturas do estúdio e dos efeitos. Removidos dos arquivos atuais os nomes de clientes e o registro de experimentos.
 
 ## 1.2.0
 - Repositório reorganizado como biblioteca: código em `lib/`, estúdio de demonstração em `src/`.
 - `package.json` com `exports` (`vn-motion/cinematic`, `vn-motion/dissolve`, `vn-motion/photo-sequence`, `vn-motion/ui`, `vn-motion/ui.css`, `vn-motion/three`) para instalar via `npm i github:Joaovsr98/vn-motion#v1.2.0`.
 - GSAP e Lenis passam a ser dependências só do estúdio. Quem instala a biblioteca recebe apenas `three`.
 - Removidas cópias duplicadas (`src/cinematic.js`, `public/AGENTS.md`, `public/integration.md`).
-- O registro de experimentos com clientes saiu do site publicado e foi para `docs/experimentos/`.
+- O registro de experimentos com sites de clientes saiu do repositório.
 - O protótipo Design Lab 01 foi preservado em `labs/design-lab-01/`.
 - Links do catálogo e do `llms.txt` apontam para a branch `main`.
 
@@ -18,7 +19,7 @@
 
 ## 1.0.1
 - Sequência fotográfica (`motion-photo-sequence`), com rolagem e reprodução contínua automática.
-- Registrado o retorno do dono: a carreta geométrica foi recusada para a Mondel. Para esse cliente, preferir fotos realistas com texto legível separado.
+- Registrado o retorno de revisão: a carreta geométrica foi considerada fraca para uma marca de transporte realista. Preferir fotos reais com texto legível separado.
 
 ## 1.0.0
 - Catálogo pensado para agentes (AI-first) com três cenas cinematográficas em WebGL nativo: Kart Chase, Truck Logistics e Globe Routes.

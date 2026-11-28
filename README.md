@@ -1,8 +1,29 @@
 # VN Motion
 
-Biblioteca de movimento da **VN Bueno Digital**: efeitos cinematográficos, fotográficos, 3D e de interface prontos para reutilizar nos sites dos clientes. Versão **1.3.0**.
+**Biblioteca de movimento da VN Bueno Digital.** Vinte efeitos originais (cenas cinematográficas, fotografia viva, 3D e microinterações) feitos para entrar em sites reais sem pesar no celular e sem esquecer a acessibilidade. Versão **1.3.0**.
 
-Cada efeito respeita `prefers-reduced-motion`, pausa fora da tela, tem fallback estático e limpa os recursos ao desmontar. O catálogo é legível por pessoas e por agentes de IA.
+![Estúdio do VN Motion](docs/screenshots/estudio.webp)
+
+## Destaques
+
+- **Feito para produção:** cada efeito respeita `prefers-reduced-motion`, pausa fora da tela e em abas ocultas, tem imagem de reserva e libera a GPU ao desmontar.
+- **Leve no celular:** orçamento de pixels, menos camadas e cerca de 30 quadros por segundo em telas pequenas.
+- **Sem dependências nos efeitos nativos:** as cenas cinematográficas, a fotografia e a interface usam WebGL, CSS e SVG puros. Só o motor 3D usa Three.js.
+- **Pensado para IA:** um catálogo em JSON, regras em `AGENTS.md` e um `llms.txt` deixam um agente de código escolher o efeito certo pelo ID e integrá-lo sem adivinhar.
+- **Versionado:** instale fixando uma versão (`npm i github:Joaovsr98/vn-motion#v1.3.0`). Uma correção chega a todos os sites quando a versão é atualizada.
+- **Original:** nenhum código, fonte, imagem ou vídeo de terceiros.
+
+### 3D e cinema
+
+![Efeitos 3D e cinematográficos](docs/screenshots/efeitos-3d.webp)
+
+### Interface
+
+![Efeitos de interface](docs/screenshots/efeitos-ui.webp)
+
+Os efeitos fotográficos (Atmosfera fotográfica, Cinematic Dissolve, Travessia fotográfica e Parallax fotográfico) trabalham sobre as fotos do próprio site, por isso não aparecem nas capturas.
+
+## Documentação
 
 - **Catálogo completo:** [`public/catalog.json`](public/catalog.json) (20 efeitos, com parâmetros, tags e status)
 - **Regras para agentes:** [`AGENTS.md`](AGENTS.md)
@@ -88,7 +109,7 @@ lib/                 código da biblioteca (é o que os sites importam)
 public/              catálogo, índice de animações e modelo 3D servidos pelo estúdio
 src/                 estúdio de demonstração (não é importado pelos sites)
 tests/               testes com node --test
-docs/                integração e registro de experimentos
+docs/                integração e capturas
 labs/design-lab-01/  protótipo de design system que deu origem ao projeto
 ```
 
