@@ -1,4 +1,4 @@
-# VN Motion Engine 0.6.1
+# VN Motion Engine 0.7.0
 Núcleo experimental da VN Bueno Digital. Three.js, WebGL, GSAP/ScrollTrigger e Lenis. Node 22: npm install; npm run dev; npm run check (audit, testes, build).
 
 Fases 1–5: pesquisa, motor modular, seis cenas (órbita, partículas, terreno, shader GLSL, GLTF original, foto/vídeo local), iluminação ambiental/reflexos PMREM, áudio sintetizado opt-in, controle de velocidade, intensidade, cor e qualidade; DPR adaptativo, limite de 30 FPS em mobile, suspensão offscreen, fallback e redução de movimento; painel FPS/DPR/draw calls; export JSON e ZIP com projeto Vite independente.
@@ -12,3 +12,6 @@ Oito efeitos originais CSS/SVG/Canvas 2D: onda, campo interativo, desenho, morph
 
 ## 0.6.1
 Corrige inversão vertical de fotos importadas: decodificação EXIF no navegador, conversão para CanvasTexture com flipY explícito, resolução máxima de 2048 px e fallback HTMLImageElement. O consumidor permanece responsável por fechar ImageBitmap após setPhoto. Vídeo mantém VideoTexture nativa. Validação física Safari ainda necessária.
+
+## 0.7.0
+Enquadramento responsivo contain/cover, zoom de 0.5 a 2.5, deslocamento X/Y, cinco modos de animação fotográfica/vídeo, prévia sticky mobile. Configurações incluídas no JSON e ZIP. CanvasTexture corrigida em 0.6.1 preservada. Otimizações: Lenis desligado em touch/mobile, PMREM criado sob demanda, render estático quando não há alterações, vídeo pausado fora da tela. Medições reais de consumo de bateria e memória ainda pendentes.

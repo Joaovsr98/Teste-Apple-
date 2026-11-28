@@ -1,4 +1,5 @@
 import * as T from "three";
+import {mediaFrame,mediaTransform} from "./math.mjs";
 import {GLTFLoader} from "three/addons/loaders/GLTFLoader.js";
 export function disposeTree(root){const seen=new Set();root.traverse(o=>{for(const m of [o.geometry,...(Array.isArray(o.material)?o.material:[o.material])]){if(m&&!seen.has(m)){seen.add(m);m.dispose()}}});}
 export function makeShader(scene){
@@ -29,7 +30,10 @@ function illustratedTexture(){
  const t=new T.CanvasTexture(c);t.colorSpace=T.SRGBColorSpace;return t;
 }
 export function makePhoto(scene){
- const group=new T.Group();scene.add(group);let texture=illustratedTexture(),owned=true;
- const geometry=new T.PlaneGeometry(5.7,3.6,1,1),material=new T.MeshBasicMaterial({map:texture,side:T.DoubleSide});const plane=new T.Mesh(geometry,material);group.add(plane);
- return {group,setImage(t){if(owned)texture.dispose();texture=t;owned=false;material.map=t;material.needsUpdate=true;const image=t.image;const aspect=(image.videoWidth||image.width)/(image.videoHeight||image.height);const ratio=aspect/(5.7/3.6);plane.scale.set(Math.min(1,ratio),Math.min(1,1/ratio),1)},dispose(){if(owned)texture.dispose()},update(t,p,c){group.rotation.set(.09*Math.sin(t*.45)+p*.35,.2*Math.sin(t*.4)+p*.55,0);group.position.z=.23*Math.sin(t*.5)*c.intensity;group.scale.setScalar(1+.09*Math.sin(t*.3)*c.intensity)}};
+ const group=new T.Group();scene.add(group);let texture=illustratedTexture(),owned=true,aspect=1024/640;
+ const geometry=new T.PlaneGeometry(1,1,1,1),material=new T.MeshBasicMaterial({map:texture,side:T.FrontSide,transparent:true,toneMapped:false});const plane=new T.Mesh(geometry,material);group.add(plane);
+ return {group,setImage(t){if(owned)texture.dispose();texture=t;owned=false;material.map=t;material.needsUpdate=true;const image=t.image;const ratio=(image.videoWidth||image.width)/(image.videoHeight||image.height);aspect=Number.isFinite(ratio)&&ratio>0?ratio:1},dispose(){if(owned)texture.dispose()},update(t,p,c){
+ const frame=mediaFrame(aspect,c.viewAspect,c.viewHeight,c.media.fit),m=mediaTransform(t,c.intensity,c.media,frame);
+ plane.scale.set(m.width,m.height,1);group.position.set(m.x,m.y,m.z);group.rotation.set(m.rx,m.ry,0);material.opacity=m.opacity;
+ }};
 }
