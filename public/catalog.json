@@ -1,0 +1,970 @@
+{
+  "name": "VN Motion",
+  "version": "1.0.0",
+  "purpose": "Internal reusable animation reference for AI coding agents. Prefer exact catalog IDs and source reuse over inventing effects. Demos are optional; read code and docs first.",
+  "repository": "https://github.com/Joaovsr98/Teste-Apple-/tree/feat/vn-motion-engine",
+  "access": "Public GitHub branch; preview hosting may require Vercel authentication.",
+  "instructions": "AGENTS.md",
+  "effects": [
+    {
+      "id": "motion-orbit",
+      "name": "Órbita metálica",
+      "group": "3d",
+      "preset": "orbit",
+      "technology": "Three.js / WebGL",
+      "description": "Anéis, objeto metálico e câmera orbital",
+      "tags": [
+        "hero",
+        "3d",
+        "technology"
+      ],
+      "source": [
+        {
+          "path": "src/engine.js",
+          "url": "https://github.com/Joaovsr98/Teste-Apple-/blob/feat/vn-motion-engine/src/engine.js"
+        },
+        {
+          "path": "src/scenes.js",
+          "url": "https://github.com/Joaovsr98/Teste-Apple-/blob/feat/vn-motion-engine/src/scenes.js"
+        },
+        {
+          "path": "src/advanced.js",
+          "url": "https://github.com/Joaovsr98/Teste-Apple-/blob/feat/vn-motion-engine/src/advanced.js"
+        },
+        {
+          "path": "src/math.mjs",
+          "url": "https://github.com/Joaovsr98/Teste-Apple-/blob/feat/vn-motion-engine/src/math.mjs"
+        },
+        {
+          "path": "src/performance.mjs",
+          "url": "https://github.com/Joaovsr98/Teste-Apple-/blob/feat/vn-motion-engine/src/performance.mjs"
+        }
+      ],
+      "demo": "#studio",
+      "performance": {
+        "estimate": "medium",
+        "measured": false,
+        "mobile": "test on target device; pause offscreen; reduced motion"
+      },
+      "approval": "experimental",
+      "parameters": {
+        "speed": [
+          0,
+          2
+        ],
+        "intensity": [
+          0.25,
+          2
+        ],
+        "accent": "#ad9bff",
+        "quality": [
+          "auto",
+          "low",
+          "high"
+        ]
+      },
+      "dependencies": [
+        "three@0.169.0"
+      ],
+      "integration": "Instantiate MotionEngine(canvas,{preset}); drive render and dispose. Include all listed module dependencies and GLTF files when applicable."
+    },
+    {
+      "id": "motion-particles",
+      "name": "Nebulosa",
+      "group": "3d",
+      "preset": "particles",
+      "technology": "Three.js / WebGL",
+      "description": "2800 pontos e rotação tridimensional",
+      "tags": [
+        "particles",
+        "3d",
+        "technology"
+      ],
+      "source": [
+        {
+          "path": "src/engine.js",
+          "url": "https://github.com/Joaovsr98/Teste-Apple-/blob/feat/vn-motion-engine/src/engine.js"
+        },
+        {
+          "path": "src/scenes.js",
+          "url": "https://github.com/Joaovsr98/Teste-Apple-/blob/feat/vn-motion-engine/src/scenes.js"
+        },
+        {
+          "path": "src/advanced.js",
+          "url": "https://github.com/Joaovsr98/Teste-Apple-/blob/feat/vn-motion-engine/src/advanced.js"
+        },
+        {
+          "path": "src/math.mjs",
+          "url": "https://github.com/Joaovsr98/Teste-Apple-/blob/feat/vn-motion-engine/src/math.mjs"
+        },
+        {
+          "path": "src/performance.mjs",
+          "url": "https://github.com/Joaovsr98/Teste-Apple-/blob/feat/vn-motion-engine/src/performance.mjs"
+        }
+      ],
+      "demo": "#studio",
+      "performance": {
+        "estimate": "medium",
+        "measured": false,
+        "mobile": "test on target device; pause offscreen; reduced motion"
+      },
+      "approval": "experimental",
+      "parameters": {
+        "speed": [
+          0,
+          2
+        ],
+        "intensity": [
+          0.25,
+          2
+        ],
+        "accent": "#ad9bff",
+        "quality": [
+          "auto",
+          "low",
+          "high"
+        ]
+      },
+      "dependencies": [
+        "three@0.169.0"
+      ],
+      "integration": "Instantiate MotionEngine(canvas,{preset}); drive render and dispose. Include all listed module dependencies and GLTF files when applicable."
+    },
+    {
+      "id": "motion-terrain",
+      "name": "Terreno holográfico",
+      "group": "3d",
+      "preset": "terrain",
+      "technology": "Three.js / WebGL",
+      "description": "Malha ondulada em tempo real",
+      "tags": [
+        "terrain",
+        "3d",
+        "technology"
+      ],
+      "source": [
+        {
+          "path": "src/engine.js",
+          "url": "https://github.com/Joaovsr98/Teste-Apple-/blob/feat/vn-motion-engine/src/engine.js"
+        },
+        {
+          "path": "src/scenes.js",
+          "url": "https://github.com/Joaovsr98/Teste-Apple-/blob/feat/vn-motion-engine/src/scenes.js"
+        },
+        {
+          "path": "src/advanced.js",
+          "url": "https://github.com/Joaovsr98/Teste-Apple-/blob/feat/vn-motion-engine/src/advanced.js"
+        },
+        {
+          "path": "src/math.mjs",
+          "url": "https://github.com/Joaovsr98/Teste-Apple-/blob/feat/vn-motion-engine/src/math.mjs"
+        },
+        {
+          "path": "src/performance.mjs",
+          "url": "https://github.com/Joaovsr98/Teste-Apple-/blob/feat/vn-motion-engine/src/performance.mjs"
+        }
+      ],
+      "demo": "#studio",
+      "performance": {
+        "estimate": "medium",
+        "measured": false,
+        "mobile": "test on target device; pause offscreen; reduced motion"
+      },
+      "approval": "experimental",
+      "parameters": {
+        "speed": [
+          0,
+          2
+        ],
+        "intensity": [
+          0.25,
+          2
+        ],
+        "accent": "#ad9bff",
+        "quality": [
+          "auto",
+          "low",
+          "high"
+        ]
+      },
+      "dependencies": [
+        "three@0.169.0"
+      ],
+      "integration": "Instantiate MotionEngine(canvas,{preset}); drive render and dispose. Include all listed module dependencies and GLTF files when applicable."
+    },
+    {
+      "id": "motion-shader",
+      "name": "Aurora líquida",
+      "group": "3d",
+      "preset": "shader",
+      "technology": "Three.js / WebGL",
+      "description": "Ondas deformadas na GPU",
+      "tags": [
+        "shader",
+        "light",
+        "hero"
+      ],
+      "source": [
+        {
+          "path": "src/engine.js",
+          "url": "https://github.com/Joaovsr98/Teste-Apple-/blob/feat/vn-motion-engine/src/engine.js"
+        },
+        {
+          "path": "src/scenes.js",
+          "url": "https://github.com/Joaovsr98/Teste-Apple-/blob/feat/vn-motion-engine/src/scenes.js"
+        },
+        {
+          "path": "src/advanced.js",
+          "url": "https://github.com/Joaovsr98/Teste-Apple-/blob/feat/vn-motion-engine/src/advanced.js"
+        },
+        {
+          "path": "src/math.mjs",
+          "url": "https://github.com/Joaovsr98/Teste-Apple-/blob/feat/vn-motion-engine/src/math.mjs"
+        },
+        {
+          "path": "src/performance.mjs",
+          "url": "https://github.com/Joaovsr98/Teste-Apple-/blob/feat/vn-motion-engine/src/performance.mjs"
+        }
+      ],
+      "demo": "#studio",
+      "performance": {
+        "estimate": "medium",
+        "measured": false,
+        "mobile": "test on target device; pause offscreen; reduced motion"
+      },
+      "approval": "experimental",
+      "parameters": {
+        "speed": [
+          0,
+          2
+        ],
+        "intensity": [
+          0.25,
+          2
+        ],
+        "accent": "#ad9bff",
+        "quality": [
+          "auto",
+          "low",
+          "high"
+        ]
+      },
+      "dependencies": [
+        "three@0.169.0"
+      ],
+      "integration": "Instantiate MotionEngine(canvas,{preset}); drive render and dispose. Include all listed module dependencies and GLTF files when applicable."
+    },
+    {
+      "id": "motion-model",
+      "name": "Prisma GLTF",
+      "group": "3d",
+      "preset": "model",
+      "technology": "Three.js / WebGL",
+      "description": "Modelo original em rotação",
+      "tags": [
+        "model",
+        "product",
+        "3d"
+      ],
+      "source": [
+        {
+          "path": "src/engine.js",
+          "url": "https://github.com/Joaovsr98/Teste-Apple-/blob/feat/vn-motion-engine/src/engine.js"
+        },
+        {
+          "path": "src/scenes.js",
+          "url": "https://github.com/Joaovsr98/Teste-Apple-/blob/feat/vn-motion-engine/src/scenes.js"
+        },
+        {
+          "path": "src/advanced.js",
+          "url": "https://github.com/Joaovsr98/Teste-Apple-/blob/feat/vn-motion-engine/src/advanced.js"
+        },
+        {
+          "path": "src/math.mjs",
+          "url": "https://github.com/Joaovsr98/Teste-Apple-/blob/feat/vn-motion-engine/src/math.mjs"
+        },
+        {
+          "path": "src/performance.mjs",
+          "url": "https://github.com/Joaovsr98/Teste-Apple-/blob/feat/vn-motion-engine/src/performance.mjs"
+        },
+        {
+          "path": "public/models/prism.gltf",
+          "url": "https://github.com/Joaovsr98/Teste-Apple-/blob/feat/vn-motion-engine/public/models/prism.gltf"
+        },
+        {
+          "path": "public/models/prism.bin",
+          "url": "https://github.com/Joaovsr98/Teste-Apple-/blob/feat/vn-motion-engine/public/models/prism.bin"
+        }
+      ],
+      "demo": "#studio",
+      "performance": {
+        "estimate": "medium",
+        "measured": false,
+        "mobile": "test on target device; pause offscreen; reduced motion"
+      },
+      "approval": "experimental",
+      "parameters": {
+        "speed": [
+          0,
+          2
+        ],
+        "intensity": [
+          0.25,
+          2
+        ],
+        "accent": "#ad9bff",
+        "quality": [
+          "auto",
+          "low",
+          "high"
+        ]
+      },
+      "dependencies": [
+        "three@0.169.0"
+      ],
+      "integration": "Instantiate MotionEngine(canvas,{preset}); drive render and dispose. Include all listed module dependencies and GLTF files when applicable."
+    },
+    {
+      "id": "motion-photo",
+      "name": "Foto e vídeo cinematográficos",
+      "group": "3d",
+      "preset": "photo",
+      "technology": "Three.js / WebGL",
+      "description": "Zoom, pulsação, profundidade e revelação; enquadramento",
+      "tags": [
+        "photo",
+        "video",
+        "cinematic",
+        "hero"
+      ],
+      "source": [
+        {
+          "path": "src/engine.js",
+          "url": "https://github.com/Joaovsr98/Teste-Apple-/blob/feat/vn-motion-engine/src/engine.js"
+        },
+        {
+          "path": "src/scenes.js",
+          "url": "https://github.com/Joaovsr98/Teste-Apple-/blob/feat/vn-motion-engine/src/scenes.js"
+        },
+        {
+          "path": "src/advanced.js",
+          "url": "https://github.com/Joaovsr98/Teste-Apple-/blob/feat/vn-motion-engine/src/advanced.js"
+        },
+        {
+          "path": "src/math.mjs",
+          "url": "https://github.com/Joaovsr98/Teste-Apple-/blob/feat/vn-motion-engine/src/math.mjs"
+        },
+        {
+          "path": "src/performance.mjs",
+          "url": "https://github.com/Joaovsr98/Teste-Apple-/blob/feat/vn-motion-engine/src/performance.mjs"
+        }
+      ],
+      "demo": "#studio",
+      "performance": {
+        "estimate": "medium",
+        "measured": false,
+        "mobile": "test on target device; pause offscreen; reduced motion"
+      },
+      "approval": "orientation confirmed on iPhone; other behavior pending",
+      "parameters": {
+        "speed": [
+          0,
+          2
+        ],
+        "intensity": [
+          0.25,
+          2
+        ],
+        "accent": "#ad9bff",
+        "quality": [
+          "auto",
+          "low",
+          "high"
+        ],
+        "media": {
+          "zoom": [
+            0.5,
+            2.5
+          ],
+          "x": [
+            -1,
+            1
+          ],
+          "y": [
+            -1,
+            1
+          ],
+          "motion": [
+            "static",
+            "cinema",
+            "pulse",
+            "depth",
+            "reveal"
+          ],
+          "fit": [
+            "contain",
+            "cover"
+          ]
+        }
+      },
+      "dependencies": [
+        "three@0.169.0"
+      ],
+      "integration": "Instantiate MotionEngine(canvas,{preset}); drive render and dispose. Include all listed module dependencies and GLTF files when applicable."
+    },
+    {
+      "id": "motion-ui-wave",
+      "name": "Onda paramétrica",
+      "group": "ui",
+      "preset": "wave",
+      "technology": "SVG",
+      "description": "Linhas ondulantes",
+      "tags": [
+        "ui",
+        "wave",
+        "lightweight"
+      ],
+      "source": [
+        {
+          "path": "src/ui.js",
+          "url": "https://github.com/Joaovsr98/Teste-Apple-/blob/feat/vn-motion-engine/src/ui.js"
+        },
+        {
+          "path": "src/ui-math.mjs",
+          "url": "https://github.com/Joaovsr98/Teste-Apple-/blob/feat/vn-motion-engine/src/ui-math.mjs"
+        },
+        {
+          "path": "src/ui.css",
+          "url": "https://github.com/Joaovsr98/Teste-Apple-/blob/feat/vn-motion-engine/src/ui.css"
+        }
+      ],
+      "demo": "#ui-studio",
+      "performance": {
+        "estimate": "low",
+        "measured": false,
+        "mobile": "test on target device; pause offscreen; reduced motion"
+      },
+      "approval": "experimental",
+      "parameters": {
+        "speed": [
+          0,
+          2
+        ],
+        "intensity": [
+          0.25,
+          2
+        ],
+        "accent": "#70e6ff",
+        "progress": [
+          0,
+          1
+        ],
+        "autoplay": true
+      },
+      "dependencies": [],
+      "integration": "mountEffect(host,{preset,...options}); include ui.css and dispose on unmount."
+    },
+    {
+      "id": "motion-ui-field",
+      "name": "Campo interativo",
+      "group": "ui",
+      "preset": "field",
+      "technology": "Canvas 2D",
+      "description": "Pontos reagem ao ponteiro",
+      "tags": [
+        "ui",
+        "field",
+        "lightweight"
+      ],
+      "source": [
+        {
+          "path": "src/ui.js",
+          "url": "https://github.com/Joaovsr98/Teste-Apple-/blob/feat/vn-motion-engine/src/ui.js"
+        },
+        {
+          "path": "src/ui-math.mjs",
+          "url": "https://github.com/Joaovsr98/Teste-Apple-/blob/feat/vn-motion-engine/src/ui-math.mjs"
+        },
+        {
+          "path": "src/ui.css",
+          "url": "https://github.com/Joaovsr98/Teste-Apple-/blob/feat/vn-motion-engine/src/ui.css"
+        }
+      ],
+      "demo": "#ui-studio",
+      "performance": {
+        "estimate": "low",
+        "measured": false,
+        "mobile": "test on target device; pause offscreen; reduced motion"
+      },
+      "approval": "experimental",
+      "parameters": {
+        "speed": [
+          0,
+          2
+        ],
+        "intensity": [
+          0.25,
+          2
+        ],
+        "accent": "#70e6ff",
+        "progress": [
+          0,
+          1
+        ],
+        "autoplay": true
+      },
+      "dependencies": [],
+      "integration": "mountEffect(host,{preset,...options}); include ui.css and dispose on unmount."
+    },
+    {
+      "id": "motion-ui-draw",
+      "name": "Desenho progressivo",
+      "group": "ui",
+      "preset": "draw",
+      "technology": "SVG",
+      "description": "Traçado de SVG",
+      "tags": [
+        "ui",
+        "draw",
+        "lightweight"
+      ],
+      "source": [
+        {
+          "path": "src/ui.js",
+          "url": "https://github.com/Joaovsr98/Teste-Apple-/blob/feat/vn-motion-engine/src/ui.js"
+        },
+        {
+          "path": "src/ui-math.mjs",
+          "url": "https://github.com/Joaovsr98/Teste-Apple-/blob/feat/vn-motion-engine/src/ui-math.mjs"
+        },
+        {
+          "path": "src/ui.css",
+          "url": "https://github.com/Joaovsr98/Teste-Apple-/blob/feat/vn-motion-engine/src/ui.css"
+        }
+      ],
+      "demo": "#ui-studio",
+      "performance": {
+        "estimate": "low",
+        "measured": false,
+        "mobile": "test on target device; pause offscreen; reduced motion"
+      },
+      "approval": "experimental",
+      "parameters": {
+        "speed": [
+          0,
+          2
+        ],
+        "intensity": [
+          0.25,
+          2
+        ],
+        "accent": "#70e6ff",
+        "progress": [
+          0,
+          1
+        ],
+        "autoplay": true
+      },
+      "dependencies": [],
+      "integration": "mountEffect(host,{preset,...options}); include ui.css and dispose on unmount."
+    },
+    {
+      "id": "motion-ui-morph",
+      "name": "Transformação geométrica",
+      "group": "ui",
+      "preset": "morph",
+      "technology": "SVG",
+      "description": "Círculo em polígono",
+      "tags": [
+        "ui",
+        "morph",
+        "lightweight"
+      ],
+      "source": [
+        {
+          "path": "src/ui.js",
+          "url": "https://github.com/Joaovsr98/Teste-Apple-/blob/feat/vn-motion-engine/src/ui.js"
+        },
+        {
+          "path": "src/ui-math.mjs",
+          "url": "https://github.com/Joaovsr98/Teste-Apple-/blob/feat/vn-motion-engine/src/ui-math.mjs"
+        },
+        {
+          "path": "src/ui.css",
+          "url": "https://github.com/Joaovsr98/Teste-Apple-/blob/feat/vn-motion-engine/src/ui.css"
+        }
+      ],
+      "demo": "#ui-studio",
+      "performance": {
+        "estimate": "low",
+        "measured": false,
+        "mobile": "test on target device; pause offscreen; reduced motion"
+      },
+      "approval": "experimental",
+      "parameters": {
+        "speed": [
+          0,
+          2
+        ],
+        "intensity": [
+          0.25,
+          2
+        ],
+        "accent": "#70e6ff",
+        "progress": [
+          0,
+          1
+        ],
+        "autoplay": true
+      },
+      "dependencies": [],
+      "integration": "mountEffect(host,{preset,...options}); include ui.css and dispose on unmount."
+    },
+    {
+      "id": "motion-ui-glass",
+      "name": "Vidro em profundidade",
+      "group": "ui",
+      "preset": "glass",
+      "technology": "CSS",
+      "description": "Cartão inclina com ponteiro",
+      "tags": [
+        "ui",
+        "glass",
+        "lightweight"
+      ],
+      "source": [
+        {
+          "path": "src/ui.js",
+          "url": "https://github.com/Joaovsr98/Teste-Apple-/blob/feat/vn-motion-engine/src/ui.js"
+        },
+        {
+          "path": "src/ui-math.mjs",
+          "url": "https://github.com/Joaovsr98/Teste-Apple-/blob/feat/vn-motion-engine/src/ui-math.mjs"
+        },
+        {
+          "path": "src/ui.css",
+          "url": "https://github.com/Joaovsr98/Teste-Apple-/blob/feat/vn-motion-engine/src/ui.css"
+        }
+      ],
+      "demo": "#ui-studio",
+      "performance": {
+        "estimate": "low",
+        "measured": false,
+        "mobile": "test on target device; pause offscreen; reduced motion"
+      },
+      "approval": "experimental",
+      "parameters": {
+        "speed": [
+          0,
+          2
+        ],
+        "intensity": [
+          0.25,
+          2
+        ],
+        "accent": "#70e6ff",
+        "progress": [
+          0,
+          1
+        ],
+        "autoplay": true
+      },
+      "dependencies": [],
+      "integration": "mountEffect(host,{preset,...options}); include ui.css and dispose on unmount."
+    },
+    {
+      "id": "motion-ui-snap",
+      "name": "Galeria com encaixe",
+      "group": "ui",
+      "preset": "snap",
+      "technology": "CSS",
+      "description": "Carrossel horizontal",
+      "tags": [
+        "ui",
+        "snap",
+        "lightweight"
+      ],
+      "source": [
+        {
+          "path": "src/ui.js",
+          "url": "https://github.com/Joaovsr98/Teste-Apple-/blob/feat/vn-motion-engine/src/ui.js"
+        },
+        {
+          "path": "src/ui-math.mjs",
+          "url": "https://github.com/Joaovsr98/Teste-Apple-/blob/feat/vn-motion-engine/src/ui-math.mjs"
+        },
+        {
+          "path": "src/ui.css",
+          "url": "https://github.com/Joaovsr98/Teste-Apple-/blob/feat/vn-motion-engine/src/ui.css"
+        }
+      ],
+      "demo": "#ui-studio",
+      "performance": {
+        "estimate": "low",
+        "measured": false,
+        "mobile": "test on target device; pause offscreen; reduced motion"
+      },
+      "approval": "experimental",
+      "parameters": {
+        "speed": [
+          0,
+          2
+        ],
+        "intensity": [
+          0.25,
+          2
+        ],
+        "accent": "#70e6ff",
+        "progress": [
+          0,
+          1
+        ],
+        "autoplay": true
+      },
+      "dependencies": [],
+      "integration": "mountEffect(host,{preset,...options}); include ui.css and dispose on unmount."
+    },
+    {
+      "id": "motion-ui-type",
+      "name": "Tipografia cinética",
+      "group": "ui",
+      "preset": "type",
+      "technology": "CSS",
+      "description": "Texto em movimento",
+      "tags": [
+        "ui",
+        "type",
+        "lightweight"
+      ],
+      "source": [
+        {
+          "path": "src/ui.js",
+          "url": "https://github.com/Joaovsr98/Teste-Apple-/blob/feat/vn-motion-engine/src/ui.js"
+        },
+        {
+          "path": "src/ui-math.mjs",
+          "url": "https://github.com/Joaovsr98/Teste-Apple-/blob/feat/vn-motion-engine/src/ui-math.mjs"
+        },
+        {
+          "path": "src/ui.css",
+          "url": "https://github.com/Joaovsr98/Teste-Apple-/blob/feat/vn-motion-engine/src/ui.css"
+        }
+      ],
+      "demo": "#ui-studio",
+      "performance": {
+        "estimate": "low",
+        "measured": false,
+        "mobile": "test on target device; pause offscreen; reduced motion"
+      },
+      "approval": "experimental",
+      "parameters": {
+        "speed": [
+          0,
+          2
+        ],
+        "intensity": [
+          0.25,
+          2
+        ],
+        "accent": "#70e6ff",
+        "progress": [
+          0,
+          1
+        ],
+        "autoplay": true
+      },
+      "dependencies": [],
+      "integration": "mountEffect(host,{preset,...options}); include ui.css and dispose on unmount."
+    },
+    {
+      "id": "motion-ui-button",
+      "name": "Botão magnético",
+      "group": "ui",
+      "preset": "button",
+      "technology": "CSS",
+      "description": "Botão acompanha ponteiro",
+      "tags": [
+        "ui",
+        "button",
+        "lightweight"
+      ],
+      "source": [
+        {
+          "path": "src/ui.js",
+          "url": "https://github.com/Joaovsr98/Teste-Apple-/blob/feat/vn-motion-engine/src/ui.js"
+        },
+        {
+          "path": "src/ui-math.mjs",
+          "url": "https://github.com/Joaovsr98/Teste-Apple-/blob/feat/vn-motion-engine/src/ui-math.mjs"
+        },
+        {
+          "path": "src/ui.css",
+          "url": "https://github.com/Joaovsr98/Teste-Apple-/blob/feat/vn-motion-engine/src/ui.css"
+        }
+      ],
+      "demo": "#ui-studio",
+      "performance": {
+        "estimate": "low",
+        "measured": false,
+        "mobile": "test on target device; pause offscreen; reduced motion"
+      },
+      "approval": "experimental",
+      "parameters": {
+        "speed": [
+          0,
+          2
+        ],
+        "intensity": [
+          0.25,
+          2
+        ],
+        "accent": "#70e6ff",
+        "progress": [
+          0,
+          1
+        ],
+        "autoplay": true
+      },
+      "dependencies": [],
+      "integration": "mountEffect(host,{preset,...options}); include ui.css and dispose on unmount."
+    },
+    {
+      "id": "motion-kart-chase",
+      "name": "Kart Chase",
+      "group": "cinematic",
+      "preset": "kart",
+      "technology": "Native WebGL",
+      "description": "Três karts em circuito, câmera traseira/aérea/frontal",
+      "tags": [
+        "vehicle",
+        "sports",
+        "speed",
+        "scroll",
+        "cinematic"
+      ],
+      "source": [
+        {
+          "path": "public/motion/cinematic.js",
+          "url": "https://github.com/Joaovsr98/Teste-Apple-/blob/feat/vn-motion-engine/public/motion/cinematic.js"
+        }
+      ],
+      "demo": "#cinematic-studio",
+      "performance": {
+        "estimate": "medium",
+        "measured": false,
+        "mobile": "test on target device; pause offscreen; reduced motion"
+      },
+      "approval": "earlier VN Racing prototype liked by owner; this adaptation pending",
+      "parameters": {
+        "speed": [
+          0,
+          2
+        ],
+        "intensity": [
+          0.25,
+          2
+        ],
+        "color": "#315577",
+        "autoplay": true,
+        "progress": [
+          0,
+          1
+        ]
+      },
+      "dependencies": [],
+      "integration": "mountCinematic(canvas,{preset,...options}); setProgress(0..1); dispose on unmount."
+    },
+    {
+      "id": "motion-truck-logistics",
+      "name": "Truck Logistics",
+      "group": "cinematic",
+      "preset": "truck",
+      "technology": "Native WebGL",
+      "description": "Carreta em estrada montanhosa com câmera cinematográfica",
+      "tags": [
+        "vehicle",
+        "logistics",
+        "road",
+        "scroll",
+        "cinematic"
+      ],
+      "source": [
+        {
+          "path": "public/motion/cinematic.js",
+          "url": "https://github.com/Joaovsr98/Teste-Apple-/blob/feat/vn-motion-engine/public/motion/cinematic.js"
+        }
+      ],
+      "demo": "#cinematic-studio",
+      "performance": {
+        "estimate": "medium",
+        "measured": false,
+        "mobile": "test on target device; pause offscreen; reduced motion"
+      },
+      "approval": "preview pending",
+      "parameters": {
+        "speed": [
+          0,
+          2
+        ],
+        "intensity": [
+          0.25,
+          2
+        ],
+        "color": "#315577",
+        "autoplay": true,
+        "progress": [
+          0,
+          1
+        ]
+      },
+      "dependencies": [],
+      "integration": "mountCinematic(canvas,{preset,...options}); setProgress(0..1); dispose on unmount."
+    },
+    {
+      "id": "motion-globe-route",
+      "name": "Globe Routes",
+      "group": "cinematic",
+      "preset": "globe",
+      "technology": "Native WebGL",
+      "description": "Globo esquemático com conexões entre pontos sul-americanos",
+      "tags": [
+        "logistics",
+        "routes",
+        "globe",
+        "scroll",
+        "cinematic"
+      ],
+      "source": [
+        {
+          "path": "public/motion/cinematic.js",
+          "url": "https://github.com/Joaovsr98/Teste-Apple-/blob/feat/vn-motion-engine/public/motion/cinematic.js"
+        }
+      ],
+      "demo": "#cinematic-studio",
+      "performance": {
+        "estimate": "medium",
+        "measured": false,
+        "mobile": "test on target device; pause offscreen; reduced motion"
+      },
+      "approval": "experimental",
+      "parameters": {
+        "speed": [
+          0,
+          2
+        ],
+        "intensity": [
+          0.25,
+          2
+        ],
+        "color": "#315577",
+        "autoplay": true,
+        "progress": [
+          0,
+          1
+        ]
+      },
+      "dependencies": [],
+      "integration": "mountCinematic(canvas,{preset,...options}); setProgress(0..1); dispose on unmount."
+    }
+  ]
+}

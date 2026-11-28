@@ -1,0 +1,13 @@
+# VN Motion integration
+## Cinematic: kart, truck, globe
+Copy public/motion/cinematic.js as a local ES module (no dependencies). Import mountCinematic; call mountCinematic(canvas,{preset:"truck",color:"#315577",autoplay:true}). Feed setProgress(number 0..1) from native scroll or manual slider. Call setPaused(true) for pause; dispose on cleanup. Catch initialization errors and show a static image. On motion-fallback hide canvas; on motion-restored restore it. Geometry is conceptual, not an exact fleet or map.
+## UI
+Copy src/ui.js, src/ui-math.mjs, src/ui.css. Import CSS locally; mountEffect(host,{preset:"button",accent:"#70e6ff"}); configure and dispose. No dependency.
+## Three
+Copy engine.js, scenes.js, advanced.js, math.mjs, performance.mjs, engine.d.ts; install three@0.169.0. Model also needs public/models/prism.gltf and prism.bin at /models. Call new MotionEngine(canvas,{preset:"photo",media:{motion:"pulse"}}), setPhoto(source), render(dt), dispose. See existing studio for scroll/GSAP and media import. No private media included in export.
+## Example prompts
+- Consulte public/catalog.json do VN Motion. Aplique motion-kart-chase na abertura de um site de corrida, preserve a marca e use fallback estático.
+- Use motion-truck-logistics na seção de travessia de uma transportadora. Adapte cor e câmera, sem alterar o conteúdo.
+- Use motion-ui-draw para desenhar um logo SVG; mantenha navegação e acessibilidade.
+## Status
+All performance labels are estimates, not device benchmarks. Test Safari, Chrome and reduced motion; validate exported artifacts. Do not treat a build as visual approval.

@@ -1,0 +1,7 @@
+import test from "node:test";import assert from "node:assert/strict";import fs from "node:fs";import {CINEMATIC_PRESETS,options,geometry,path} from "../public/motion/cinematic.js";
+const c=JSON.parse(fs.readFileSync(new URL("../public/catalog.json",import.meta.url)));
+test("catalog 17 unique effects",()=>{assert.equal(c.effects.length,17);assert.equal(new Set(c.effects.map(e=>e.id)).size,17)});
+test("catalog sources exist and metadata complete",()=>{for(const e of c.effects){assert.ok(e.tags.length&&e.description&&e.integration&&e.parameters);assert.equal(e.performance.measured,false);for(const s of e.source)assert.ok(fs.existsSync(new URL("../"+s.path,import.meta.url)),s.path)}});
+test("cinematic options bounded",()=>{assert.deepEqual(options({preset:"bad",speed:8,intensity:0,color:"bad"}),{preset:"truck",speed:2,intensity:.25,color:null,autoplay:true})});
+test("three cinematic meshes are finite and nonempty",()=>{for(const p of CINEMATIC_PRESETS){const g=geometry(p);assert.ok(g.length>1000&&g.length%18===0);assert.ok(g.every(Number.isFinite));assert.ok(path(1,p).every(Number.isFinite))}});
+test("agent public endpoints present",()=>{for(const f of ["catalog.json","animations.json","llms.txt","AGENTS.md","integration.md"])assert.ok(fs.existsSync(new URL("../public/"+f,import.meta.url)))});

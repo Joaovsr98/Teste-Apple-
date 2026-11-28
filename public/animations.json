@@ -1,0 +1,500 @@
+[
+  {
+    "id": "motion-orbit",
+    "name": "Órbita metálica",
+    "group": "3d",
+    "preset": "orbit",
+    "tags": [
+      "hero",
+      "3d",
+      "technology"
+    ],
+    "approval": "experimental",
+    "demo": "#studio",
+    "source": [
+      {
+        "path": "src/engine.js",
+        "url": "https://github.com/Joaovsr98/Teste-Apple-/blob/feat/vn-motion-engine/src/engine.js"
+      },
+      {
+        "path": "src/scenes.js",
+        "url": "https://github.com/Joaovsr98/Teste-Apple-/blob/feat/vn-motion-engine/src/scenes.js"
+      },
+      {
+        "path": "src/advanced.js",
+        "url": "https://github.com/Joaovsr98/Teste-Apple-/blob/feat/vn-motion-engine/src/advanced.js"
+      },
+      {
+        "path": "src/math.mjs",
+        "url": "https://github.com/Joaovsr98/Teste-Apple-/blob/feat/vn-motion-engine/src/math.mjs"
+      },
+      {
+        "path": "src/performance.mjs",
+        "url": "https://github.com/Joaovsr98/Teste-Apple-/blob/feat/vn-motion-engine/src/performance.mjs"
+      }
+    ]
+  },
+  {
+    "id": "motion-particles",
+    "name": "Nebulosa",
+    "group": "3d",
+    "preset": "particles",
+    "tags": [
+      "particles",
+      "3d",
+      "technology"
+    ],
+    "approval": "experimental",
+    "demo": "#studio",
+    "source": [
+      {
+        "path": "src/engine.js",
+        "url": "https://github.com/Joaovsr98/Teste-Apple-/blob/feat/vn-motion-engine/src/engine.js"
+      },
+      {
+        "path": "src/scenes.js",
+        "url": "https://github.com/Joaovsr98/Teste-Apple-/blob/feat/vn-motion-engine/src/scenes.js"
+      },
+      {
+        "path": "src/advanced.js",
+        "url": "https://github.com/Joaovsr98/Teste-Apple-/blob/feat/vn-motion-engine/src/advanced.js"
+      },
+      {
+        "path": "src/math.mjs",
+        "url": "https://github.com/Joaovsr98/Teste-Apple-/blob/feat/vn-motion-engine/src/math.mjs"
+      },
+      {
+        "path": "src/performance.mjs",
+        "url": "https://github.com/Joaovsr98/Teste-Apple-/blob/feat/vn-motion-engine/src/performance.mjs"
+      }
+    ]
+  },
+  {
+    "id": "motion-terrain",
+    "name": "Terreno holográfico",
+    "group": "3d",
+    "preset": "terrain",
+    "tags": [
+      "terrain",
+      "3d",
+      "technology"
+    ],
+    "approval": "experimental",
+    "demo": "#studio",
+    "source": [
+      {
+        "path": "src/engine.js",
+        "url": "https://github.com/Joaovsr98/Teste-Apple-/blob/feat/vn-motion-engine/src/engine.js"
+      },
+      {
+        "path": "src/scenes.js",
+        "url": "https://github.com/Joaovsr98/Teste-Apple-/blob/feat/vn-motion-engine/src/scenes.js"
+      },
+      {
+        "path": "src/advanced.js",
+        "url": "https://github.com/Joaovsr98/Teste-Apple-/blob/feat/vn-motion-engine/src/advanced.js"
+      },
+      {
+        "path": "src/math.mjs",
+        "url": "https://github.com/Joaovsr98/Teste-Apple-/blob/feat/vn-motion-engine/src/math.mjs"
+      },
+      {
+        "path": "src/performance.mjs",
+        "url": "https://github.com/Joaovsr98/Teste-Apple-/blob/feat/vn-motion-engine/src/performance.mjs"
+      }
+    ]
+  },
+  {
+    "id": "motion-shader",
+    "name": "Aurora líquida",
+    "group": "3d",
+    "preset": "shader",
+    "tags": [
+      "shader",
+      "light",
+      "hero"
+    ],
+    "approval": "experimental",
+    "demo": "#studio",
+    "source": [
+      {
+        "path": "src/engine.js",
+        "url": "https://github.com/Joaovsr98/Teste-Apple-/blob/feat/vn-motion-engine/src/engine.js"
+      },
+      {
+        "path": "src/scenes.js",
+        "url": "https://github.com/Joaovsr98/Teste-Apple-/blob/feat/vn-motion-engine/src/scenes.js"
+      },
+      {
+        "path": "src/advanced.js",
+        "url": "https://github.com/Joaovsr98/Teste-Apple-/blob/feat/vn-motion-engine/src/advanced.js"
+      },
+      {
+        "path": "src/math.mjs",
+        "url": "https://github.com/Joaovsr98/Teste-Apple-/blob/feat/vn-motion-engine/src/math.mjs"
+      },
+      {
+        "path": "src/performance.mjs",
+        "url": "https://github.com/Joaovsr98/Teste-Apple-/blob/feat/vn-motion-engine/src/performance.mjs"
+      }
+    ]
+  },
+  {
+    "id": "motion-model",
+    "name": "Prisma GLTF",
+    "group": "3d",
+    "preset": "model",
+    "tags": [
+      "model",
+      "product",
+      "3d"
+    ],
+    "approval": "experimental",
+    "demo": "#studio",
+    "source": [
+      {
+        "path": "src/engine.js",
+        "url": "https://github.com/Joaovsr98/Teste-Apple-/blob/feat/vn-motion-engine/src/engine.js"
+      },
+      {
+        "path": "src/scenes.js",
+        "url": "https://github.com/Joaovsr98/Teste-Apple-/blob/feat/vn-motion-engine/src/scenes.js"
+      },
+      {
+        "path": "src/advanced.js",
+        "url": "https://github.com/Joaovsr98/Teste-Apple-/blob/feat/vn-motion-engine/src/advanced.js"
+      },
+      {
+        "path": "src/math.mjs",
+        "url": "https://github.com/Joaovsr98/Teste-Apple-/blob/feat/vn-motion-engine/src/math.mjs"
+      },
+      {
+        "path": "src/performance.mjs",
+        "url": "https://github.com/Joaovsr98/Teste-Apple-/blob/feat/vn-motion-engine/src/performance.mjs"
+      },
+      {
+        "path": "public/models/prism.gltf",
+        "url": "https://github.com/Joaovsr98/Teste-Apple-/blob/feat/vn-motion-engine/public/models/prism.gltf"
+      },
+      {
+        "path": "public/models/prism.bin",
+        "url": "https://github.com/Joaovsr98/Teste-Apple-/blob/feat/vn-motion-engine/public/models/prism.bin"
+      }
+    ]
+  },
+  {
+    "id": "motion-photo",
+    "name": "Foto e vídeo cinematográficos",
+    "group": "3d",
+    "preset": "photo",
+    "tags": [
+      "photo",
+      "video",
+      "cinematic",
+      "hero"
+    ],
+    "approval": "orientation confirmed on iPhone; other behavior pending",
+    "demo": "#studio",
+    "source": [
+      {
+        "path": "src/engine.js",
+        "url": "https://github.com/Joaovsr98/Teste-Apple-/blob/feat/vn-motion-engine/src/engine.js"
+      },
+      {
+        "path": "src/scenes.js",
+        "url": "https://github.com/Joaovsr98/Teste-Apple-/blob/feat/vn-motion-engine/src/scenes.js"
+      },
+      {
+        "path": "src/advanced.js",
+        "url": "https://github.com/Joaovsr98/Teste-Apple-/blob/feat/vn-motion-engine/src/advanced.js"
+      },
+      {
+        "path": "src/math.mjs",
+        "url": "https://github.com/Joaovsr98/Teste-Apple-/blob/feat/vn-motion-engine/src/math.mjs"
+      },
+      {
+        "path": "src/performance.mjs",
+        "url": "https://github.com/Joaovsr98/Teste-Apple-/blob/feat/vn-motion-engine/src/performance.mjs"
+      }
+    ]
+  },
+  {
+    "id": "motion-ui-wave",
+    "name": "Onda paramétrica",
+    "group": "ui",
+    "preset": "wave",
+    "tags": [
+      "ui",
+      "wave",
+      "lightweight"
+    ],
+    "approval": "experimental",
+    "demo": "#ui-studio",
+    "source": [
+      {
+        "path": "src/ui.js",
+        "url": "https://github.com/Joaovsr98/Teste-Apple-/blob/feat/vn-motion-engine/src/ui.js"
+      },
+      {
+        "path": "src/ui-math.mjs",
+        "url": "https://github.com/Joaovsr98/Teste-Apple-/blob/feat/vn-motion-engine/src/ui-math.mjs"
+      },
+      {
+        "path": "src/ui.css",
+        "url": "https://github.com/Joaovsr98/Teste-Apple-/blob/feat/vn-motion-engine/src/ui.css"
+      }
+    ]
+  },
+  {
+    "id": "motion-ui-field",
+    "name": "Campo interativo",
+    "group": "ui",
+    "preset": "field",
+    "tags": [
+      "ui",
+      "field",
+      "lightweight"
+    ],
+    "approval": "experimental",
+    "demo": "#ui-studio",
+    "source": [
+      {
+        "path": "src/ui.js",
+        "url": "https://github.com/Joaovsr98/Teste-Apple-/blob/feat/vn-motion-engine/src/ui.js"
+      },
+      {
+        "path": "src/ui-math.mjs",
+        "url": "https://github.com/Joaovsr98/Teste-Apple-/blob/feat/vn-motion-engine/src/ui-math.mjs"
+      },
+      {
+        "path": "src/ui.css",
+        "url": "https://github.com/Joaovsr98/Teste-Apple-/blob/feat/vn-motion-engine/src/ui.css"
+      }
+    ]
+  },
+  {
+    "id": "motion-ui-draw",
+    "name": "Desenho progressivo",
+    "group": "ui",
+    "preset": "draw",
+    "tags": [
+      "ui",
+      "draw",
+      "lightweight"
+    ],
+    "approval": "experimental",
+    "demo": "#ui-studio",
+    "source": [
+      {
+        "path": "src/ui.js",
+        "url": "https://github.com/Joaovsr98/Teste-Apple-/blob/feat/vn-motion-engine/src/ui.js"
+      },
+      {
+        "path": "src/ui-math.mjs",
+        "url": "https://github.com/Joaovsr98/Teste-Apple-/blob/feat/vn-motion-engine/src/ui-math.mjs"
+      },
+      {
+        "path": "src/ui.css",
+        "url": "https://github.com/Joaovsr98/Teste-Apple-/blob/feat/vn-motion-engine/src/ui.css"
+      }
+    ]
+  },
+  {
+    "id": "motion-ui-morph",
+    "name": "Transformação geométrica",
+    "group": "ui",
+    "preset": "morph",
+    "tags": [
+      "ui",
+      "morph",
+      "lightweight"
+    ],
+    "approval": "experimental",
+    "demo": "#ui-studio",
+    "source": [
+      {
+        "path": "src/ui.js",
+        "url": "https://github.com/Joaovsr98/Teste-Apple-/blob/feat/vn-motion-engine/src/ui.js"
+      },
+      {
+        "path": "src/ui-math.mjs",
+        "url": "https://github.com/Joaovsr98/Teste-Apple-/blob/feat/vn-motion-engine/src/ui-math.mjs"
+      },
+      {
+        "path": "src/ui.css",
+        "url": "https://github.com/Joaovsr98/Teste-Apple-/blob/feat/vn-motion-engine/src/ui.css"
+      }
+    ]
+  },
+  {
+    "id": "motion-ui-glass",
+    "name": "Vidro em profundidade",
+    "group": "ui",
+    "preset": "glass",
+    "tags": [
+      "ui",
+      "glass",
+      "lightweight"
+    ],
+    "approval": "experimental",
+    "demo": "#ui-studio",
+    "source": [
+      {
+        "path": "src/ui.js",
+        "url": "https://github.com/Joaovsr98/Teste-Apple-/blob/feat/vn-motion-engine/src/ui.js"
+      },
+      {
+        "path": "src/ui-math.mjs",
+        "url": "https://github.com/Joaovsr98/Teste-Apple-/blob/feat/vn-motion-engine/src/ui-math.mjs"
+      },
+      {
+        "path": "src/ui.css",
+        "url": "https://github.com/Joaovsr98/Teste-Apple-/blob/feat/vn-motion-engine/src/ui.css"
+      }
+    ]
+  },
+  {
+    "id": "motion-ui-snap",
+    "name": "Galeria com encaixe",
+    "group": "ui",
+    "preset": "snap",
+    "tags": [
+      "ui",
+      "snap",
+      "lightweight"
+    ],
+    "approval": "experimental",
+    "demo": "#ui-studio",
+    "source": [
+      {
+        "path": "src/ui.js",
+        "url": "https://github.com/Joaovsr98/Teste-Apple-/blob/feat/vn-motion-engine/src/ui.js"
+      },
+      {
+        "path": "src/ui-math.mjs",
+        "url": "https://github.com/Joaovsr98/Teste-Apple-/blob/feat/vn-motion-engine/src/ui-math.mjs"
+      },
+      {
+        "path": "src/ui.css",
+        "url": "https://github.com/Joaovsr98/Teste-Apple-/blob/feat/vn-motion-engine/src/ui.css"
+      }
+    ]
+  },
+  {
+    "id": "motion-ui-type",
+    "name": "Tipografia cinética",
+    "group": "ui",
+    "preset": "type",
+    "tags": [
+      "ui",
+      "type",
+      "lightweight"
+    ],
+    "approval": "experimental",
+    "demo": "#ui-studio",
+    "source": [
+      {
+        "path": "src/ui.js",
+        "url": "https://github.com/Joaovsr98/Teste-Apple-/blob/feat/vn-motion-engine/src/ui.js"
+      },
+      {
+        "path": "src/ui-math.mjs",
+        "url": "https://github.com/Joaovsr98/Teste-Apple-/blob/feat/vn-motion-engine/src/ui-math.mjs"
+      },
+      {
+        "path": "src/ui.css",
+        "url": "https://github.com/Joaovsr98/Teste-Apple-/blob/feat/vn-motion-engine/src/ui.css"
+      }
+    ]
+  },
+  {
+    "id": "motion-ui-button",
+    "name": "Botão magnético",
+    "group": "ui",
+    "preset": "button",
+    "tags": [
+      "ui",
+      "button",
+      "lightweight"
+    ],
+    "approval": "experimental",
+    "demo": "#ui-studio",
+    "source": [
+      {
+        "path": "src/ui.js",
+        "url": "https://github.com/Joaovsr98/Teste-Apple-/blob/feat/vn-motion-engine/src/ui.js"
+      },
+      {
+        "path": "src/ui-math.mjs",
+        "url": "https://github.com/Joaovsr98/Teste-Apple-/blob/feat/vn-motion-engine/src/ui-math.mjs"
+      },
+      {
+        "path": "src/ui.css",
+        "url": "https://github.com/Joaovsr98/Teste-Apple-/blob/feat/vn-motion-engine/src/ui.css"
+      }
+    ]
+  },
+  {
+    "id": "motion-kart-chase",
+    "name": "Kart Chase",
+    "group": "cinematic",
+    "preset": "kart",
+    "tags": [
+      "vehicle",
+      "sports",
+      "speed",
+      "scroll",
+      "cinematic"
+    ],
+    "approval": "earlier VN Racing prototype liked by owner; this adaptation pending",
+    "demo": "#cinematic-studio",
+    "source": [
+      {
+        "path": "public/motion/cinematic.js",
+        "url": "https://github.com/Joaovsr98/Teste-Apple-/blob/feat/vn-motion-engine/public/motion/cinematic.js"
+      }
+    ]
+  },
+  {
+    "id": "motion-truck-logistics",
+    "name": "Truck Logistics",
+    "group": "cinematic",
+    "preset": "truck",
+    "tags": [
+      "vehicle",
+      "logistics",
+      "road",
+      "scroll",
+      "cinematic"
+    ],
+    "approval": "preview pending",
+    "demo": "#cinematic-studio",
+    "source": [
+      {
+        "path": "public/motion/cinematic.js",
+        "url": "https://github.com/Joaovsr98/Teste-Apple-/blob/feat/vn-motion-engine/public/motion/cinematic.js"
+      }
+    ]
+  },
+  {
+    "id": "motion-globe-route",
+    "name": "Globe Routes",
+    "group": "cinematic",
+    "preset": "globe",
+    "tags": [
+      "logistics",
+      "routes",
+      "globe",
+      "scroll",
+      "cinematic"
+    ],
+    "approval": "experimental",
+    "demo": "#cinematic-studio",
+    "source": [
+      {
+        "path": "public/motion/cinematic.js",
+        "url": "https://github.com/Joaovsr98/Teste-Apple-/blob/feat/vn-motion-engine/public/motion/cinematic.js"
+      }
+    ]
+  }
+]

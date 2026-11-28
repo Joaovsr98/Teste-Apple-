@@ -1,3 +1,6 @@
+# VN Motion 1.0 — AI-first motion library
+Read AGENTS.md, public/catalog.json, docs/INTEGRATION.md. 17 effects: six Three.js, eight UI and three cinematic native WebGL. Demo studio is secondary. Run npm install && npm run check. All new scenes are conceptual and require visual validation.
+
 # VN Motion Engine 0.7.0
 Núcleo experimental da VN Bueno Digital. Three.js, WebGL, GSAP/ScrollTrigger e Lenis. Node 22: npm install; npm run dev; npm run check (audit, testes, build).
 
