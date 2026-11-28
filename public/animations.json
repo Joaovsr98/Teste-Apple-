@@ -518,5 +518,27 @@
         "url": "https://github.com/Joaovsr98/Teste-Apple-/blob/feat/vn-motion-engine/public/motion/photo-sequence.js"
       }
     ]
+  },
+  {
+    "id": "motion-cinematic-dissolve",
+    "name": "Cinematic Dissolve",
+    "group": "photo",
+    "preset": "dissolve",
+    "tags": [
+      "cinematic",
+      "scroll",
+      "shader",
+      "transition",
+      "photo",
+      "desktop",
+      "mobile"
+    ],
+    "approval": "experimental; not visually approved",
+    "source": [
+      {
+        "path": "public/motion/dissolve.js",
+        "url": "https://github.com/Joaovsr98/Teste-Apple-/blob/feat/vn-motion-engine/public/motion/dissolve.js"
+      }
+    ]
   }
 ]

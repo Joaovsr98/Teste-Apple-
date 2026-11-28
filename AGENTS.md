@@ -8,3 +8,5 @@ Purpose: choose and reuse original motion components for VN Bueno projects. This
 6. For every new effect, update catalog and tests; record user approval only if explicit.
 
 Readability: on mobile, place text on an opaque high-contrast panel separate from the photograph; avoid fixed overlays and clipped text. Keep manual navigation and short-viewport fallback.
+
+For premium immersive scenes prefer continuous camera, soft shader-based transition and synchronized editorial timing instead of extra widgets. Use motion-cinematic-dissolve for two real authorized images. Benchmark mobile and desktop separately. Use high-contrast graduated overlay only where needed; do not duplicate the same layout across clients. No copying third-party source or assets.

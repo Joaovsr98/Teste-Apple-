@@ -1,6 +1,6 @@
 {
   "name": "VN Motion",
-  "version": "1.0.2",
+  "version": "1.1.0",
   "purpose": "Internal reusable animation reference for AI coding agents. Prefer exact catalog IDs and source reuse over inventing effects. Demos are optional; read code and docs first.",
   "repository": "https://github.com/Joaovsr98/Teste-Apple-/tree/feat/vn-motion-engine",
   "access": "Public GitHub branch; preview hosting may require Vercel authentication.",
@@ -1008,6 +1008,45 @@
       },
       "dependencies": [],
       "integration": "Copy photo-sequence.js locally. Provide section, sticky stage and stacked images; call mountPhotoSequence({section,stage,layers,onChange}); dispose on unmount. Source photos belong to target project; do not copy customer media into generic library. For automatic movement: mountAutoplaySequence({section,layers,onChange,onPlayChange,duration:5}); select(index), setPaused(boolean), dispose()."
+    },
+    {
+      "id": "motion-cinematic-dissolve",
+      "name": "Cinematic Dissolve",
+      "group": "photo",
+      "preset": "dissolve",
+      "technology": "WebGL / GLSL",
+      "description": "Duas fotografias se fundem por uma máscara gradual com ruído de baixa frequência, leve deslocamento e mistura em luz linear. Câmera contínua nas duas texturas. Não simula movimento físico.",
+      "tags": [
+        "cinematic",
+        "scroll",
+        "shader",
+        "transition",
+        "photo",
+        "desktop",
+        "mobile"
+      ],
+      "source": [
+        {
+          "path": "public/motion/dissolve.js",
+          "url": "https://github.com/Joaovsr98/Teste-Apple-/blob/feat/vn-motion-engine/public/motion/dissolve.js"
+        }
+      ],
+      "performance": {
+        "estimate": "medium",
+        "measured": false,
+        "mobile": "Render on scroll, cap 1.5M pixels, static/CSS fallback, reduced motion"
+      },
+      "approval": "experimental; not visually approved",
+      "parameters": {
+        "progress": [
+          0,
+          1
+        ],
+        "textureLimit": 2048,
+        "pixelBudget": 1500000
+      },
+      "dependencies": [],
+      "integration": "Copy module locally; await two same-origin decoded images; createDissolve(canvas,first,second), render(progress) on scroll/resize; keep CSS fallback until first successful render; dispose on teardown/context loss. Do not run for reduced motion."
     }
   ]
 }
