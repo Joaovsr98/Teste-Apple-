@@ -1,4 +1,5 @@
 import * as T from "three";
+import {makeShader,makeModel,makePhoto} from "./advanced.js";
 const TAU=Math.PI*2;
 const seeded=i=>{const n=Math.sin(i*127.1+311.7)*43758.5453123;return n-Math.floor(n)};
 export function makeOrbit(scene){
@@ -26,4 +27,4 @@ export function makeTerrain(scene){
  const mesh=new T.Mesh(geo,mat);group.add(mesh);group.position.y=-.5;
  return {group,update(t,p,c){mat.color.set(c.accent);mat.emissive.set(c.accent).multiplyScalar(.15);for(let i=0;i<pos.count;i++){const x=base[i*3],z=base[i*3+2];pos.setY(i,Math.sin(x*1.4+t*.8+p*5)*Math.cos(z*1.3-t*.35)*.55*c.intensity)}pos.needsUpdate=true;group.rotation.y=p*1.8+t*.04}}
 }
-export const factories={orbit:makeOrbit,particles:makeParticles,terrain:makeTerrain};
+export const factories={orbit:makeOrbit,particles:makeParticles,terrain:makeTerrain,shader:makeShader,model:makeModel,photo:makePhoto};
