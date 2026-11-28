@@ -14,3 +14,5 @@ All performance labels are estimates, not device benchmarks. Test Safari, Chrome
 
 ## Photographic cinematic sequence
 Copy public/motion/photo-sequence.js. Stack image elements in a clipped relative visual container, provide sticky stage and section. mountPhotoSequence({section,stage,layers,onChange:i=>updateChapter(i)}); setProgress for manual controls, setPaused, dispose. Use assets provided by the target project and a separate opaque text panel. The effect animates photos, not physical vehicle motion. Rejected geometric Mondel prototype is not an approved visual reference.
+
+Automatic alternative: mountAutoplaySequence({section:visualContainer,layers,onChange,onPlayChange,duration:5}). Continuous motion and crossfade independent of scroll; pauses offscreen; manual select does not stop playback; respects reduced-motion with explicit opt-in. This is camera movement on photographs, not actual footage.

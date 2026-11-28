@@ -8,7 +8,10 @@ test("agent public endpoints present",()=>{for(const f of ["catalog.json","anima
 
 test("public and bundled cinematic source identical",()=>assert.equal(fs.readFileSync(new URL("../public/motion/cinematic.js",import.meta.url),"utf8"),fs.readFileSync(new URL("../src/cinematic.js",import.meta.url),"utf8")));
 
-import {photoFrames} from "../public/motion/photo-sequence.js";
+import {photoFrames,autoplayFrames} from "../public/motion/photo-sequence.js";
 test("photo sequence end points",()=>{assert.equal(photoFrames(0)[0].active,true);assert.equal(photoFrames(1)[2].active,true)});
 test("photo crossfade stays opaque underneath",()=>{const f=photoFrames(.45);assert.equal(f[0].opacity,1);assert.ok(f[1].opacity>0&&f[1].opacity<1)});
 test("reduced motion photo frames stay static",()=>{for(const f of photoFrames(.42,3,true)){assert.equal(f.scale,1);assert.equal(f.x,0);assert.equal(f.y,0)}});
+
+test("autoplay camera moves without scroll",()=>assert.ok(autoplayFrames(2)[0].scale>autoplayFrames(0)[0].scale));
+test("autoplay wraps with crossfade",()=>{const f=autoplayFrames(14.6);assert.ok(f[0].opacity>0&&f[0].z>f[2].z);assert.equal(autoplayFrames(15)[0].active,true)});

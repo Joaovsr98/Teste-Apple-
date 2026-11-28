@@ -511,8 +511,7 @@
       "lightweight",
       "mobile"
     ],
-    "approval": "New Mondel preview pending owner approval; preceding geometric trial rejected",
-    "demo": "https://mondel-group-bl27k4k90-joaovsr98s-projects.vercel.app",
+    "approval": "Owner requires visible continuous movement; automatic version awaiting visual approval.",
     "source": [
       {
         "path": "public/motion/photo-sequence.js",

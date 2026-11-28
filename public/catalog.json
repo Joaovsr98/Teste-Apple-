@@ -1,6 +1,6 @@
 {
   "name": "VN Motion",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "purpose": "Internal reusable animation reference for AI coding agents. Prefer exact catalog IDs and source reuse over inventing effects. Demos are optional; read code and docs first.",
   "repository": "https://github.com/Joaovsr98/Teste-Apple-/tree/feat/vn-motion-engine",
   "access": "Public GitHub branch; preview hosting may require Vercel authentication.",
@@ -973,7 +973,7 @@
       "group": "photo",
       "preset": "sequence",
       "technology": "CSS transforms / native scroll",
-      "description": "Crossfade de fotos fornecidas pelo projeto, com movimento de câmera por zoom e pan. Não simula movimento físico independente de veículos; não é vídeo.",
+      "description": "Sequência fotográfica com zoom e pan contínuos, transições em loop, reprodução automática independente da rolagem. Não representa movimento físico independente dos veículos.",
       "tags": [
         "photo",
         "cinematic",
@@ -988,23 +988,26 @@
           "url": "https://github.com/Joaovsr98/Teste-Apple-/blob/feat/vn-motion-engine/public/motion/photo-sequence.js"
         }
       ],
-      "demo": "https://mondel-group-bl27k4k90-joaovsr98s-projects.vercel.app",
       "performance": {
         "estimate": "low",
         "measured": false,
         "mobile": "Use photo above opaque text panel; manual navigation on short viewports; reduced motion"
       },
-      "approval": "New Mondel preview pending owner approval; preceding geometric trial rejected",
+      "approval": "Owner requires visible continuous movement; automatic version awaiting visual approval.",
       "parameters": {
         "progress": [
           0,
           1
         ],
         "layers": "ordered image elements",
-        "scroll": true
+        "scroll": true,
+        "autoplay": {
+          "duration": 5,
+          "unit": "seconds per shot"
+        }
       },
       "dependencies": [],
-      "integration": "Copy photo-sequence.js locally. Provide section, sticky stage and stacked images; call mountPhotoSequence({section,stage,layers,onChange}); dispose on unmount. Source photos belong to target project; do not copy customer media into generic library."
+      "integration": "Copy photo-sequence.js locally. Provide section, sticky stage and stacked images; call mountPhotoSequence({section,stage,layers,onChange}); dispose on unmount. Source photos belong to target project; do not copy customer media into generic library. For automatic movement: mountAutoplaySequence({section,layers,onChange,onPlayChange,duration:5}); select(index), setPaused(boolean), dispose()."
     }
   ]
 }
