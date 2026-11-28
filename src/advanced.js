@@ -9,7 +9,7 @@ export function makeShader(scene){
  void main(){vUv=uv;vec3 p=position;float wave=sin(p.x*2.7+uTime*.85)*cos(p.y*2.2-uTime*.52)+sin(p.y*3.5+uProgress*8.);vWave=wave;p.z+=wave*.42*uIntensity;gl_Position=projectionMatrix*modelViewMatrix*vec4(p,1.);}
  `,fragmentShader:`
  varying vec2 vUv;varying float vWave;uniform float uTime,uProgress,uIntensity;uniform vec3 uAccent;
- void main(){float a=sin(vUv.x*30.+vWave*3.+uTime*.8);float b=sin(vUv.y*17.-vWave*4.+uProgress*7.);float beam=pow(max(0.,.5+.5*a*b),3.);float rim=smoothstep(.0,.15,vUv.x)*smoothstep(1.,.85,vUv.x)*smoothstep(0.,.1,vUv.y)*smoothstep(1.,.9,vUv.y);vec3 c=mix(vec3(.02,.025,.06),uAccent,clamp(beam*.85+.12+.18*vWave,0.,1.));c+=vec3(.24,.32,.46)*beam*uIntensity;gl_FragColor=vec4(c*rim,1.);}
+ void main(){float a=sin(vUv.x*30.+vWave*3.+uTime*.8);float b=sin(vUv.y*17.-vWave*4.+uProgress*7.);float beam=pow(max(0.,.5+.5*a*b),3.);float rim=smoothstep(.0,.15,vUv.x)*(1.-smoothstep(.85,1.,vUv.x))*smoothstep(0.,.1,vUv.y)*(1.-smoothstep(.9,1.,vUv.y));vec3 c=mix(vec3(.02,.025,.06),uAccent,clamp(beam*.85+.12+.18*vWave,0.,1.));c+=vec3(.24,.32,.46)*beam*uIntensity;gl_FragColor=vec4(c*rim,1.);}
  `});
  const mesh=new T.Mesh(new T.PlaneGeometry(6.5,4.8,100,80),material);group.add(mesh);
  return {group,update(t,p,c){uniforms.uTime.value=t;uniforms.uProgress.value=p;uniforms.uIntensity.value=c.intensity;uniforms.uAccent.value.set(c.accent);group.rotation.set(-.25+p*.65,.1+Math.sin(p*4)*.4,.1)}};
@@ -31,5 +31,5 @@ function illustratedTexture(){
 export function makePhoto(scene){
  const group=new T.Group();scene.add(group);let texture=illustratedTexture(),owned=true;
  const geometry=new T.PlaneGeometry(5.7,3.6,1,1),material=new T.MeshBasicMaterial({map:texture,side:T.DoubleSide});const plane=new T.Mesh(geometry,material);group.add(plane);
- return {group,setImage(t){if(owned)texture.dispose();texture=t;owned=false;material.map=t;material.needsUpdate=true;const image=t.image;const aspect=image.width/image.height;plane.scale.set(Math.min(1.35,aspect/(5.7/3.6)),Math.min(1.35,(5.7/3.6)/aspect),1)},dispose(){if(owned)texture.dispose()},update(t,p,c){group.rotation.set(.09*Math.sin(t*.45)+p*.35,.2*Math.sin(t*.4)+p*.55,0);group.position.z=.23*Math.sin(t*.5)*c.intensity;group.scale.setScalar(1+.09*Math.sin(t*.3)*c.intensity)}};
+ return {group,setImage(t){if(owned)texture.dispose();texture=t;owned=false;material.map=t;material.needsUpdate=true;const image=t.image;const aspect=(image.videoWidth||image.width)/(image.videoHeight||image.height);const ratio=aspect/(5.7/3.6);plane.scale.set(Math.min(1,ratio),Math.min(1,1/ratio),1)},dispose(){if(owned)texture.dispose()},update(t,p,c){group.rotation.set(.09*Math.sin(t*.45)+p*.35,.2*Math.sin(t*.4)+p*.55,0);group.position.z=.23*Math.sin(t*.5)*c.intensity;group.scale.setScalar(1+.09*Math.sin(t*.3)*c.intensity)}};
 }

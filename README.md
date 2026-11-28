@@ -1,13 +1,8 @@
-# VN Motion Engine 0.2.0
-Primeiro núcleo independente da VN Bueno Digital. Three.js/WebGL, GSAP/ScrollTrigger e Lenis, empacotados por Vite. Cenas procedurais originais; nenhum ativo de terceiros incorporado.
- 
-## Executar
-Node 22: npm install, npm run dev. npm run check executa auditoria de segurança, testes de matemática/configuração e build. O playground exporta um JSON de configuração, ainda não exporta código de componente.
- 
-## API
-MotionEngine(canvas, options); configure(patch); progress entre 0 e 1; paused; visible; render(deltaSeconds); dispose(). O consumidor gerencia o loop. Cenas em src/scenes.js; matemática pura em src/math.mjs.
- 
-## Escopo
-Órbita, partículas, terreno, aurora GLSL, prisma GLTF e foto local com parallax. Controles de velocidade, intensidade, cor e DPR. Cenas 3D são experimentais; inclui um modelo GLTF original, shader de vértices/fragmentos e importação local de foto; não há áudio, reflexos realistas nem editor de shaders ainda. Sem login, banco ou APIs externas. Preview separado; main preservada. Pendências: lockfile, tipagem TypeScript, teste visual Safari real, medições FPS/memória e teste de integração WebGL.
+# VN Motion Engine 0.5.0
+Núcleo experimental da VN Bueno Digital. Three.js, WebGL, GSAP/ScrollTrigger e Lenis. Node 22: npm install; npm run dev; npm run check (audit, testes, build).
 
-Fotos importadas não são enviadas à rede e não entram no JSON exportado. O fundo padrão do efeito foto é uma ilustração procedural.
+Fases 1–5: pesquisa, motor modular, seis cenas (órbita, partículas, terreno, shader GLSL, GLTF original, foto/vídeo local), iluminação ambiental/reflexos PMREM, áudio sintetizado opt-in, controle de velocidade, intensidade, cor e qualidade; DPR adaptativo, limite de 30 FPS em mobile, suspensão offscreen, fallback e redução de movimento; painel FPS/DPR/draw calls; export JSON e ZIP com projeto Vite independente.
+
+API: MotionEngine(canvas, options), configure, render(dt), progress, paused, visible, setPhoto, setVideo, diagnostics, dispose. Contratos TypeScript em engine.d.ts; implementação JS. O ZIP exportado inclui dependências declaradas, código, modelo e preset, não inclui mídia privada. Modelo e textura procedural originais. Nenhum upload de mídia. Áudio não inicia automaticamente.
+
+Pendências: teste físico Safari/iPhone, profiling de GPU/memória, teste E2E do ZIP e integração em sites clientes. Não publicar em produção sem validar. Nenhum custo de infraestrutura novo.
