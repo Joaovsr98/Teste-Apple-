@@ -29,9 +29,24 @@ $("#pause").onclick=()=>{playing=!playing;syncPause()};reduced.addEventListener(
 function syncControls(){for(const k of Object.keys(defaults))$("#"+k).value=String(config[k]);$("#speedVal").value=config.speed.toFixed(2)+"×";$("#intensityVal").value=config.intensity.toFixed(2)+"×";preview?.configure(config);wake()}
 for(const k of Object.keys(defaults))$("#"+k).addEventListener("input",()=>{config=normalize({...config,[k]:$("#"+k).value});syncControls();$("#status").textContent="Configuração atualizada."});
 $("#reset").onclick=()=>{config={...defaults};syncControls();$("#status").textContent="Configuração restaurada."};
-$("#export").onclick=()=>{const blob=new Blob([JSON.stringify({version:"0.6.0",...config},null,2)],{type:"application/json"}),url=URL.createObjectURL(blob),a=document.createElement("a");a.href=url;a.download="vn-motion-preset.json";a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);$("#status").textContent="Exportação solicitada."};
+$("#export").onclick=()=>{const blob=new Blob([JSON.stringify({version:"0.6.1",...config},null,2)],{type:"application/json"}),url=URL.createObjectURL(blob),a=document.createElement("a");a.href=url;a.download="vn-motion-preset.json";a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);$("#status").textContent="Exportação solicitada."};
 window.addEventListener("motion-invalidate",wake);
-let photoRequest=0;$("#photoFile").addEventListener("change",async()=>{const id=++photoRequest;++videoRequest;const file=$("#photoFile").files?.[0];if(!file)return;if(!acceptsPhoto(file.type,file.size)){ $("#status").textContent="Use JPEG, PNG ou WebP de até 15 MB.";return}if(!preview){$("#status").textContent="WebGL indisponível.";return}try{const bitmap=await createImageBitmap(file,{imageOrientation:"from-image"});if(id!==photoRequest){bitmap.close();return}let result=bitmap;const max=Math.max(bitmap.width,bitmap.height);if(max>2048){const ratio=2048/max;const c=document.createElement("canvas");c.width=Math.max(1,Math.round(bitmap.width*ratio));c.height=Math.max(1,Math.round(bitmap.height*ratio));c.getContext("2d").drawImage(bitmap,0,0,c.width,c.height);bitmap.close();result=await createImageBitmap(c);if(id!==photoRequest){result.close();return}}preview.setPhoto(result);config=normalize({...config,preset:"photo"});syncControls();$("#status").textContent="Foto aplicada localmente. Nenhum upload realizado."}catch{$("#status").textContent="Não foi possível abrir a imagem."}});
+// Decode with the browser's EXIF orientation; canvas texture handles WebGL Y.
+async function decodePhoto(file){
+ if(typeof createImageBitmap==="function"){try{const bitmap=await createImageBitmap(file,{imageOrientation:"from-image"});return {source:bitmap,release:()=>bitmap.close()}}catch{/* Safari fallback */}}
+ const url=URL.createObjectURL(file),img=new Image();
+ try{await new Promise((resolve,reject)=>{img.onload=resolve;img.onerror=reject;img.src=url});return {source:img,release:()=>URL.revokeObjectURL(url)}}catch(error){URL.revokeObjectURL(url);throw error}
+}
+let photoRequest=0;$("#photoFile").addEventListener("change",async()=>{
+ const id=++photoRequest;++videoRequest;const file=$("#photoFile").files?.[0];if(!file)return;
+ if(!acceptsPhoto(file.type,file.size)){$("#status").textContent="Use JPEG, PNG ou WebP de até 15 MB.";return}
+ if(!preview){$("#status").textContent="WebGL indisponível.";return}
+ let decoded;
+ try{decoded=await decodePhoto(file);if(id!==photoRequest)return;
+ preview.setPhoto(decoded.source);config=normalize({...config,preset:"photo"});syncControls();$("#status").textContent="Foto aplicada localmente. Nenhum upload realizado."}
+ catch{$("#status").textContent="Não foi possível abrir a imagem."}
+ finally{decoded?.release()}
+});
 const sound=$("#sound");function stopSound(){audio.stop();sound.textContent="Som: off";sound.setAttribute("aria-pressed","false")}sound.onclick=async()=>{if(audio.enabled){stopSound();return}sound.disabled=true;try{await audio.start();sound.textContent="Som: on";sound.setAttribute("aria-pressed","true")}catch{$("#status").textContent="Áudio indisponível."}finally{sound.disabled=false}};
 $("#exportZip").onclick=async()=>{const b=$("#exportZip");b.disabled=true;try{const {exportComponent}=await import("./exporter.js");await exportComponent(config);$("#status").textContent="ZIP solicitado. Mídia local não incluída."}catch{$("#status").textContent="Falha ao exportar projeto."}finally{b.disabled=false}};
 let videoRequest=0;$("#videoFile").addEventListener("change",async()=>{const id=++videoRequest;++photoRequest;const f=$("#videoFile").files?.[0];if(!f)return;if(!["video/mp4","video/webm"].includes(f.type)||f.size>40*1024*1024||!f.size||!preview){$("#status").textContent="Vídeo inválido ou WebGL indisponível.";return}const v=document.createElement("video");v.muted=true;v.loop=true;v.playsInline=true;v.preload="metadata";v.src=URL.createObjectURL(f);try{await new Promise((resolve,reject)=>{v.onloadedmetadata=resolve;v.onerror=reject;setTimeout(()=>reject(Error("timeout")),8000)});if(id!==videoRequest){URL.revokeObjectURL(v.src);return}preview.setVideo(v);config=normalize({...config,preset:"photo"});syncControls();$("#status").textContent="Vídeo local aplicado, sem upload."}catch{URL.revokeObjectURL(v.src);$("#status").textContent="Não foi possível abrir o vídeo."}});

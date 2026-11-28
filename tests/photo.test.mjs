@@ -1,0 +1,6 @@
+import test from "node:test";import assert from "node:assert/strict";import {CanvasTexture,SRGBColorSpace} from "three";import {createPhotoTexture} from "../src/engine.js";
+function fake(){const calls=[],canvas={width:0,height:0,getContext:()=>({drawImage:(...args)=>calls.push(args)})};return {calls,canvas,make:()=>canvas}}
+test("import uses CanvasTexture rather than direct ImageBitmap upload",()=>{const f=fake(),source={width:390,height:844};const t=createPhotoTexture(source,f.make);assert.ok(t instanceof CanvasTexture);assert.equal(t.image,f.canvas);assert.equal(t.flipY,true);assert.equal(t.colorSpace,SRGBColorSpace);assert.deepEqual(f.calls[0],[source,0,0,390,844]);t.dispose()});
+test("portrait ratio and cap are preserved",()=>{const f=fake(),t=createPhotoTexture({width:2000,height:4000},f.make);assert.equal(f.canvas.width,1024);assert.equal(f.canvas.height,2048);t.dispose()});
+test("landscape ratio and cap are preserved",()=>{const f=fake(),t=createPhotoTexture({naturalWidth:4000,naturalHeight:2000},f.make);assert.equal(f.canvas.width,2048);assert.equal(f.canvas.height,1024);t.dispose()});
+test("invalid source dimensions rejected",()=>{assert.throws(()=>createPhotoTexture({width:0,height:50},fake().make))});

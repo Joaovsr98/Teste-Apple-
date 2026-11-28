@@ -5,7 +5,7 @@ export class MotionEngine {
  constructor(canvas:HTMLCanvasElement,options?:Partial<MotionConfig>);
  config:MotionConfig; progress:number; elapsed:number; paused:boolean; visible:boolean; lost:boolean;
  configure(patch:Partial<MotionConfig>):void;
- setPhoto(bitmap:ImageBitmap):void;
+ setPhoto(source:ImageBitmap|HTMLImageElement|HTMLCanvasElement):void;
  setVideo(video:HTMLVideoElement):void;
  resize():void; render(dt?:number):void; dispose():void;
  diagnostics():{fps:number;pixelRatio:number;drawCalls:number;triangles:number};

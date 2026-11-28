@@ -3,6 +3,16 @@ import {RoomEnvironment} from "three/addons/environments/RoomEnvironment.js";
 import {AdaptiveQuality} from "./performance.mjs";
 import {factories} from "./scenes.js";
 import {normalize,pixelRatio,stepTime,clamp} from "./math.mjs";
+// ImageBitmap uploads ignore Three.js flipY; a normal canvas honors it.
+export function createPhotoTexture(source,makeCanvas=()=>document.createElement("canvas")){
+ const w=source.naturalWidth||source.videoWidth||source.width,h=source.naturalHeight||source.videoHeight||source.height;
+ if(!Number.isFinite(w)||!Number.isFinite(h)||w<=0||h<=0)throw new Error("Invalid image dimensions");
+ const ratio=Math.min(1,2048/Math.max(w,h)),canvas=makeCanvas();
+ canvas.width=Math.max(1,Math.round(w*ratio));canvas.height=Math.max(1,Math.round(h*ratio));
+ const ctx=canvas.getContext("2d");if(!ctx)throw new Error("Canvas 2D unavailable");
+ ctx.drawImage(source,0,0,canvas.width,canvas.height);
+ const texture=new T.CanvasTexture(canvas);texture.flipY=true;texture.colorSpace=T.SRGBColorSpace;return texture;
+}
 export class MotionEngine{
  constructor(canvas,options={}){
   this.canvas=canvas;this.config=normalize(options);this.progress=0;this.elapsed=0;this.paused=false;this.visible=true;this.lost=false;this.photoTexture=null;this.adaptive=new AdaptiveQuality();this.video=null;this.disposed=false;
@@ -22,7 +32,7 @@ export class MotionEngine{
  configure(patch){const next=normalize({...this.config,...patch});if(next.preset!==this.config.preset){this.disposeEffect();this.effect=factories[next.preset](this.scene);if(this.photoTexture&&this.effect.setImage)this.effect.setImage(this.photoTexture)}const resize=next.quality!==this.config.quality;this.config=next;if(resize)this.adaptive=new AdaptiveQuality();if(resize)this.resize()}
  clearMedia(){if(this.video){this.video.pause();URL.revokeObjectURL(this.video.src);this.video.removeAttribute("src");this.video.load();this.video=null}if(this.photoTexture){this.photoTexture.dispose();this.photoTexture.image?.close?.();this.photoTexture=null}}
  setVideo(video){this.clearMedia();this.video=video;const t=new T.VideoTexture(video);t.colorSpace=T.SRGBColorSpace;this.photoTexture=t;if(this.effect.setImage)this.effect.setImage(t)}
- setPhoto(bitmap){this.clearMedia();const old=this.photoTexture;const texture=new T.Texture(bitmap);texture.colorSpace=T.SRGBColorSpace;texture.needsUpdate=true;this.photoTexture=texture;if(this.effect.setImage)this.effect.setImage(texture);if(old){old.dispose();old.image?.close?.()}}
+ setPhoto(source){const texture=createPhotoTexture(source);this.clearMedia();this.photoTexture=texture;if(this.effect.setImage)this.effect.setImage(texture)}
  resize(){if(this.lost)return;const w=Math.max(1,this.canvas.clientWidth),h=Math.max(1,this.canvas.clientHeight);this.renderer.setPixelRatio(pixelRatio(this.config.quality,devicePixelRatio,w)*this.adaptive.scale);this.renderer.setSize(w,h,false);this.camera.aspect=w/h;this.camera.updateProjectionMatrix()}
  render(dt=0){if(this.lost||!this.visible||this.disposed)return;if(!this.paused&&this.adaptive.sample(dt,this.config.quality,this.canvas.clientWidth<700))this.resize();if(this.video){if(this.paused||this.config.preset!=="photo"){if(!this.video.paused)this.video.pause()}else if(this.video.paused)this.video.play().catch(()=>{})}if(!this.paused)this.elapsed+=stepTime(dt)*this.config.speed;const p=clamp(this.progress),mobile=this.camera.aspect<.8;this.effect.update(this.elapsed,p,this.config);const distance=(mobile?12:8.4)+Math.sin(p*Math.PI)*1.8;this.camera.position.set(Math.sin(p*1.6-.5)*distance*.42,1.5+p*2.3,distance);this.camera.lookAt(0,0,0);this.renderer.render(this.scene,this.camera)}
  diagnostics(){return {fps:this.adaptive.fps,pixelRatio:this.renderer.getPixelRatio(),drawCalls:this.renderer.info.render.calls,triangles:this.renderer.info.render.triangles}}
