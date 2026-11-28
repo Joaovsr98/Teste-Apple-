@@ -1,6 +1,6 @@
 # VN Motion integration
 
-Install pinned to a version: `npm i github:Joaovsr98/vn-motion#v1.2.0`. Import paths: `vn-motion/cinematic`, `vn-motion/dissolve`, `vn-motion/photo-sequence`, `vn-motion/ui` (+ `vn-motion/ui.css`), `vn-motion/three`. Copying single files from `lib/` is still supported; keep a header with the source version.
+Install pinned to a version: `npm i github:Joaovsr98/vn-motion#v1.3.0`. Import paths: `vn-motion/cinematic`, `vn-motion/dissolve`, `vn-motion/atmosphere`, `vn-motion/photo-sequence`, `vn-motion/ui` (+ `vn-motion/ui.css`), `vn-motion/three`. Copying single files from `lib/` is still supported; keep a header with the source version.
 ## Cinematic: kart, truck, globe
 Import from vn-motion/cinematic (or copy lib/cinematic.js; no dependencies). Import mountCinematic; call mountCinematic(canvas,{preset:"truck",color:"#315577",autoplay:true}). Feed setProgress(number 0..1) from native scroll or manual slider. Call setPaused(true) for pause; dispose on cleanup. Catch initialization errors and show a static image. On motion-fallback hide canvas; on motion-restored restore it. Geometry is conceptual, not an exact fleet or map.
 ## UI
@@ -21,3 +21,6 @@ Automatic alternative: mountAutoplaySequence({section:visualContainer,layers,onC
 
 ## Cinematic Dissolve
 Use createDissolve from lib/dissolve.js with two decoded same-origin images. Keep fallback images underneath the canvas, call render(p) on native scroll and resize, dispose on cleanup, hide canvas on WebGL loss; do not initialize with reduced motion. Linear-light blending, noise mask, slight displacement and independent camera motion. This is 2D photographic compositing, not a 3D world. No measured GPU or visual approval yet.
+
+## Photographic atmosphere
+Import mountAtmosphere from vn-motion/atmosphere (or copy lib/atmosphere.js; no dependencies). Put a transparent canvas over the real photo, below any text scrim. mountAtmosphere(canvas,{preset:"snow"}) for snow plus valley fog, {preset:"dust"} for sunlit dust and a warm veil. configure({snow,fog,dust,wind,intensity}) can follow scroll, e.g. fade snow out while a dissolve moves to a warm photo. On the motion-fallback event hide the canvas; the photo stays as the static fallback. Phones get 4 layers, a 0.6 MP budget and ~30 fps; it pauses off screen, in hidden tabs and with reduced motion. This adds weather to a photograph; it does not move the subject.

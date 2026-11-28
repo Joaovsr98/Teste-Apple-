@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.3.0
+- Atmosfera fotográfica (`motion-photo-atmosphere`, `lib/atmosphere.js`, export `vn-motion/atmosphere`): neve em até seis camadas de profundidade com vento e desfoque nos flocos próximos, neblina no vale, ou poeira ao sol com véu quente, desenhadas num canvas transparente sobre uma foto real. No celular usa 4 camadas, 0,6 MP e cerca de 30 fps.
+- Aplicada na prévia da Mondel (hero e Travessia). Aprovação visual pendente.
+
 ## 1.2.0
 - Repositório reorganizado como biblioteca: código em `lib/`, estúdio de demonstração em `src/`.
 - `package.json` com `exports` (`vn-motion/cinematic`, `vn-motion/dissolve`, `vn-motion/photo-sequence`, `vn-motion/ui`, `vn-motion/ui.css`, `vn-motion/three`) para instalar via `npm i github:Joaovsr98/vn-motion#v1.2.0`.

@@ -1,9 +1,9 @@
 {
   "name": "VN Motion",
-  "version": "1.2.0",
+  "version": "1.3.0",
   "purpose": "Internal reusable animation reference for AI coding agents. Prefer exact catalog IDs and source reuse over inventing effects. Demos are optional; read code and docs first.",
   "repository": "https://github.com/Joaovsr98/vn-motion",
-  "access": "Repositório GitHub da VN Bueno Digital (branch main). Instale fixando uma versão: npm i github:Joaovsr98/vn-motion#v1.2.0.",
+  "access": "Repositório GitHub da VN Bueno Digital (branch main). Instale fixando uma versão: npm i github:Joaovsr98/vn-motion#v1.3.0.",
   "instructions": "AGENTS.md",
   "effects": [
     {
@@ -1047,6 +1047,65 @@
       },
       "dependencies": [],
       "integration": "Copy module locally; await two same-origin decoded images; createDissolve(canvas,first,second), render(progress) on scroll/resize; keep CSS fallback until first successful render; dispose on teardown/context loss. Do not run for reduced motion."
+    },
+    {
+      "id": "motion-photo-atmosphere",
+      "name": "Atmosfera fotográfica",
+      "group": "photo",
+      "preset": "atmosphere",
+      "technology": "WebGL / GLSL",
+      "description": "Clima real sobre uma fotografia real: neve em camadas de profundidade com vento e desfoque nos flocos próximos, neblina no vale, ou poeira ao sol com véu quente. Canvas transparente; a foto não é redesenhada.",
+      "tags": [
+        "photo",
+        "weather",
+        "snow",
+        "fog",
+        "dust",
+        "realistic",
+        "hero",
+        "desktop",
+        "mobile"
+      ],
+      "source": [
+        {
+          "path": "lib/atmosphere.js",
+          "url": "https://github.com/Joaovsr98/vn-motion/blob/main/lib/atmosphere.js"
+        }
+      ],
+      "performance": {
+        "estimate": "low",
+        "measured": false,
+        "mobile": "4 layers, 0.6 MP budget, ~30 fps; pauses off screen, hidden tab and reduced motion"
+      },
+      "approval": "experimental; applied to Mondel preview (hero and Travessia), visual approval pending",
+      "parameters": {
+        "preset": [
+          "snow",
+          "dust"
+        ],
+        "intensity": [
+          0,
+          2
+        ],
+        "snow": [
+          0,
+          2
+        ],
+        "fog": [
+          0,
+          2
+        ],
+        "dust": [
+          0,
+          2
+        ],
+        "wind": [
+          -1,
+          1
+        ]
+      },
+      "dependencies": [],
+      "integration": "Place a transparent canvas over the photo (below text scrims). mountAtmosphere(canvas,{preset:'snow'}); configure({snow,fog,dust}) to follow scroll or a dissolve; dispose on unmount. Hide the canvas on the motion-fallback event; static photo remains."
     }
   ]
 }

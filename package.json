@@ -1,6 +1,6 @@
 {
   "name": "vn-motion",
-  "version": "1.2.0",
+  "version": "1.3.0",
   "description": "Biblioteca de movimento da VN Bueno Digital: efeitos cinematográficos, fotográficos, 3D e de interface prontos para reutilizar nos sites.",
   "private": true,
   "type": "module",
@@ -10,6 +10,7 @@
   "exports": {
     "./cinematic": "./lib/cinematic.js",
     "./dissolve": "./lib/dissolve.js",
+    "./atmosphere": "./lib/atmosphere.js",
     "./photo-sequence": "./lib/photo-sequence.js",
     "./ui": "./lib/ui.js",
     "./ui-math": "./lib/ui-math.mjs",

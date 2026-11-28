@@ -540,5 +540,29 @@
         "url": "https://github.com/Joaovsr98/vn-motion/blob/main/lib/dissolve.js"
       }
     ]
+  },
+  {
+    "id": "motion-photo-atmosphere",
+    "name": "Atmosfera fotográfica",
+    "group": "photo",
+    "preset": "atmosphere",
+    "tags": [
+      "photo",
+      "weather",
+      "snow",
+      "fog",
+      "dust",
+      "realistic",
+      "hero",
+      "desktop",
+      "mobile"
+    ],
+    "approval": "experimental; applied to Mondel preview (hero and Travessia), visual approval pending",
+    "source": [
+      {
+        "path": "lib/atmosphere.js",
+        "url": "https://github.com/Joaovsr98/vn-motion/blob/main/lib/atmosphere.js"
+      }
+    ]
   }
 ]

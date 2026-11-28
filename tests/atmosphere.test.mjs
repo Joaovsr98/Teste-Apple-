@@ -1,0 +1,6 @@
+import test from 'node:test';import assert from 'node:assert/strict';
+import {atmosphereOptions,overlayRatio,fragmentSource,ATMOSPHERE_PRESETS} from '../lib/atmosphere.js';
+test('presets give snow on the Andes photo and dust on the road photo',()=>{assert.deepEqual([...ATMOSPHERE_PRESETS],['snow','dust']);const s=atmosphereOptions({preset:'snow'}),d=atmosphereOptions({preset:'dust'});assert.ok(s.snow>0&&s.dust===0);assert.ok(d.dust>0&&d.snow===0);assert.equal(atmosphereOptions({preset:'rain'}).preset,'snow')});
+test('values stay bounded and phones get fewer layers and pixels',()=>{const o=atmosphereOptions({snow:9,fog:-3,wind:5,intensity:NaN});assert.ok(o.snow<=2&&o.fog>=0&&o.wind<=1);const m=atmosphereOptions({},{mobile:true}),dsk=atmosphereOptions({});assert.ok(m.layers<dsk.layers&&m.pixels<dsk.pixels&&m.frameMs>dsk.frameMs)});
+test('overlay stays within its pixel budget',()=>{for(const [w,h,dpr,b] of [[390,844,3,600000],[1920,1080,2,1400000],[2560,1440,1,1400000]]){const r=overlayRatio(w,h,dpr,b);assert.ok(w*h*r*r<=b+1||r===.5);assert.ok(r<=1.5)}assert.equal(overlayRatio(0,0,2,1e6),1)});
+test('shader only adds weather over the photo (transparent elsewhere)',()=>{assert.ok(fragmentSource.includes('gl_FragColor=vec4(col,alpha)'));assert.ok(/alpha=1\.-\(1\.-aSnow\)/.test(fragmentSource))});

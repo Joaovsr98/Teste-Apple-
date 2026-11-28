@@ -1,10 +1,10 @@
 # VN Motion
 
-Biblioteca de movimento da **VN Bueno Digital**: efeitos cinematográficos, fotográficos, 3D e de interface prontos para reutilizar nos sites dos clientes. Versão **1.2.0**.
+Biblioteca de movimento da **VN Bueno Digital**: efeitos cinematográficos, fotográficos, 3D e de interface prontos para reutilizar nos sites dos clientes. Versão **1.3.0**.
 
 Cada efeito respeita `prefers-reduced-motion`, pausa fora da tela, tem fallback estático e limpa os recursos ao desmontar. O catálogo é legível por pessoas e por agentes de IA.
 
-- **Catálogo completo:** [`public/catalog.json`](public/catalog.json) (19 efeitos, com parâmetros, tags e status)
+- **Catálogo completo:** [`public/catalog.json`](public/catalog.json) (20 efeitos, com parâmetros, tags e status)
 - **Regras para agentes:** [`AGENTS.md`](AGENTS.md)
 - **Integração passo a passo:** [`docs/INTEGRATION.md`](docs/INTEGRATION.md)
 - **Histórico de versões:** [`CHANGELOG.md`](CHANGELOG.md)
@@ -24,6 +24,7 @@ Cada efeito respeita `prefers-reduced-motion`, pausa fora da tela, tem fallback 
 | ID | Efeito | O que faz | Tecnologia |
 |---|---|---|---|
 | `motion-photo-sequence` | Travessia fotográfica | Sequência fotográfica com zoom e pan contínuos, transições em loop, reprodução automática independente da rolagem. Não representa movimento físico independente dos veículos. | CSS transforms / native scroll |
+| `motion-photo-atmosphere` | Atmosfera fotográfica | Neve em camadas com vento, neblina no vale ou poeira ao sol sobre uma foto real | WebGL / GLSL |
 | `motion-cinematic-dissolve` | Cinematic Dissolve | Duas fotografias se fundem por uma máscara gradual com ruído de baixa frequência, leve deslocamento e mistura em luz linear. Câmera contínua nas duas texturas. Não simula movimento físico. | WebGL / GLSL |
 
 ### 3D (Three.js)
@@ -57,12 +58,13 @@ Todos os rótulos de desempenho são estimativas, não medições em aparelho.
 **Opção 1: instalar como dependência fixada em uma versão (recomendado).** Uma correção na biblioteca chega a todos os sites quando a versão é atualizada.
 
 ```bash
-npm i github:Joaovsr98/vn-motion#v1.2.0
+npm i github:Joaovsr98/vn-motion#v1.3.0
 ```
 
 ```js
 import {mountCinematic} from 'vn-motion/cinematic';
 import {createDissolve} from 'vn-motion/dissolve';
+import {mountAtmosphere} from 'vn-motion/atmosphere';
 import {mountPhotoSequence, mountAutoplaySequence} from 'vn-motion/photo-sequence';
 import {mountEffect} from 'vn-motion/ui';
 import 'vn-motion/ui.css';
@@ -71,7 +73,7 @@ import {MotionEngine} from 'vn-motion/three'; // exige three@0.169.0
 
 **Opção 2: copiar o módulo.** Copie o arquivo de `lib/` para o projeto e registre no topo a versão de origem (por exemplo, `// VN Motion 1.2.0, lib/dissolve.js`).
 
-Os módulos de `lib/cinematic.js`, `lib/dissolve.js`, `lib/photo-sequence.js` e `lib/ui.js` não têm dependências. Os efeitos 3D (`lib/three/`) usam Three.js 0.169.0 e o modelo em `public/models/`.
+Os módulos de `lib/cinematic.js`, `lib/dissolve.js`, `lib/atmosphere.js`, `lib/photo-sequence.js` e `lib/ui.js` não têm dependências. Os efeitos 3D (`lib/three/`) usam Three.js 0.169.0 e o modelo em `public/models/`.
 
 ## Estrutura
 
@@ -79,6 +81,7 @@ Os módulos de `lib/cinematic.js`, `lib/dissolve.js`, `lib/photo-sequence.js` e 
 lib/                 código da biblioteca (é o que os sites importam)
   cinematic.js       cenas em WebGL nativo: kart, truck, globe
   dissolve.js        transição entre duas fotos em GLSL
+  atmosphere.js      neve, neblina e poeira sobre fotos reais
   photo-sequence.js  sequência fotográfica por rolagem ou automática
   ui.js, ui.css      oito efeitos de interface
   three/             motor Three.js: órbita, partículas, terreno, shader, GLTF, foto e vídeo
