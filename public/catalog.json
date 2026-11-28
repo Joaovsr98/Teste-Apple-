@@ -1,9 +1,9 @@
 {
   "name": "VN Motion",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "purpose": "Internal reusable animation reference for AI coding agents. Prefer exact catalog IDs and source reuse over inventing effects. Demos are optional; read code and docs first.",
-  "repository": "https://github.com/Joaovsr98/Teste-Apple-/tree/feat/vn-motion-engine",
-  "access": "Public GitHub branch; preview hosting may require Vercel authentication.",
+  "repository": "https://github.com/Joaovsr98/vn-motion",
+  "access": "Repositório GitHub da VN Bueno Digital (branch main). Instale fixando uma versão: npm i github:Joaovsr98/vn-motion#v1.2.0.",
   "instructions": "AGENTS.md",
   "effects": [
     {
@@ -20,24 +20,24 @@
       ],
       "source": [
         {
-          "path": "src/engine.js",
-          "url": "https://github.com/Joaovsr98/Teste-Apple-/blob/feat/vn-motion-engine/src/engine.js"
+          "path": "lib/three/engine.js",
+          "url": "https://github.com/Joaovsr98/vn-motion/blob/main/lib/three/engine.js"
         },
         {
-          "path": "src/scenes.js",
-          "url": "https://github.com/Joaovsr98/Teste-Apple-/blob/feat/vn-motion-engine/src/scenes.js"
+          "path": "lib/three/scenes.js",
+          "url": "https://github.com/Joaovsr98/vn-motion/blob/main/lib/three/scenes.js"
         },
         {
-          "path": "src/advanced.js",
-          "url": "https://github.com/Joaovsr98/Teste-Apple-/blob/feat/vn-motion-engine/src/advanced.js"
+          "path": "lib/three/advanced.js",
+          "url": "https://github.com/Joaovsr98/vn-motion/blob/main/lib/three/advanced.js"
         },
         {
-          "path": "src/math.mjs",
-          "url": "https://github.com/Joaovsr98/Teste-Apple-/blob/feat/vn-motion-engine/src/math.mjs"
+          "path": "lib/three/math.mjs",
+          "url": "https://github.com/Joaovsr98/vn-motion/blob/main/lib/three/math.mjs"
         },
         {
-          "path": "src/performance.mjs",
-          "url": "https://github.com/Joaovsr98/Teste-Apple-/blob/feat/vn-motion-engine/src/performance.mjs"
+          "path": "lib/three/performance.mjs",
+          "url": "https://github.com/Joaovsr98/vn-motion/blob/main/lib/three/performance.mjs"
         }
       ],
       "demo": "#studio",
@@ -82,24 +82,24 @@
       ],
       "source": [
         {
-          "path": "src/engine.js",
-          "url": "https://github.com/Joaovsr98/Teste-Apple-/blob/feat/vn-motion-engine/src/engine.js"
+          "path": "lib/three/engine.js",
+          "url": "https://github.com/Joaovsr98/vn-motion/blob/main/lib/three/engine.js"
         },
         {
-          "path": "src/scenes.js",
-          "url": "https://github.com/Joaovsr98/Teste-Apple-/blob/feat/vn-motion-engine/src/scenes.js"
+          "path": "lib/three/scenes.js",
+          "url": "https://github.com/Joaovsr98/vn-motion/blob/main/lib/three/scenes.js"
         },
         {
-          "path": "src/advanced.js",
-          "url": "https://github.com/Joaovsr98/Teste-Apple-/blob/feat/vn-motion-engine/src/advanced.js"
+          "path": "lib/three/advanced.js",
+          "url": "https://github.com/Joaovsr98/vn-motion/blob/main/lib/three/advanced.js"
         },
         {
-          "path": "src/math.mjs",
-          "url": "https://github.com/Joaovsr98/Teste-Apple-/blob/feat/vn-motion-engine/src/math.mjs"
+          "path": "lib/three/math.mjs",
+          "url": "https://github.com/Joaovsr98/vn-motion/blob/main/lib/three/math.mjs"
         },
         {
-          "path": "src/performance.mjs",
-          "url": "https://github.com/Joaovsr98/Teste-Apple-/blob/feat/vn-motion-engine/src/performance.mjs"
+          "path": "lib/three/performance.mjs",
+          "url": "https://github.com/Joaovsr98/vn-motion/blob/main/lib/three/performance.mjs"
         }
       ],
       "demo": "#studio",
@@ -144,24 +144,24 @@
       ],
       "source": [
         {
-          "path": "src/engine.js",
-          "url": "https://github.com/Joaovsr98/Teste-Apple-/blob/feat/vn-motion-engine/src/engine.js"
+          "path": "lib/three/engine.js",
+          "url": "https://github.com/Joaovsr98/vn-motion/blob/main/lib/three/engine.js"
         },
         {
-          "path": "src/scenes.js",
-          "url": "https://github.com/Joaovsr98/Teste-Apple-/blob/feat/vn-motion-engine/src/scenes.js"
+          "path": "lib/three/scenes.js",
+          "url": "https://github.com/Joaovsr98/vn-motion/blob/main/lib/three/scenes.js"
         },
         {
-          "path": "src/advanced.js",
-          "url": "https://github.com/Joaovsr98/Teste-Apple-/blob/feat/vn-motion-engine/src/advanced.js"
+          "path": "lib/three/advanced.js",
+          "url": "https://github.com/Joaovsr98/vn-motion/blob/main/lib/three/advanced.js"
         },
         {
-          "path": "src/math.mjs",
-          "url": "https://github.com/Joaovsr98/Teste-Apple-/blob/feat/vn-motion-engine/src/math.mjs"
+          "path": "lib/three/math.mjs",
+          "url": "https://github.com/Joaovsr98/vn-motion/blob/main/lib/three/math.mjs"
         },
         {
-          "path": "src/performance.mjs",
-          "url": "https://github.com/Joaovsr98/Teste-Apple-/blob/feat/vn-motion-engine/src/performance.mjs"
+          "path": "lib/three/performance.mjs",
+          "url": "https://github.com/Joaovsr98/vn-motion/blob/main/lib/three/performance.mjs"
         }
       ],
       "demo": "#studio",
@@ -206,24 +206,24 @@
       ],
       "source": [
         {
-          "path": "src/engine.js",
-          "url": "https://github.com/Joaovsr98/Teste-Apple-/blob/feat/vn-motion-engine/src/engine.js"
+          "path": "lib/three/engine.js",
+          "url": "https://github.com/Joaovsr98/vn-motion/blob/main/lib/three/engine.js"
         },
         {
-          "path": "src/scenes.js",
-          "url": "https://github.com/Joaovsr98/Teste-Apple-/blob/feat/vn-motion-engine/src/scenes.js"
+          "path": "lib/three/scenes.js",
+          "url": "https://github.com/Joaovsr98/vn-motion/blob/main/lib/three/scenes.js"
         },
         {
-          "path": "src/advanced.js",
-          "url": "https://github.com/Joaovsr98/Teste-Apple-/blob/feat/vn-motion-engine/src/advanced.js"
+          "path": "lib/three/advanced.js",
+          "url": "https://github.com/Joaovsr98/vn-motion/blob/main/lib/three/advanced.js"
         },
         {
-          "path": "src/math.mjs",
-          "url": "https://github.com/Joaovsr98/Teste-Apple-/blob/feat/vn-motion-engine/src/math.mjs"
+          "path": "lib/three/math.mjs",
+          "url": "https://github.com/Joaovsr98/vn-motion/blob/main/lib/three/math.mjs"
         },
         {
-          "path": "src/performance.mjs",
-          "url": "https://github.com/Joaovsr98/Teste-Apple-/blob/feat/vn-motion-engine/src/performance.mjs"
+          "path": "lib/three/performance.mjs",
+          "url": "https://github.com/Joaovsr98/vn-motion/blob/main/lib/three/performance.mjs"
         }
       ],
       "demo": "#studio",
@@ -268,32 +268,32 @@
       ],
       "source": [
         {
-          "path": "src/engine.js",
-          "url": "https://github.com/Joaovsr98/Teste-Apple-/blob/feat/vn-motion-engine/src/engine.js"
+          "path": "lib/three/engine.js",
+          "url": "https://github.com/Joaovsr98/vn-motion/blob/main/lib/three/engine.js"
         },
         {
-          "path": "src/scenes.js",
-          "url": "https://github.com/Joaovsr98/Teste-Apple-/blob/feat/vn-motion-engine/src/scenes.js"
+          "path": "lib/three/scenes.js",
+          "url": "https://github.com/Joaovsr98/vn-motion/blob/main/lib/three/scenes.js"
         },
         {
-          "path": "src/advanced.js",
-          "url": "https://github.com/Joaovsr98/Teste-Apple-/blob/feat/vn-motion-engine/src/advanced.js"
+          "path": "lib/three/advanced.js",
+          "url": "https://github.com/Joaovsr98/vn-motion/blob/main/lib/three/advanced.js"
         },
         {
-          "path": "src/math.mjs",
-          "url": "https://github.com/Joaovsr98/Teste-Apple-/blob/feat/vn-motion-engine/src/math.mjs"
+          "path": "lib/three/math.mjs",
+          "url": "https://github.com/Joaovsr98/vn-motion/blob/main/lib/three/math.mjs"
         },
         {
-          "path": "src/performance.mjs",
-          "url": "https://github.com/Joaovsr98/Teste-Apple-/blob/feat/vn-motion-engine/src/performance.mjs"
+          "path": "lib/three/performance.mjs",
+          "url": "https://github.com/Joaovsr98/vn-motion/blob/main/lib/three/performance.mjs"
         },
         {
           "path": "public/models/prism.gltf",
-          "url": "https://github.com/Joaovsr98/Teste-Apple-/blob/feat/vn-motion-engine/public/models/prism.gltf"
+          "url": "https://github.com/Joaovsr98/vn-motion/blob/main/public/models/prism.gltf"
         },
         {
           "path": "public/models/prism.bin",
-          "url": "https://github.com/Joaovsr98/Teste-Apple-/blob/feat/vn-motion-engine/public/models/prism.bin"
+          "url": "https://github.com/Joaovsr98/vn-motion/blob/main/public/models/prism.bin"
         }
       ],
       "demo": "#studio",
@@ -339,24 +339,24 @@
       ],
       "source": [
         {
-          "path": "src/engine.js",
-          "url": "https://github.com/Joaovsr98/Teste-Apple-/blob/feat/vn-motion-engine/src/engine.js"
+          "path": "lib/three/engine.js",
+          "url": "https://github.com/Joaovsr98/vn-motion/blob/main/lib/three/engine.js"
         },
         {
-          "path": "src/scenes.js",
-          "url": "https://github.com/Joaovsr98/Teste-Apple-/blob/feat/vn-motion-engine/src/scenes.js"
+          "path": "lib/three/scenes.js",
+          "url": "https://github.com/Joaovsr98/vn-motion/blob/main/lib/three/scenes.js"
         },
         {
-          "path": "src/advanced.js",
-          "url": "https://github.com/Joaovsr98/Teste-Apple-/blob/feat/vn-motion-engine/src/advanced.js"
+          "path": "lib/three/advanced.js",
+          "url": "https://github.com/Joaovsr98/vn-motion/blob/main/lib/three/advanced.js"
         },
         {
-          "path": "src/math.mjs",
-          "url": "https://github.com/Joaovsr98/Teste-Apple-/blob/feat/vn-motion-engine/src/math.mjs"
+          "path": "lib/three/math.mjs",
+          "url": "https://github.com/Joaovsr98/vn-motion/blob/main/lib/three/math.mjs"
         },
         {
-          "path": "src/performance.mjs",
-          "url": "https://github.com/Joaovsr98/Teste-Apple-/blob/feat/vn-motion-engine/src/performance.mjs"
+          "path": "lib/three/performance.mjs",
+          "url": "https://github.com/Joaovsr98/vn-motion/blob/main/lib/three/performance.mjs"
         }
       ],
       "demo": "#studio",
@@ -426,16 +426,16 @@
       ],
       "source": [
         {
-          "path": "src/ui.js",
-          "url": "https://github.com/Joaovsr98/Teste-Apple-/blob/feat/vn-motion-engine/src/ui.js"
+          "path": "lib/ui.js",
+          "url": "https://github.com/Joaovsr98/vn-motion/blob/main/lib/ui.js"
         },
         {
-          "path": "src/ui-math.mjs",
-          "url": "https://github.com/Joaovsr98/Teste-Apple-/blob/feat/vn-motion-engine/src/ui-math.mjs"
+          "path": "lib/ui-math.mjs",
+          "url": "https://github.com/Joaovsr98/vn-motion/blob/main/lib/ui-math.mjs"
         },
         {
-          "path": "src/ui.css",
-          "url": "https://github.com/Joaovsr98/Teste-Apple-/blob/feat/vn-motion-engine/src/ui.css"
+          "path": "lib/ui.css",
+          "url": "https://github.com/Joaovsr98/vn-motion/blob/main/lib/ui.css"
         }
       ],
       "demo": "#ui-studio",
@@ -478,16 +478,16 @@
       ],
       "source": [
         {
-          "path": "src/ui.js",
-          "url": "https://github.com/Joaovsr98/Teste-Apple-/blob/feat/vn-motion-engine/src/ui.js"
+          "path": "lib/ui.js",
+          "url": "https://github.com/Joaovsr98/vn-motion/blob/main/lib/ui.js"
         },
         {
-          "path": "src/ui-math.mjs",
-          "url": "https://github.com/Joaovsr98/Teste-Apple-/blob/feat/vn-motion-engine/src/ui-math.mjs"
+          "path": "lib/ui-math.mjs",
+          "url": "https://github.com/Joaovsr98/vn-motion/blob/main/lib/ui-math.mjs"
         },
         {
-          "path": "src/ui.css",
-          "url": "https://github.com/Joaovsr98/Teste-Apple-/blob/feat/vn-motion-engine/src/ui.css"
+          "path": "lib/ui.css",
+          "url": "https://github.com/Joaovsr98/vn-motion/blob/main/lib/ui.css"
         }
       ],
       "demo": "#ui-studio",
@@ -530,16 +530,16 @@
       ],
       "source": [
         {
-          "path": "src/ui.js",
-          "url": "https://github.com/Joaovsr98/Teste-Apple-/blob/feat/vn-motion-engine/src/ui.js"
+          "path": "lib/ui.js",
+          "url": "https://github.com/Joaovsr98/vn-motion/blob/main/lib/ui.js"
         },
         {
-          "path": "src/ui-math.mjs",
-          "url": "https://github.com/Joaovsr98/Teste-Apple-/blob/feat/vn-motion-engine/src/ui-math.mjs"
+          "path": "lib/ui-math.mjs",
+          "url": "https://github.com/Joaovsr98/vn-motion/blob/main/lib/ui-math.mjs"
         },
         {
-          "path": "src/ui.css",
-          "url": "https://github.com/Joaovsr98/Teste-Apple-/blob/feat/vn-motion-engine/src/ui.css"
+          "path": "lib/ui.css",
+          "url": "https://github.com/Joaovsr98/vn-motion/blob/main/lib/ui.css"
         }
       ],
       "demo": "#ui-studio",
@@ -582,16 +582,16 @@
       ],
       "source": [
         {
-          "path": "src/ui.js",
-          "url": "https://github.com/Joaovsr98/Teste-Apple-/blob/feat/vn-motion-engine/src/ui.js"
+          "path": "lib/ui.js",
+          "url": "https://github.com/Joaovsr98/vn-motion/blob/main/lib/ui.js"
         },
         {
-          "path": "src/ui-math.mjs",
-          "url": "https://github.com/Joaovsr98/Teste-Apple-/blob/feat/vn-motion-engine/src/ui-math.mjs"
+          "path": "lib/ui-math.mjs",
+          "url": "https://github.com/Joaovsr98/vn-motion/blob/main/lib/ui-math.mjs"
         },
         {
-          "path": "src/ui.css",
-          "url": "https://github.com/Joaovsr98/Teste-Apple-/blob/feat/vn-motion-engine/src/ui.css"
+          "path": "lib/ui.css",
+          "url": "https://github.com/Joaovsr98/vn-motion/blob/main/lib/ui.css"
         }
       ],
       "demo": "#ui-studio",
@@ -634,16 +634,16 @@
       ],
       "source": [
         {
-          "path": "src/ui.js",
-          "url": "https://github.com/Joaovsr98/Teste-Apple-/blob/feat/vn-motion-engine/src/ui.js"
+          "path": "lib/ui.js",
+          "url": "https://github.com/Joaovsr98/vn-motion/blob/main/lib/ui.js"
         },
         {
-          "path": "src/ui-math.mjs",
-          "url": "https://github.com/Joaovsr98/Teste-Apple-/blob/feat/vn-motion-engine/src/ui-math.mjs"
+          "path": "lib/ui-math.mjs",
+          "url": "https://github.com/Joaovsr98/vn-motion/blob/main/lib/ui-math.mjs"
         },
         {
-          "path": "src/ui.css",
-          "url": "https://github.com/Joaovsr98/Teste-Apple-/blob/feat/vn-motion-engine/src/ui.css"
+          "path": "lib/ui.css",
+          "url": "https://github.com/Joaovsr98/vn-motion/blob/main/lib/ui.css"
         }
       ],
       "demo": "#ui-studio",
@@ -686,16 +686,16 @@
       ],
       "source": [
         {
-          "path": "src/ui.js",
-          "url": "https://github.com/Joaovsr98/Teste-Apple-/blob/feat/vn-motion-engine/src/ui.js"
+          "path": "lib/ui.js",
+          "url": "https://github.com/Joaovsr98/vn-motion/blob/main/lib/ui.js"
         },
         {
-          "path": "src/ui-math.mjs",
-          "url": "https://github.com/Joaovsr98/Teste-Apple-/blob/feat/vn-motion-engine/src/ui-math.mjs"
+          "path": "lib/ui-math.mjs",
+          "url": "https://github.com/Joaovsr98/vn-motion/blob/main/lib/ui-math.mjs"
         },
         {
-          "path": "src/ui.css",
-          "url": "https://github.com/Joaovsr98/Teste-Apple-/blob/feat/vn-motion-engine/src/ui.css"
+          "path": "lib/ui.css",
+          "url": "https://github.com/Joaovsr98/vn-motion/blob/main/lib/ui.css"
         }
       ],
       "demo": "#ui-studio",
@@ -738,16 +738,16 @@
       ],
       "source": [
         {
-          "path": "src/ui.js",
-          "url": "https://github.com/Joaovsr98/Teste-Apple-/blob/feat/vn-motion-engine/src/ui.js"
+          "path": "lib/ui.js",
+          "url": "https://github.com/Joaovsr98/vn-motion/blob/main/lib/ui.js"
         },
         {
-          "path": "src/ui-math.mjs",
-          "url": "https://github.com/Joaovsr98/Teste-Apple-/blob/feat/vn-motion-engine/src/ui-math.mjs"
+          "path": "lib/ui-math.mjs",
+          "url": "https://github.com/Joaovsr98/vn-motion/blob/main/lib/ui-math.mjs"
         },
         {
-          "path": "src/ui.css",
-          "url": "https://github.com/Joaovsr98/Teste-Apple-/blob/feat/vn-motion-engine/src/ui.css"
+          "path": "lib/ui.css",
+          "url": "https://github.com/Joaovsr98/vn-motion/blob/main/lib/ui.css"
         }
       ],
       "demo": "#ui-studio",
@@ -790,16 +790,16 @@
       ],
       "source": [
         {
-          "path": "src/ui.js",
-          "url": "https://github.com/Joaovsr98/Teste-Apple-/blob/feat/vn-motion-engine/src/ui.js"
+          "path": "lib/ui.js",
+          "url": "https://github.com/Joaovsr98/vn-motion/blob/main/lib/ui.js"
         },
         {
-          "path": "src/ui-math.mjs",
-          "url": "https://github.com/Joaovsr98/Teste-Apple-/blob/feat/vn-motion-engine/src/ui-math.mjs"
+          "path": "lib/ui-math.mjs",
+          "url": "https://github.com/Joaovsr98/vn-motion/blob/main/lib/ui-math.mjs"
         },
         {
-          "path": "src/ui.css",
-          "url": "https://github.com/Joaovsr98/Teste-Apple-/blob/feat/vn-motion-engine/src/ui.css"
+          "path": "lib/ui.css",
+          "url": "https://github.com/Joaovsr98/vn-motion/blob/main/lib/ui.css"
         }
       ],
       "demo": "#ui-studio",
@@ -844,8 +844,8 @@
       ],
       "source": [
         {
-          "path": "public/motion/cinematic.js",
-          "url": "https://github.com/Joaovsr98/Teste-Apple-/blob/feat/vn-motion-engine/public/motion/cinematic.js"
+          "path": "lib/cinematic.js",
+          "url": "https://github.com/Joaovsr98/vn-motion/blob/main/lib/cinematic.js"
         }
       ],
       "demo": "#cinematic-studio",
@@ -891,8 +891,8 @@
       ],
       "source": [
         {
-          "path": "public/motion/cinematic.js",
-          "url": "https://github.com/Joaovsr98/Teste-Apple-/blob/feat/vn-motion-engine/public/motion/cinematic.js"
+          "path": "lib/cinematic.js",
+          "url": "https://github.com/Joaovsr98/vn-motion/blob/main/lib/cinematic.js"
         }
       ],
       "demo": "#cinematic-studio",
@@ -937,8 +937,8 @@
       ],
       "source": [
         {
-          "path": "public/motion/cinematic.js",
-          "url": "https://github.com/Joaovsr98/Teste-Apple-/blob/feat/vn-motion-engine/public/motion/cinematic.js"
+          "path": "lib/cinematic.js",
+          "url": "https://github.com/Joaovsr98/vn-motion/blob/main/lib/cinematic.js"
         }
       ],
       "demo": "#cinematic-studio",
@@ -984,8 +984,8 @@
       ],
       "source": [
         {
-          "path": "public/motion/photo-sequence.js",
-          "url": "https://github.com/Joaovsr98/Teste-Apple-/blob/feat/vn-motion-engine/public/motion/photo-sequence.js"
+          "path": "lib/photo-sequence.js",
+          "url": "https://github.com/Joaovsr98/vn-motion/blob/main/lib/photo-sequence.js"
         }
       ],
       "performance": {
@@ -1027,8 +1027,8 @@
       ],
       "source": [
         {
-          "path": "public/motion/dissolve.js",
-          "url": "https://github.com/Joaovsr98/Teste-Apple-/blob/feat/vn-motion-engine/public/motion/dissolve.js"
+          "path": "lib/dissolve.js",
+          "url": "https://github.com/Joaovsr98/vn-motion/blob/main/lib/dissolve.js"
         }
       ],
       "performance": {

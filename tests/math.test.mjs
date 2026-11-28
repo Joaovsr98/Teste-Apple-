@@ -1,4 +1,4 @@
-import test from "node:test";import assert from "node:assert/strict";import {clamp,smooth,chapterAt,normalize,pixelRatio,stepTime,defaults,acceptsPhoto} from "../src/math.mjs";
+import test from "node:test";import assert from "node:assert/strict";import {clamp,smooth,chapterAt,normalize,pixelRatio,stepTime,defaults,acceptsPhoto} from "../lib/three/math.mjs";
 test("clamp bounds",()=>{assert.equal(clamp(-1),0);assert.equal(clamp(2),1);assert.equal(clamp(.4),.4)});
 test("smooth endpoints",()=>{assert.equal(smooth(0),0);assert.equal(smooth(.5),.5);assert.equal(smooth(1),1)});
 test("chapter boundaries",()=>{assert.equal(chapterAt(0),0);assert.equal(chapterAt(1/3),1);assert.equal(chapterAt(2/3),2);assert.equal(chapterAt(1),2)});

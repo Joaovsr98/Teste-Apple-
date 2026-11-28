@@ -1,4 +1,4 @@
-import test from "node:test";import assert from "node:assert/strict";import {MEDIA_DEFAULTS,normalizeMedia,mediaFrame,mediaTransform} from "../src/math.mjs";
+import test from "node:test";import assert from "node:assert/strict";import {MEDIA_DEFAULTS,normalizeMedia,mediaFrame,mediaTransform} from "../lib/three/math.mjs";
 test("media defaults",()=>assert.deepEqual(normalizeMedia(),MEDIA_DEFAULTS));
 test("media clamps and rejects invalid values",()=>assert.deepEqual(normalizeMedia({zoom:9,x:-8,y:5,motion:"bad",fit:"bad"}),{zoom:2.5,x:-1,y:1,motion:"cinema",fit:"contain"}));
 test("portrait contain preserves ratio and fills available height",()=>{const f=mediaFrame(.5,.8,6);assert.equal(f.height,6);assert.equal(f.width,3);assert.ok(f.width<=f.viewWidth)});

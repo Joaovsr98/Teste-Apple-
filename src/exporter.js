@@ -1,10 +1,10 @@
 import {makeZip} from "./zip.mjs";
-import engine from "./engine.js?raw";
-import scenes from "./scenes.js?raw";
-import advanced from "./advanced.js?raw";
-import math from "./math.mjs?raw";
-import perf from "./performance.mjs?raw";
-import types from "./engine.d.ts?raw";
+import engine from "../lib/three/engine.js?raw";
+import scenes from "../lib/three/scenes.js?raw";
+import advanced from "../lib/three/advanced.js?raw";
+import math from "../lib/three/math.mjs?raw";
+import perf from "../lib/three/performance.mjs?raw";
+import types from "../lib/three/engine.d.ts?raw";
 import manifest from "../package.json";
 export function download(data,name,type){const url=URL.createObjectURL(new Blob([data],{type})),a=document.createElement("a");a.href=url;a.download=name;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1500)}
 export async function exportComponent(config){

@@ -1,23 +1,106 @@
-# VN Motion 1.0 — AI-first motion library
-Read AGENTS.md, public/catalog.json, docs/INTEGRATION.md. 18 effects: six Three.js, eight UI, three cinematic native WebGL and one photographic sequence. Demo studio is secondary. Run npm install && npm run check. All new scenes are conceptual and require visual validation.
+# VN Motion
 
-# VN Motion Engine 0.7.0
-Núcleo experimental da VN Bueno Digital. Three.js, WebGL, GSAP/ScrollTrigger e Lenis. Node 22: npm install; npm run dev; npm run check (audit, testes, build).
+Biblioteca de movimento da **VN Bueno Digital**: efeitos cinematográficos, fotográficos, 3D e de interface prontos para reutilizar nos sites dos clientes. Versão **1.2.0**.
 
-Fases 1–5: pesquisa, motor modular, seis cenas (órbita, partículas, terreno, shader GLSL, GLTF original, foto/vídeo local), iluminação ambiental/reflexos PMREM, áudio sintetizado opt-in, controle de velocidade, intensidade, cor e qualidade; DPR adaptativo, limite de 30 FPS em mobile, suspensão offscreen, fallback e redução de movimento; painel FPS/DPR/draw calls; export JSON e ZIP com projeto Vite independente.
+Cada efeito respeita `prefers-reduced-motion`, pausa fora da tela, tem fallback estático e limpa os recursos ao desmontar. O catálogo é legível por pessoas e por agentes de IA.
 
-API: MotionEngine(canvas, options), configure, render(dt), progress, paused, visible, setPhoto, setVideo, diagnostics, dispose. Contratos TypeScript em engine.d.ts; implementação JS. O ZIP exportado inclui dependências declaradas, código, modelo e preset, não inclui mídia privada. Modelo e textura procedural originais. Nenhum upload de mídia. Áudio não inicia automaticamente.
+- **Catálogo completo:** [`public/catalog.json`](public/catalog.json) (19 efeitos, com parâmetros, tags e status)
+- **Regras para agentes:** [`AGENTS.md`](AGENTS.md)
+- **Integração passo a passo:** [`docs/INTEGRATION.md`](docs/INTEGRATION.md)
+- **Histórico de versões:** [`CHANGELOG.md`](CHANGELOG.md)
 
-Pendências: teste físico Safari/iPhone, profiling de GPU/memória, teste E2E do ZIP e integração em sites clientes. Não publicar em produção sem validar. Nenhum custo de infraestrutura novo.
+## Efeitos
 
-## VN Motion UI
-Oito efeitos originais CSS/SVG/Canvas 2D: onda, campo interativo, desenho, morph, vidro, scroll snap, tipografia e botão magnético. Playground dedicado, progresso manual, controles, movimento reduzido, suspensão fora da tela e ZIP estático sem dependências. Total de 14 presets entre UI e 3D. Referências conceituais: estudo do webarchive fornecido; nenhum código ou mídia copiado. Testes de geometria e validação; interação visual e ZIP em navegador físico pendentes.
+### Cinema (WebGL nativo, sem dependências)
 
-## 0.6.1
-Corrige inversão vertical de fotos importadas: decodificação EXIF no navegador, conversão para CanvasTexture com flipY explícito, resolução máxima de 2048 px e fallback HTMLImageElement. O consumidor permanece responsável por fechar ImageBitmap após setPhoto. Vídeo mantém VideoTexture nativa. Validação física Safari ainda necessária.
+| ID | Efeito | O que faz | Tecnologia |
+|---|---|---|---|
+| `motion-kart-chase` | Kart Chase | Três karts em circuito, câmera traseira/aérea/frontal | Native WebGL |
+| `motion-truck-logistics` | Truck Logistics | Carreta em estrada montanhosa com câmera cinematográfica | Native WebGL |
+| `motion-globe-route` | Globe Routes | Globo esquemático com conexões entre pontos sul-americanos | Native WebGL |
 
-## 0.7.0
-Enquadramento responsivo contain/cover, zoom de 0.5 a 2.5, deslocamento X/Y, cinco modos de animação fotográfica/vídeo, prévia sticky mobile. Configurações incluídas no JSON e ZIP. CanvasTexture corrigida em 0.6.1 preservada. Otimizações: Lenis desligado em touch/mobile, PMREM criado sob demanda, render estático quando não há alterações, vídeo pausado fora da tela. Medições reais de consumo de bateria e memória ainda pendentes.
+### Fotografia (fotos reais com movimento)
 
-## 1.0.1
-Added photo sequence and recorded owner rejection of geometric truck for Mondel; realistic photos with separate readable text are preferred for that client. Customer assets remain in the client repository.
+| ID | Efeito | O que faz | Tecnologia |
+|---|---|---|---|
+| `motion-photo-sequence` | Travessia fotográfica | Sequência fotográfica com zoom e pan contínuos, transições em loop, reprodução automática independente da rolagem. Não representa movimento físico independente dos veículos. | CSS transforms / native scroll |
+| `motion-cinematic-dissolve` | Cinematic Dissolve | Duas fotografias se fundem por uma máscara gradual com ruído de baixa frequência, leve deslocamento e mistura em luz linear. Câmera contínua nas duas texturas. Não simula movimento físico. | WebGL / GLSL |
+
+### 3D (Three.js)
+
+| ID | Efeito | O que faz | Tecnologia |
+|---|---|---|---|
+| `motion-orbit` | Órbita metálica | Anéis, objeto metálico e câmera orbital | Three.js / WebGL |
+| `motion-particles` | Nebulosa | 2800 pontos e rotação tridimensional | Three.js / WebGL |
+| `motion-terrain` | Terreno holográfico | Malha ondulada em tempo real | Three.js / WebGL |
+| `motion-shader` | Aurora líquida | Ondas deformadas na GPU | Three.js / WebGL |
+| `motion-model` | Prisma GLTF | Modelo original em rotação | Three.js / WebGL |
+| `motion-photo` | Foto e vídeo cinematográficos | Zoom, pulsação, profundidade e revelação; enquadramento | Three.js / WebGL |
+
+### Interface (CSS, SVG e Canvas, sem dependências)
+
+| ID | Efeito | O que faz | Tecnologia |
+|---|---|---|---|
+| `motion-ui-wave` | Onda paramétrica | Linhas ondulantes | SVG |
+| `motion-ui-field` | Campo interativo | Pontos reagem ao ponteiro | Canvas 2D |
+| `motion-ui-draw` | Desenho progressivo | Traçado de SVG | SVG |
+| `motion-ui-morph` | Transformação geométrica | Círculo em polígono | SVG |
+| `motion-ui-glass` | Vidro em profundidade | Cartão inclina com ponteiro | CSS |
+| `motion-ui-snap` | Galeria com encaixe | Carrossel horizontal | CSS |
+| `motion-ui-type` | Tipografia cinética | Texto em movimento | CSS |
+| `motion-ui-button` | Botão magnético | Botão acompanha ponteiro | CSS |
+
+Todos os rótulos de desempenho são estimativas, não medições em aparelho.
+
+## Usar em um site
+
+**Opção 1: instalar como dependência fixada em uma versão (recomendado).** Uma correção na biblioteca chega a todos os sites quando a versão é atualizada.
+
+```bash
+npm i github:Joaovsr98/vn-motion#v1.2.0
+```
+
+```js
+import {mountCinematic} from 'vn-motion/cinematic';
+import {createDissolve} from 'vn-motion/dissolve';
+import {mountPhotoSequence, mountAutoplaySequence} from 'vn-motion/photo-sequence';
+import {mountEffect} from 'vn-motion/ui';
+import 'vn-motion/ui.css';
+import {MotionEngine} from 'vn-motion/three'; // exige three@0.169.0
+```
+
+**Opção 2: copiar o módulo.** Copie o arquivo de `lib/` para o projeto e registre no topo a versão de origem (por exemplo, `// VN Motion 1.2.0, lib/dissolve.js`).
+
+Os módulos de `lib/cinematic.js`, `lib/dissolve.js`, `lib/photo-sequence.js` e `lib/ui.js` não têm dependências. Os efeitos 3D (`lib/three/`) usam Three.js 0.169.0 e o modelo em `public/models/`.
+
+## Estrutura
+
+```
+lib/                 código da biblioteca (é o que os sites importam)
+  cinematic.js       cenas em WebGL nativo: kart, truck, globe
+  dissolve.js        transição entre duas fotos em GLSL
+  photo-sequence.js  sequência fotográfica por rolagem ou automática
+  ui.js, ui.css      oito efeitos de interface
+  three/             motor Three.js: órbita, partículas, terreno, shader, GLTF, foto e vídeo
+public/              catálogo, índice de animações e modelo 3D servidos pelo estúdio
+src/                 estúdio de demonstração (não é importado pelos sites)
+tests/               testes com node --test
+docs/                integração e registro de experimentos
+labs/design-lab-01/  protótipo de design system que deu origem ao projeto
+```
+
+## Desenvolver
+
+Requer Node 22.
+
+```bash
+npm install
+npm run dev     # estúdio local
+npm run check   # auditoria, testes e build
+```
+
+## Regras
+
+- Não copiar código, fontes, imagens ou vídeos de terceiros.
+- Implementar em branch e validar em aparelho real antes de produção.
+- Ao criar um efeito, atualizar o catálogo, o índice de animações e os testes. Registrar aprovação do dono só quando ela for explícita.

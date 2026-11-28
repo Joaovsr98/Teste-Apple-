@@ -1,4 +1,4 @@
-import test from "node:test";import assert from "node:assert/strict";import {UI_PRESETS,UI_DEFAULTS,normalizeUI,wavePath,morphPath,repel,phase} from "../src/ui-math.mjs";
+import test from "node:test";import assert from "node:assert/strict";import {UI_PRESETS,UI_DEFAULTS,normalizeUI,wavePath,morphPath,repel,phase} from "../lib/ui-math.mjs";
 test("eight unique UI presets",()=>{assert.equal(UI_PRESETS.length,8);assert.equal(new Set(UI_PRESETS.map(p=>p.id)).size,8)});
 test("UI normalization rejects unsupported values",()=>assert.deepEqual(normalizeUI({preset:"bad",speed:NaN,accent:"url(bad)",progress:null,autoplay:"yes"}),UI_DEFAULTS));
 test("UI range limits and pause",()=>{const c=normalizeUI({speed:9,intensity:0,progress:-1,autoplay:false});assert.equal(c.speed,2);assert.equal(c.intensity,.25);assert.equal(c.progress,0);assert.equal(c.autoplay,false)});

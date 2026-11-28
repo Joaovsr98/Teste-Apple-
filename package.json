@@ -1,11 +1,34 @@
 {
-  "name": "vn-motion-engine",
-  "version": "1.1.0",
+  "name": "vn-motion",
+  "version": "1.2.0",
+  "description": "Biblioteca de movimento da VN Bueno Digital: efeitos cinematográficos, fotográficos, 3D e de interface prontos para reutilizar nos sites.",
   "private": true,
   "type": "module",
   "engines": {
     "node": "22.x"
   },
+  "exports": {
+    "./cinematic": "./lib/cinematic.js",
+    "./dissolve": "./lib/dissolve.js",
+    "./photo-sequence": "./lib/photo-sequence.js",
+    "./ui": "./lib/ui.js",
+    "./ui-math": "./lib/ui-math.mjs",
+    "./ui.css": "./lib/ui.css",
+    "./three": {
+      "types": "./lib/three/engine.d.ts",
+      "default": "./lib/three/engine.js"
+    },
+    "./catalog.json": "./public/catalog.json"
+  },
+  "files": [
+    "lib",
+    "public/catalog.json",
+    "public/animations.json",
+    "public/models",
+    "AGENTS.md",
+    "docs/INTEGRATION.md",
+    "CHANGELOG.md"
+  ],
   "scripts": {
     "dev": "vite",
     "build": "vite build",
@@ -15,11 +38,11 @@
     "audit": "npm audit --audit-level=high"
   },
   "dependencies": {
-    "three": "0.169.0",
-    "gsap": "3.15.1",
-    "lenis": "1.3.29"
+    "three": "0.169.0"
   },
   "devDependencies": {
+    "gsap": "3.15.1",
+    "lenis": "1.3.29",
     "vite": "8.4.0"
   }
 }

@@ -1,4 +1,4 @@
-import test from "node:test";import assert from "node:assert/strict";import {AdaptiveQuality,frameInterval} from "../src/performance.mjs";import {crc32,makeZip} from "../src/zip.mjs";
+import test from "node:test";import assert from "node:assert/strict";import {AdaptiveQuality,frameInterval} from "../lib/three/performance.mjs";import {crc32,makeZip} from "../src/zip.mjs";
 test("adaptive resolution decreases after slow samples",()=>{const a=new AdaptiveQuality();for(let i=0;i<70;i++)a.sample(1/15,"auto",true);assert.ok(a.scale<1&&a.scale>=.65)});
 test("manual quality restores scale",()=>{const a=new AdaptiveQuality();a.scale=.7;for(let i=0;i<62;i++)a.sample(1/60,"high",false);assert.equal(a.scale,1)});
 test("mobile frame budget",()=>assert.ok(frameInterval(true)>frameInterval(false)));

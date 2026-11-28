@@ -5,13 +5,13 @@ fetch("/catalog.json").then(r=>{if(!r.ok)throw Error("catalog");return r.json()}
 import {mountUIStudio} from "./ui-studio.js";
 const uiStudio=mountUIStudio(document.querySelector("#ui-root"));
 import {AmbientAudio} from "./audio.js";
-import {frameInterval} from "./performance.mjs";
+import {frameInterval} from "../lib/three/performance.mjs";
 import {gsap} from "gsap";
 import {ScrollTrigger} from "gsap/ScrollTrigger";
 import Lenis from "lenis";
 import "lenis/dist/lenis.css";
-import {MotionEngine} from "./engine.js";
-import {defaults,normalize,chapterAt,clamp,acceptsPhoto,MEDIA_DEFAULTS,normalizeMedia} from "./math.mjs";
+import {MotionEngine} from "../lib/three/engine.js";
+import {defaults,normalize,chapterAt,clamp,acceptsPhoto,MEDIA_DEFAULTS,normalizeMedia} from "../lib/three/math.mjs";
 gsap.registerPlugin(ScrollTrigger);
 const $=s=>document.querySelector(s),reduced=matchMedia("(prefers-reduced-motion: reduce)");
 const presets=["orbit","particles","terrain","shader","model"],titles=["Tudo em<br>movimento.","A matéria<br>se transforma.","O espaço<br>ganha forma.","A luz<br>ganha vida.","Forma<br>em evolução."],labels=["01 / ORBITAL","02 / PARTICLES","03 / TERRAIN","04 / AURORA","05 / PRISM"],descriptions=["Deslize para atravessar o primeiro universo.","Milhares de partículas, uma única composição.","O terreno responde à câmera e ao tempo.","Ondas calculadas em tempo real na GPU.","Modelo tridimensional original em GLTF."],colors=["#ad9bff","#70e6ff","#e9ac74","#8be7ba","#a3c4ff"];

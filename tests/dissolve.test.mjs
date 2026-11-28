@@ -1,4 +1,4 @@
-import test from 'node:test';import assert from 'node:assert/strict';import {dissolveFrame,coverScale,fragmentSource} from '../public/motion/dissolve.js';
+import test from 'node:test';import assert from 'node:assert/strict';import {dissolveFrame,coverScale,fragmentSource} from '../lib/dissolve.js';
 test('dissolve starts with first photo and ends with second',()=>{assert.equal(dissolveFrame(0).mix,0);assert.equal(dissolveFrame(1).mix,1);assert.ok(dissolveFrame(.58).mix>0&&dissolveFrame(.58).mix<1)});
 test('camera movement and blend are bounded and monotonic',()=>{let prev=0;for(let i=0;i<=100;i++){const f=dissolveFrame(i/100);assert.ok(f.mix>=prev&&f.mix<=1);assert.ok(f.zoomA>=1&&f.zoomB>=1);prev=f.mix}assert.deepEqual(dissolveFrame(NaN),dissolveFrame(0))});
 test('cover scale preserves image geometry for portrait and landscape',()=>{assert.deepEqual(coverScale(.5,2),[1,.25]);assert.deepEqual(coverScale(2,.5),[.25,1]);assert.deepEqual(coverScale(1,1),[1,1])});
