@@ -1,4 +1,4 @@
-import {mountCinematic} from "../public/motion/cinematic.js";
+import {mountCinematic} from "./cinematic.js";
 export function mountCinematicStudio(root){
  const $=s=>root.querySelector(s),canvas=$("canvas"),select=$("select"),slider=$("input[type=range]"),color=$("input[type=color]"),status=$("[role=status]"),pause=$("button"),fallback=$(".cin-fallback");let motion,paused=false;
  try{motion=mountCinematic(canvas,{preset:"truck"});fallback.hidden=true}catch{status.textContent="WebGL indisponível; visual estático.";canvas.hidden=true}

@@ -5,3 +5,5 @@ test("catalog sources exist and metadata complete",()=>{for(const e of c.effects
 test("cinematic options bounded",()=>{assert.deepEqual(options({preset:"bad",speed:8,intensity:0,color:"bad"}),{preset:"truck",speed:2,intensity:.25,color:null,autoplay:true})});
 test("three cinematic meshes are finite and nonempty",()=>{for(const p of CINEMATIC_PRESETS){const g=geometry(p);assert.ok(g.length>1000&&g.length%18===0);assert.ok(g.every(Number.isFinite));assert.ok(path(1,p).every(Number.isFinite))}});
 test("agent public endpoints present",()=>{for(const f of ["catalog.json","animations.json","llms.txt","AGENTS.md","integration.md"])assert.ok(fs.existsSync(new URL("../public/"+f,import.meta.url)))});
+
+test("public and bundled cinematic source identical",()=>assert.equal(fs.readFileSync(new URL("../public/motion/cinematic.js",import.meta.url),"utf8"),fs.readFileSync(new URL("../src/cinematic.js",import.meta.url),"utf8")));
