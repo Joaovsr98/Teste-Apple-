@@ -1,0 +1,23 @@
+/* Selo "Site feito por VN Bueno Digital" — mesmo cartão da AGB/Garagem/Bueno's House (padrão VN Bueno Digital).
+   Centralizado no rodapé; largura cheia até 24rem no celular; espaço extra embaixo no celular para o botão
+   flutuante (WhatsApp) não cobrir. Fonte: a do próprio site. */
+.inv-credito { display: flex; justify-content: center; padding: 2rem 1rem 6.5rem; }
+@media (min-width: 640px) { .inv-credito { padding-bottom: 1.5rem; } }
+.inv-credito a { display: inline-flex; align-items: center; justify-content: center; gap: 0.75rem; width: 100%; max-width: 24rem; min-width: 0; padding: 0.75rem; border-radius: 1rem; border: 1px solid rgba(34, 211, 238, 0.25); background: #0b0f17; box-shadow: 0 0 28px rgba(56, 189, 248, 0.12); text-decoration: none; text-align: left; transition: border-color .2s, box-shadow .2s; }
+.inv-credito a:hover, .inv-credito a:focus-visible { border-color: rgba(34, 211, 238, 0.5); box-shadow: 0 0 34px rgba(168, 85, 247, 0.25); }
+.inv-credito a:focus-visible { outline: 2px solid #67e8f9; outline-offset: 3px; }
+.inv-credito img { width: 48px; height: 48px; flex-shrink: 0; object-fit: contain; transition: transform .2s; }
+.inv-credito a:hover img { transform: scale(1.1); }
+.inv-credito a > span { min-width: 0; overflow-wrap: anywhere; }
+.inv-credito span { display: block; line-height: 1.25; }
+.inv-credito .inv-rotulo { font-size: 11px; text-transform: uppercase; letter-spacing: 0.2em; color: #a3a3a3; }
+.inv-credito .inv-nome { font-size: 1rem; font-weight: 700; color: #f5f5f5; }
+.inv-credito .inv-slogan { font-size: 0.875rem; font-weight: 600; background: linear-gradient(90deg, #67e8f9, #60a5fa 45%, #a78bfa); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.inv-credito .inv-sub { font-size: 0.75rem; color: rgba(103, 232, 249, 0.9); }
+.inv-credito a:hover .inv-sub { color: #a5f3fc; }
+@media (min-width: 640px) {
+  .inv-credito a { padding: 0.75rem 1.25rem; gap: 1rem; }
+  .inv-credito img { width: 56px; height: 56px; }
+  .inv-credito .inv-nome { font-size: 1.125rem; }
+}
+@media (prefers-reduced-motion: reduce) { .inv-credito a, .inv-credito img { transition: none; } .inv-credito a:hover img { transform: none; } }
