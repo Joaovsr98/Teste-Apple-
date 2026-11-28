@@ -1,6 +1,6 @@
 # VN Motion integration
 
-Install pinned to a version: `npm i github:Joaovsr98/vn-motion#v1.3.0`. Import paths: `vn-motion/cinematic`, `vn-motion/dissolve`, `vn-motion/atmosphere`, `vn-motion/photo-sequence`, `vn-motion/ui` (+ `vn-motion/ui.css`), `vn-motion/three`. Copying single files from `lib/` is still supported; keep a header with the source version.
+Install pinned to a version: `npm i github:Joaovsr98/vn-motion#v1.4.0`. Import paths: `vn-motion/cinematic`, `vn-motion/dissolve`, `vn-motion/atmosphere`, `vn-motion/globe`, `vn-motion/marquee`, `vn-motion/word-rotator`, `vn-motion/photo-sequence`, `vn-motion/ui` (+ `vn-motion/ui.css`), `vn-motion/three`. Copying single files from `lib/` is still supported; keep a header with the source version.
 ## Cinematic: kart, truck, globe
 Import from vn-motion/cinematic (or copy lib/cinematic.js; no dependencies). Import mountCinematic; call mountCinematic(canvas,{preset:"truck",color:"#315577",autoplay:true}). Feed setProgress(number 0..1) from native scroll or manual slider. Call setPaused(true) for pause; dispose on cleanup. Catch initialization errors and show a static image. On motion-fallback hide canvas; on motion-restored restore it. Geometry is conceptual, not an exact fleet or map.
 ## UI
@@ -24,3 +24,12 @@ Use createDissolve from lib/dissolve.js with two decoded same-origin images. Kee
 
 ## Photographic atmosphere
 Import mountAtmosphere from vn-motion/atmosphere (or copy lib/atmosphere.js; no dependencies). Put a transparent canvas over the real photo, below any text scrim. mountAtmosphere(canvas,{preset:"snow"}) for snow plus valley fog, {preset:"dust"} for sunlit dust and a warm veil. configure({snow,fog,dust,wind,intensity}) can follow scroll, e.g. fade snow out while a dissolve moves to a warm photo. On the motion-fallback event hide the canvas; the photo stays as the static fallback. Phones get 4 layers, a 0.6 MP budget and ~30 fps; it pauses off screen, in hidden tabs and with reduced motion. This adds weather to a photograph; it does not move the subject.
+
+## Realistic globe
+Import mountGlobe from vn-motion/globe (requires three@0.169.0) and the textures from vn-motion/textures/ (earth-day-2k.webp, earth-day-1k.webp, earth-night-2k.webp, earth-night-1k.webp, earth-water-1k.webp; bundlers emit them as assets). mountGlobe(canvas,{points,routes,focus:{lat,lon},textures:{day,dayMobile,night,nightMobile,water},section}). Points are {id,lat,lon,kind:'matriz'|'apoio'|'atendido'}; routes are {from,to,kind:'main'|'secondary',flow}. With `section` the camera follows that element's scroll; otherwise call setProgress(0..1). Keep a static map underneath: hide it on the canvas "motion-ready" event and keep it on "motion-fallback" (WebGL or texture failure, reduced motion). setActive(id) highlights a point and its routes; project(id) returns CSS pixel coordinates (or null when behind the globe). Credit NASA (see textures/CREDITS.md).
+
+## Marquee
+mountMarquee(track,{speed:40,direction:'left',pauseOnHover:true}). The track's children are cloned once with aria-hidden; wrap the track in an overflow:hidden container. Reduced motion shows the original items without clones or movement.
+
+## Word rotator
+mountWordRotator(span,{words:[...],interval:2400,conjunction:'ou'}). Put the first word in the HTML as the fallback. Screen readers get aria-label "a, b ou c"; reduced motion keeps the first word.

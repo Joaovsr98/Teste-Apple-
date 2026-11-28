@@ -1,9 +1,9 @@
 {
   "name": "VN Motion",
-  "version": "1.3.0",
+  "version": "1.4.0",
   "purpose": "Internal reusable animation reference for AI coding agents. Prefer exact catalog IDs and source reuse over inventing effects. Demos are optional; read code and docs first.",
   "repository": "https://github.com/Joaovsr98/vn-motion",
-  "access": "Repositório GitHub da VN Bueno Digital (branch main). Instale fixando uma versão: npm i github:Joaovsr98/vn-motion#v1.3.0.",
+  "access": "Repositório GitHub da VN Bueno Digital (branch main). Instale fixando uma versão: npm i github:Joaovsr98/vn-motion#v1.4.0.",
   "instructions": "AGENTS.md",
   "effects": [
     {
@@ -1106,6 +1106,137 @@
       },
       "dependencies": [],
       "integration": "Place a transparent canvas over the photo (below text scrims). mountAtmosphere(canvas,{preset:'snow'}); configure({snow,fog,dust}) to follow scroll or a dissolve; dispose on unmount. Hide the canvas on the motion-fallback event; static photo remains."
+    },
+    {
+      "id": "motion-globe-earth",
+      "name": "Globo realista",
+      "group": "cinematic",
+      "preset": "globe-earth",
+      "technology": "Three.js / WebGL",
+      "description": "Terra com imagens reais da NASA: oceano com reflexo do sol, luzes das cidades no lado noturno, nuvens procedurais, atmosfera na borda. Pontos pulsantes e rotas em arco que se desenham com uma luz percorrendo; a câmera voa do Atlântico até a região de foco conforme a rolagem.",
+      "tags": [
+        "globe",
+        "map",
+        "routes",
+        "logistics",
+        "realistic",
+        "scroll",
+        "3d",
+        "desktop",
+        "mobile"
+      ],
+      "source": [
+        {
+          "path": "lib/globe.js",
+          "url": "https://github.com/Joaovsr98/vn-motion/blob/main/lib/globe.js"
+        },
+        {
+          "path": "textures/earth-day-2k.webp",
+          "url": "https://github.com/Joaovsr98/vn-motion/blob/main/textures/earth-day-2k.webp"
+        }
+      ],
+      "performance": {
+        "estimate": "medium",
+        "measured": false,
+        "mobile": "1K textures, 64x48 sphere, 0.9 MP, ~30 fps; pauses off screen, hidden tab and reduced motion"
+      },
+      "approval": "experimental; used in a logistics client preview, visual approval pending",
+      "parameters": {
+        "points": "[{id,lat,lon,kind:'matriz'|'apoio'|'atendido'}]",
+        "routes": "[{from,to,kind:'main'|'secondary',flow}]",
+        "focus": "{lat,lon}",
+        "textures": "{day,dayMobile,night,nightMobile,water}",
+        "section": "element whose scroll drives progress"
+      },
+      "dependencies": [
+        "three@0.169.0"
+      ],
+      "integration": "Import mountGlobe from vn-motion/globe and the textures from vn-motion/textures/*. Keep a static map underneath; hide it on motion-ready, keep it on motion-fallback. setActive(id) highlights a point and its routes; project(id) returns screen coordinates for a tooltip."
+    },
+    {
+      "id": "motion-ui-marquee",
+      "name": "Faixa infinita",
+      "group": "ui",
+      "preset": "marquee",
+      "technology": "JS / CSS transforms",
+      "description": "Logos, parceiros ou palavras rolando sem fim; pausa ao passar o mouse ou focar, fora da tela e com movimento reduzido.",
+      "tags": [
+        "logos",
+        "partners",
+        "brands",
+        "strip",
+        "ui",
+        "desktop",
+        "mobile"
+      ],
+      "source": [
+        {
+          "path": "lib/marquee.js",
+          "url": "https://github.com/Joaovsr98/vn-motion/blob/main/lib/marquee.js"
+        }
+      ],
+      "performance": {
+        "estimate": "low",
+        "measured": false,
+        "mobile": "transform only; pauses off screen"
+      },
+      "approval": "experimental",
+      "parameters": {
+        "speed": [
+          10,
+          200
+        ],
+        "direction": [
+          "left",
+          "right"
+        ],
+        "pauseOnHover": true,
+        "gap": "px"
+      },
+      "dependencies": [],
+      "integration": "mountMarquee(trackElement,{speed:40}); the track's children are cloned once (aria-hidden) for a seamless loop. Wrap the track in an overflow:hidden container. dispose() removes the clones."
+    },
+    {
+      "id": "motion-ui-word-rotator",
+      "name": "Palavra que troca",
+      "group": "ui",
+      "preset": "word-rotator",
+      "technology": "Web Animations API",
+      "description": "Uma palavra do título troca sozinha com subida e desfoque suaves; leitores de tela ouvem a frase completa uma vez.",
+      "tags": [
+        "headline",
+        "hero",
+        "typography",
+        "ui",
+        "desktop",
+        "mobile"
+      ],
+      "source": [
+        {
+          "path": "lib/word-rotator.js",
+          "url": "https://github.com/Joaovsr98/vn-motion/blob/main/lib/word-rotator.js"
+        }
+      ],
+      "performance": {
+        "estimate": "low",
+        "measured": false,
+        "mobile": "one small animation every interval; pauses off screen"
+      },
+      "approval": "experimental",
+      "parameters": {
+        "words": "string[]",
+        "interval": [
+          1200,
+          6000
+        ],
+        "conjunction": "'ou' | 'o' | 'or'",
+        "duration": [
+          200,
+          900
+        ]
+      },
+      "dependencies": [],
+      "integration": "mountWordRotator(spanInsideHeadline,{words:['Chile','Brasil','Uruguai'],conjunction:'ou'}). Keep the first word in the HTML as the no-JS fallback."
     }
   ]
 }

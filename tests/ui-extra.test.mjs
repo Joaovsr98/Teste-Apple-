@@ -1,0 +1,5 @@
+import test from 'node:test';import assert from 'node:assert/strict';
+import {marqueeOffset} from '../lib/marquee.js';import {rotatorIndex,rotatorLabel} from '../lib/word-rotator.js';
+test('marquee offset loops within one strip width in both directions',()=>{for(let t=0;t<30;t+=.37){const l=marqueeOffset(t,57,800);assert.ok(l<=0&&l>-800);const r=marqueeOffset(t,57,800,'right');assert.ok(r<=0&&r>=-800)}assert.equal(marqueeOffset(1,40,0),0);assert.equal(marqueeOffset(NaN,40,100),0);assert.equal(marqueeOffset(800/40,40,800),-0)});
+test('word rotator cycles through every word at the interval',()=>{assert.deepEqual([0,2399,2400,4800,7200].map(ms=>rotatorIndex(ms,3,2400)),[0,0,1,2,0]);assert.equal(rotatorIndex(-5,3),0);assert.equal(rotatorIndex(100,0),0)});
+test('screen readers get one sentence instead of every swap',()=>{assert.equal(rotatorLabel(['Chile','Brasil','Uruguai']),'Chile, Brasil ou Uruguai');assert.equal(rotatorLabel(['Chile','Brazil'],'or'),'Chile or Brazil');assert.equal(rotatorLabel(['Chile']),'Chile')});
