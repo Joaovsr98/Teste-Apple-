@@ -11,3 +11,6 @@ Copy engine.js, scenes.js, advanced.js, math.mjs, performance.mjs, engine.d.ts; 
 - Use motion-ui-draw para desenhar um logo SVG; mantenha navegação e acessibilidade.
 ## Status
 All performance labels are estimates, not device benchmarks. Test Safari, Chrome and reduced motion; validate exported artifacts. Do not treat a build as visual approval.
+
+## Photographic cinematic sequence
+Copy public/motion/photo-sequence.js. Stack image elements in a clipped relative visual container, provide sticky stage and section. mountPhotoSequence({section,stage,layers,onChange:i=>updateChapter(i)}); setProgress for manual controls, setPaused, dispose. Use assets provided by the target project and a separate opaque text panel. The effect animates photos, not physical vehicle motion. Rejected geometric Mondel prototype is not an approved visual reference.

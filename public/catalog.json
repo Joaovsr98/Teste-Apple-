@@ -1,6 +1,6 @@
 {
   "name": "VN Motion",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "purpose": "Internal reusable animation reference for AI coding agents. Prefer exact catalog IDs and source reuse over inventing effects. Demos are optional; read code and docs first.",
   "repository": "https://github.com/Joaovsr98/Teste-Apple-/tree/feat/vn-motion-engine",
   "access": "Public GitHub branch; preview hosting may require Vercel authentication.",
@@ -886,7 +886,8 @@
         "logistics",
         "road",
         "scroll",
-        "cinematic"
+        "cinematic",
+        "concept-only"
       ],
       "source": [
         {
@@ -900,7 +901,7 @@
         "measured": false,
         "mobile": "test on target device; pause offscreen; reduced motion"
       },
-      "approval": "preview pending",
+      "approval": "Rejected by owner for Mondel: geometric look too weak. Use photographic or true photoreal video/3D alternative instead.",
       "parameters": {
         "speed": [
           0,
@@ -965,6 +966,45 @@
       },
       "dependencies": [],
       "integration": "mountCinematic(canvas,{preset,...options}); setProgress(0..1); dispose on unmount."
+    },
+    {
+      "id": "motion-photo-sequence",
+      "name": "Travessia fotográfica",
+      "group": "photo",
+      "preset": "sequence",
+      "technology": "CSS transforms / native scroll",
+      "description": "Crossfade de fotos fornecidas pelo projeto, com movimento de câmera por zoom e pan. Não simula movimento físico independente de veículos; não é vídeo.",
+      "tags": [
+        "photo",
+        "cinematic",
+        "scroll",
+        "logistics",
+        "lightweight",
+        "mobile"
+      ],
+      "source": [
+        {
+          "path": "public/motion/photo-sequence.js",
+          "url": "https://github.com/Joaovsr98/Teste-Apple-/blob/feat/vn-motion-engine/public/motion/photo-sequence.js"
+        }
+      ],
+      "demo": "https://mondel-group-bl27k4k90-joaovsr98s-projects.vercel.app",
+      "performance": {
+        "estimate": "low",
+        "measured": false,
+        "mobile": "Use photo above opaque text panel; manual navigation on short viewports; reduced motion"
+      },
+      "approval": "New Mondel preview pending owner approval; preceding geometric trial rejected",
+      "parameters": {
+        "progress": [
+          0,
+          1
+        ],
+        "layers": "ordered image elements",
+        "scroll": true
+      },
+      "dependencies": [],
+      "integration": "Copy photo-sequence.js locally. Provide section, sticky stage and stacked images; call mountPhotoSequence({section,stage,layers,onChange}); dispose on unmount. Source photos belong to target project; do not copy customer media into generic library."
     }
   ]
 }

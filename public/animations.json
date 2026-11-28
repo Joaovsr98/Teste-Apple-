@@ -465,9 +465,10 @@
       "logistics",
       "road",
       "scroll",
-      "cinematic"
+      "cinematic",
+      "concept-only"
     ],
-    "approval": "preview pending",
+    "approval": "Rejected by owner for Mondel: geometric look too weak. Use photographic or true photoreal video/3D alternative instead.",
     "demo": "#cinematic-studio",
     "source": [
       {
@@ -494,6 +495,28 @@
       {
         "path": "public/motion/cinematic.js",
         "url": "https://github.com/Joaovsr98/Teste-Apple-/blob/feat/vn-motion-engine/public/motion/cinematic.js"
+      }
+    ]
+  },
+  {
+    "id": "motion-photo-sequence",
+    "name": "Travessia fotográfica",
+    "group": "photo",
+    "preset": "sequence",
+    "tags": [
+      "photo",
+      "cinematic",
+      "scroll",
+      "logistics",
+      "lightweight",
+      "mobile"
+    ],
+    "approval": "New Mondel preview pending owner approval; preceding geometric trial rejected",
+    "demo": "https://mondel-group-bl27k4k90-joaovsr98s-projects.vercel.app",
+    "source": [
+      {
+        "path": "public/motion/photo-sequence.js",
+        "url": "https://github.com/Joaovsr98/Teste-Apple-/blob/feat/vn-motion-engine/public/motion/photo-sequence.js"
       }
     ]
   }

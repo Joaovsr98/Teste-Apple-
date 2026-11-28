@@ -1,8 +1,10 @@
 # VN Motion
-> Reusable animation library for coding agents, version 1.0.0. No sign-in needed for public GitHub source.
+> Reusable animation library for coding agents, version 1.0.1. No sign-in needed for public GitHub source.
 - [Agent rules](https://github.com/Joaovsr98/Teste-Apple-/blob/feat/vn-motion-engine/AGENTS.md)
 - [Full catalog](https://github.com/Joaovsr98/Teste-Apple-/blob/feat/vn-motion-engine/public/catalog.json)
 - [Compact animation index](https://github.com/Joaovsr98/Teste-Apple-/blob/feat/vn-motion-engine/public/animations.json)
 - [Integration and examples](https://github.com/Joaovsr98/Teste-Apple-/blob/feat/vn-motion-engine/docs/INTEGRATION.md)
 - [Cinematic source](https://github.com/Joaovsr98/Teste-Apple-/blob/feat/vn-motion-engine/public/motion/cinematic.js)
 Choose exact IDs; copy source at a pinned commit; keep target brand, mobile performance and accessibility.
+
+- [Photographic sequence source](https://github.com/Joaovsr98/Teste-Apple-/blob/feat/vn-motion-engine/public/motion/photo-sequence.js)

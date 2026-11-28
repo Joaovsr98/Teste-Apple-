@@ -1,5 +1,5 @@
 # VN Motion 1.0 — AI-first motion library
-Read AGENTS.md, public/catalog.json, docs/INTEGRATION.md. 17 effects: six Three.js, eight UI and three cinematic native WebGL. Demo studio is secondary. Run npm install && npm run check. All new scenes are conceptual and require visual validation.
+Read AGENTS.md, public/catalog.json, docs/INTEGRATION.md. 18 effects: six Three.js, eight UI, three cinematic native WebGL and one photographic sequence. Demo studio is secondary. Run npm install && npm run check. All new scenes are conceptual and require visual validation.
 
 # VN Motion Engine 0.7.0
 Núcleo experimental da VN Bueno Digital. Three.js, WebGL, GSAP/ScrollTrigger e Lenis. Node 22: npm install; npm run dev; npm run check (audit, testes, build).
@@ -18,3 +18,6 @@ Corrige inversão vertical de fotos importadas: decodificação EXIF no navegado
 
 ## 0.7.0
 Enquadramento responsivo contain/cover, zoom de 0.5 a 2.5, deslocamento X/Y, cinco modos de animação fotográfica/vídeo, prévia sticky mobile. Configurações incluídas no JSON e ZIP. CanvasTexture corrigida em 0.6.1 preservada. Otimizações: Lenis desligado em touch/mobile, PMREM criado sob demanda, render estático quando não há alterações, vídeo pausado fora da tela. Medições reais de consumo de bateria e memória ainda pendentes.
+
+## 1.0.1
+Added photo sequence and recorded owner rejection of geometric truck for Mondel; realistic photos with separate readable text are preferred for that client. Customer assets remain in the client repository.
